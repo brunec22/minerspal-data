@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T21:53:43Z",
+ "updatedAt": "2026-11-29T03:17:47Z",
  "coins": {
   "ABEL": {
    "id": 397,
@@ -30,12 +30,6 @@
    "algorithm": "Equihash",
    "unit": 1000.0,
    "unitLabel": "kh/s"
-  },
-  "BCH": {
-   "id": 193,
-   "algorithm": "SHA-256",
-   "unit": 1000000000000.0,
-   "unitLabel": "Th/s"
   },
   "BEAM": {
    "id": 294,
