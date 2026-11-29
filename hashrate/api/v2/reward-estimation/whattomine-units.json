@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T13:48:17Z",
+ "updatedAt": "2026-11-29T21:56:22Z",
  "coins": {
   "ABEL": {
    "id": 397,
@@ -144,12 +144,6 @@
    "algorithm": "Cuckatoo32",
    "unit": 1,
    "unitLabel": "h/s"
-  },
-  "HNS": {
-   "id": 327,
-   "algorithm": "Handshake",
-   "unit": 1000000000000.0,
-   "unitLabel": "Th/s"
   },
   "KAS": {
    "id": 352,
