@@ -3,11 +3,88 @@
   {
    "slug": "minerspal-dev-feed",
    "title": "[DEV] MinersPal staging news feed",
-   "description": "Staging feed generated 2026-11-28T21:42:45Z. Production users read news.json.",
-   "published_at": "2026-11-28T21:42:45Z",
-   "created_at": "2026-11-28T21:42:45Z",
+   "description": "Staging feed generated 2026-11-29T03:01:47Z. Production users read news.json.",
+   "published_at": "2026-11-29T03:01:47Z",
+   "created_at": "2026-11-29T03:01:47Z",
    "url": "https://github.com/brunec22/minerspal-data",
    "source": "MinersPal"
+  },
+  {
+   "slug": "tether-burned-4-billion-usdt-global-circulation-fell-by-491-million-that-day",
+   "title": "Tether burned 4 billion USDT. Global circulation fell by 491 million that day",
+   "description": "DefiLlama counted 8.16 billion fewer circulating USDT across all chains in the 30 days through Nov. 26. A separate treasury burn shows how much the two measures can differ. Read the full story on CryptoSlate Understand the crypto stories that matter and what…",
+   "published_at": "2026-11-29T00:30:10Z",
+   "created_at": "2026-11-29T00:30:10Z",
+   "url": "https://cryptoslate.com/tether-burned-4-billion-usdt-global-circulation-fell-by-491-million-that-day/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/11/tether-parallel-supply-decline.webp",
+   "category": "Markets"
+  },
+  {
+   "slug": "283-billion-shib-in-24-hours-shiba-inu-bulls-make-massive-comeback",
+   "title": "283 Billion SHIB in 24 Hours: Shiba Inu Bulls Make Massive Comeback",
+   "description": "Shiba Inu exchange activity turns bullish as over 283 billion SHIB has been withdrawn from exchanges over the last 24 hours despite its slow price movement.",
+   "published_at": "2026-11-29T00:00:01Z",
+   "created_at": "2026-11-29T00:00:01Z",
+   "url": "https://u.today/283-billion-shib-in-24-hours-shiba-inu-bulls-make-massive-comeback",
+   "source": "U.Today",
+   "category": "Altcoins",
+   "coins": [
+    "SHIB"
+   ]
+  },
+  {
+   "slug": "ukraine-passes-crypto-tax-bill-leaving-a-question-for-stablecoin-recipients",
+   "title": "Ukraine passes crypto tax bill, leaving a question for stablecoin recipients",
+   "description": "The bill would tax annual crypto gains and bring providers under oversight, with the exact rules for stablecoin recipients still unclear. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
+   "published_at": "2026-11-28T23:30:29Z",
+   "created_at": "2026-11-28T23:30:29Z",
+   "url": "https://cryptoslate.com/ukraine-passes-crypto-tax-bill-leaving-a-question-for-stablecoin-recipients/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/11/ukraine-crypto-tax-stencil.webp"
+  },
+  {
+   "slug": "rwas-are-quietly-taking-over-crypto-here-s-where-the-real-adoption-is-happening",
+   "title": "RWAs Are Quietly Taking Over Crypto: Here’s Where the Real Adoption Is Happening",
+   "description": "CryptoRank's analysis on the matter shows that RWA adoption is now expanding across several categories, even though usage remains highly uneven.",
+   "published_at": "2026-11-28T22:45:28Z",
+   "created_at": "2026-11-28T22:45:28Z",
+   "url": "https://cryptopotato.com/rwas-are-quietly-taking-over-crypto-heres-where-the-real-adoption-is-happening/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2024/10/RWA.jpg"
+  },
+  {
+   "slug": "zcash-4200-price-rally-faces-reality-check-as-november-selloff-erases-major-gain",
+   "title": "Zcash 4200% Price Rally Faces Reality Check as November Selloff Erases Major Gains",
+   "description": "Zcash saw its price surge by more than 4,200% to a high of $1696 before November's selloff triggered a sharp reversal.",
+   "published_at": "2026-11-28T22:38:00Z",
+   "created_at": "2026-11-28T22:38:00Z",
+   "url": "https://u.today/zcash-4200-price-rally-faces-reality-check-as-november-selloff-erases-major-gains",
+   "source": "U.Today",
+   "category": "Markets",
+   "coins": [
+    "ZEC"
+   ]
+  },
+  {
+   "slug": "new-york-bans-ai-toys-that-form-emotional-relationships-with-children",
+   "title": "New York bans AI toys that form emotional relationships with children",
+   "description": "The moratorium begins Feb. 22, 2027, and covers toys for children age 12 or younger with an embedded or integrated AI companion. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published_at": "2026-11-28T22:30:17Z",
+   "created_at": "2026-11-28T22:30:17Z",
+   "url": "https://cryptoslate.com/new-york-bans-ai-toys-that-form-emotional-relationships-with-children/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/11/chatbot-toy-retail-shutter.webp"
+  },
+  {
+   "slug": "russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether",
+   "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
+   "description": "Bezrodnykh invested in Tether around 2017 and was previously an executive and minority shareholder at Russian cybersecurity firm Kaspersky Lab.",
+   "published_at": "2026-11-28T22:09:15Z",
+   "created_at": "2026-11-28T22:09:15Z",
+   "url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/drawkit-illustrations-5xlHjrzQO54-unsplash-1.jpg"
   },
   {
    "slug": "teaching-an-ai-to-translate-into-lao-broke-its-thai-translations",
@@ -287,20 +364,6 @@
    "category": "Markets"
   },
   {
-   "slug": "bitcoin-futures-were-just-38-above-spot-before-monday-s-funding-test",
-   "title": "Bitcoin futures were just $38 above spot before Monday’s funding test",
-   "description": "Friday’s December futures premium implied 0.86% annualized before costs, setting a baseline ahead of Treasury settlements and fresh funding data. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The…",
-   "published_at": "2026-11-28T13:40:26Z",
-   "created_at": "2026-11-28T13:40:26Z",
-   "url": "https://cryptoslate.com/bitcoin-futures-were-just-38-above-spot-before-mondays-funding-test/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/11/fed-repo-funding-reservoir.webp",
-   "category": "Markets",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
    "slug": "xrp-ledger-just-got-its-missing-piece-but-xrp-still-trades-like-btc-s-sidekick-d",
    "title": "XRP Ledger Just Got Its Missing Piece, but XRP Still Trades Like BTC’s Sidekick: Deaton",
    "description": "The lending upgrade is on a two-week clock, but XRP has lost more than BTC over the past month and it's still dumping right alongside it.",
@@ -352,41 +415,6 @@
    "coins": [
     "DOGE"
    ]
-  },
-  {
-   "slug": "americans-are-spending-2-1-more-than-in-june-but-getting-less-than-1-more-for-th",
-   "title": "Americans are spending 2.1% more than in June but getting less than 1% more for their money",
-   "description": "Americans had more income left over in October as their purchasing power improved and their spending barely changed. The national saving rate recovered to 4.1%, close to its June level, giving households more room to absorb their expenses. Part of the income…",
-   "published_at": "2026-11-28T12:40:09Z",
-   "created_at": "2026-11-28T12:40:09Z",
-   "url": "https://cryptoslate.com/us-saving-rate-october-income-medicare-rebate/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/11/personal-savings-drawer-rebound.webp"
-  },
-  {
-   "slug": "crypto-fear-and-greed-index-16-days-of-panic-but-is-the-bitcoin-crash-really-ove",
-   "title": "Crypto Fear And Greed Index: 16 Days Of Panic, But Is The Bitcoin Crash Really Over?",
-   "description": "Key takeaways CoinMarketCap’s Crypto Fear and Greed Index read 9 out of 100 on Saturday, reportedly its 16th straight day in extreme fear. Bitcoin briefly approached $55,000 last week, a two-year low. Extreme fear is partly a product of falling prices, so it…",
-   "published_at": "2026-11-28T12:29:33Z",
-   "created_at": "2026-11-28T12:29:33Z",
-   "url": "https://bitcoinist.com/crypto-fear-and-greed-index-bitcoin-crash-bottom/",
-   "source": "Bitcoinist",
-   "image": "https://bitcoinist.com/wp-content/uploads/2026/11/Bitcoin-Extreme-Fear-Gauge-640x360.png",
-   "category": "Markets",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "donald-trump-backed-wlfi-loses-nearly-half-a-billion-dollars-in-market-value-as-",
-   "title": "Donald Trump-backed WLFI loses nearly half a billion dollars in market value as USD1 breaks peg",
-   "description": "World Liberty Financial, the crypto project backed by President Donald Trump's family, suffered a sharp market selloff on Nov. 28 as its WLFI governance token plunged nearly 60% and its USD1 stablecoin lost its dollar peg. CryptoSlate data shows that WLFI…",
-   "published_at": "2026-11-28T12:12:42Z",
-   "created_at": "2026-11-28T12:12:42Z",
-   "url": "https://cryptoslate.com/donald-trump-backed-wlfi-loses-nearly-half-a-billion-dollars-in-market-value-as-usd1-breaks-peg/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/11/wlfi-usd1-peg-gap.webp",
-   "category": "Markets"
   },
   {
    "slug": "wlfi-s-rollercoaster-intensifies-as-bitcoin-btc-loses-60k-support-weekend-watch",
@@ -816,20 +844,6 @@
    "category": "Bitcoin"
   },
   {
-   "slug": "will-bitcoin-recover-new-whale-data-offers-hope-after-29-5-price-drop",
-   "title": "Will Bitcoin Recover? New Whale Data Offers Hope After 29.5% Price Drop",
-   "description": "Key takeaways Addresses holding 1,000 to 10,000 BTC added 121,117 BTC (4.29%) between September 30 and November 21, even as Bitcoin fell 29.5%. That breaks a pattern seen in seven of the previous nine fourth quarters, and reverses a drop of nearly 203,000 BTC…",
-   "published_at": "2026-11-27T17:50:15Z",
-   "created_at": "2026-11-27T17:50:15Z",
-   "url": "https://bitcoinist.com/will-bitcoin-recover/",
-   "source": "Bitcoinist",
-   "image": "https://bitcoinist.com/wp-content/uploads/2026/11/will-bitcoin-recover-featured-640x360.jpg",
-   "category": "Markets",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
    "slug": "hackers-hit-us-air-force-cloud-system-running-air-defense-and-munitions-data",
    "title": "Hackers Hit US Air Force Cloud System Running Air-Defense and Munitions Data",
    "description": "The intrusion at Cloud One, discovered during a system upgrade, has prompted a Cyber Command damage assessment and disrupted the platform that runs air-defense radar feeds, munitions tracking and personnel data.",
@@ -1148,17 +1162,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "slug": "hyperliquid-hype-surges-nearly-9-despite-120-million-in-whale-shorts",
-   "title": "Hyperliquid (HYPE) Surges Nearly 9% Despite $120 Million In Whale Shorts",
-   "description": "Key takeaways HYPE rose 8.67% in 24 hours to $65.875, well ahead of Bitcoin (+1.6%) and Ethereum (+1.38%). Whale Radar’s tracked whales held $120.61 million in shorts against $50.48 million in longs, roughly 70% of their exposure. Open interest rose alongside…",
-   "published_at": "2026-11-27T13:52:28Z",
-   "created_at": "2026-11-27T13:52:28Z",
-   "url": "https://bitcoinist.com/hyperliquid-price-surge-whale-shorts/",
-   "source": "Bitcoinist",
-   "image": "https://bitcoinist.com/wp-content/uploads/2026/11/hyperliquid-hype-whales-featured-640x360.jpg",
-   "category": "Markets"
   },
   {
    "slug": "what-s-on-the-ethereum-roadmap-glamsterdam-hegot-and-beyond",
@@ -1522,28 +1525,14 @@
    "image": "https://cryptopotato.com/wp-content/uploads/2026/11/BASIS_Card_Applications_Main_amber_1200x720_1795762522r88ZVMVWUP.jpg"
   },
   {
-   "slug": "dogecoin-price-down-nearly-25-in-november-here-s-what-history-says-about-decembe",
-   "title": "Dogecoin Price Down Nearly 25% in November: Here’s What History Says About December.",
-   "description": "Key takeaways DOGE fell 25.3% in November through Thursday’s close, after a 20% drop in October, erasing roughly 40% of its value since the end of September. December’s 29.6% average return (2017-2025) is skewed by 2017’s 331.6% gain; without it the average…",
-   "published_at": "2026-11-27T10:06:53Z",
-   "created_at": "2026-11-27T10:06:53Z",
-   "url": "https://bitcoinist.com/dogecoin-price-november-loss-december-outlook/",
-   "source": "Bitcoinist",
-   "image": "https://bitcoinist.com/wp-content/uploads/2026/11/dogecoin-november-december-cover-upload-640x360.jpg",
-   "category": "Markets",
-   "coins": [
-    "DOGE"
-   ]
-  },
-  {
    "slug": "mexc-launches-golden-gratitude-gala-with-a-10m-usdt-prize-pool-including-a-gold-",
    "title": "MEXC Launches Golden Gratitude Gala With a 10M USDT Prize Pool, Including a Gold Bar and BTC",
    "description": "Mutsamudu, Comoros, November 27, 2026 – MEXC, a pioneer in 0-fee digital asset trading, announced the launch of the Golden Gratitude Gala. In appreciation of users’ support over the past year, the event features MEXC’s largest prize pool of the year, with up…",
-   "published_at": "2026-11-27T10:06:08Z",
-   "created_at": "2026-11-27T10:06:08Z",
-   "url": "https://bitcoinist.com/mexc-launches-golden-gratitude-gala-with-a-10m-usdt-prize-pool-including-a-gold-bar-and-btc/",
-   "source": "Bitcoinist",
-   "image": "https://bitcoinist.com/wp-content/uploads/2026/11/photo_2026-11-27-11.48.10-640x373.jpeg",
+   "published_at": "2026-11-27T10:03:44Z",
+   "created_at": "2026-11-27T10:03:44Z",
+   "url": "https://www.newsbtc.com/news/mexc-launches-golden-gratitude-gala-with-a-10m-usdt-prize-pool-including-a-gold-bar-and-btc/",
+   "source": "NewsBTC",
+   "image": "https://www.newsbtc.com/wp-content/uploads/2026/11/photo_2026-11-27-12.02.20-715x536.jpeg",
    "category": "Mining",
    "coins": [
     "BTC"
@@ -1746,20 +1735,6 @@
    "category": "Markets"
   },
   {
-   "slug": "xrp-price-below-1-can-a-25-million-options-expiry-change-the-market",
-   "title": "XRP Price Below $1: Can a $25 Million Options Expiry Change the Market?",
-   "description": "Key takeaways XRP trades near $0.96 ahead of Friday’s monthly Deribit expiry, with 26.1 million XRP (about $25 million) in options open interest settling at 08:00 UTC. Calls outnumber puts roughly 3.6 to 1 (20.4 million XRP versus 5.7 million), but open…",
-   "published_at": "2026-11-27T04:55:23Z",
-   "created_at": "2026-11-27T04:55:23Z",
-   "url": "https://bitcoinist.com/xrp-price-25-million-options-expiry/",
-   "source": "Bitcoinist",
-   "image": "https://bitcoinist.com/wp-content/uploads/2026/11/xrp-options-expiry-cover-upload-640x360.jpg",
-   "category": "Markets",
-   "coins": [
-    "XRP"
-   ]
-  },
-  {
    "slug": "ethereum-devs-set-glamsterdam-s-hoodi-rollout-for-mid-december-after-delays",
    "title": "Ethereum devs set Glamsterdam’s Hoodi rollout for mid-December after delays",
    "description": "Glamsterdam’s Hoodi upgrade was delayed in October after concerns that changes to gas pricing could break some existing smart contracts.",
@@ -1868,7 +1843,30 @@
    "coins": [
     "XMR"
    ]
+  },
+  {
+   "slug": "xrp-price-analysis-for-november-27-ai-payments-record-broken-growth-fueled",
+   "title": "XRP Price Analysis for November 27: AI-Payments Record Broken, Growth Fueled",
+   "description": "XRP trades near $0.95 as the broader crypto market attempts to recover, with Bitcoin holding above $60,000.",
+   "published_at": "2026-11-27T00:01:00Z",
+   "created_at": "2026-11-27T00:01:00Z",
+   "url": "https://u.today/price-analysis/xrp-price-analysis-for-november-27-ai-payments-record-broken-growth-fueled",
+   "source": "U.Today",
+   "category": "Markets",
+   "coins": [
+    "XRP"
+   ]
+  },
+  {
+   "slug": "very-racist-netflix-sbf-series-bitmart-s-319m-shortfall-asia-express",
+   "title": "‘Very racist’ Netflix SBF series, BitMart’s $319M shortfall: Asia Express",
+   "description": "Netflix’s The Altruist has been slammed for its ‘very racist’ portrayal of CZ. BitMart reportedly has a $319.5 million shortfall and just $1.9M in liquid assets.",
+   "published_at": "2026-11-26T22:39:46Z",
+   "created_at": "2026-11-26T22:39:46Z",
+   "url": "https://cointelegraph.com/magazine/very-racist-netflix-sbf-series-bitmarts-319m-shortfall-asia-express",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M3WVGY0BWCZXBWJ212RM1CMX/magazineasia-expresshighway.jpg"
   }
  ],
- "updatedAt": "2026-11-28T21:42:45Z"
+ "updatedAt": "2026-11-29T03:01:47Z"
 }
