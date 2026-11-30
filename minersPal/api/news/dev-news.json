@@ -3,11 +3,138 @@
   {
    "slug": "minerspal-dev-feed",
    "title": "[DEV] MinersPal staging news feed",
-   "description": "Staging feed generated 2026-11-29T21:43:00Z. Production users read news.json.",
-   "published_at": "2026-11-29T21:43:00Z",
-   "created_at": "2026-11-29T21:43:00Z",
+   "description": "Staging feed generated 2026-11-30T03:23:43Z. Production users read news.json.",
+   "published_at": "2026-11-30T03:23:43Z",
+   "created_at": "2026-11-30T03:23:43Z",
    "url": "https://github.com/brunec22/minerspal-data",
    "source": "MinersPal"
+  },
+  {
+   "slug": "spacex-tesla-merger-could-come-as-early-as-year-end-wsj",
+   "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
+   "description": "The two companies, with a combined market capitalization of $3.4 trillion, would be the biggest corporate deal in history.",
+   "published_at": "2026-11-30T03:00:46Z",
+   "created_at": "2026-11-30T03:00:46Z",
+   "url": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8N4V10NEAQ99FHQ7ZHC4TNJ/elon-portrait.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "ripple-s-partner-sbi-launches-solana-venture-in-japan-fidelity-adds-link-aave-an",
+   "title": "Ripple's Partner SBI Launches Solana Venture in Japan, Fidelity Adds LINK, AAVE and UNI to Its Platform",
+   "description": "This Week’s Top Stories: BTC, SOL, XRP, AAVE and LINK.",
+   "published_at": "2026-11-30T02:59:30Z",
+   "created_at": "2026-11-30T02:59:30Z",
+   "url": "https://u.today/ripples-partner-sbi-launches-solana-venture-in-japan-fidelity-adds-link-aave-and-uni-to-its",
+   "source": "U.Today",
+   "category": "Altcoins",
+   "coins": [
+    "SOL"
+   ]
+  },
+  {
+   "slug": "brazil-s-stock-exchange-wants-a-stablecoin-to-settle-tokenized-trades-around-the",
+   "title": "Brazil’s stock exchange wants a stablecoin to settle tokenized trades around the clock",
+   "description": "Banco B3 would issue the real-linked stablecoin while the exchange runs the technology and six partners build integrations. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published_at": "2026-11-30T01:10:38Z",
+   "created_at": "2026-11-30T01:10:38Z",
+   "url": "https://cryptoslate.com/brazils-stock-exchange-wants-a-stablecoin-to-settle-tokenized-trades-around-the-clock/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/11/brazil-tokenized-trade-balance.webp",
+   "category": "Markets"
+  },
+  {
+   "slug": "tether-converts-pre-funded-warrants-into-nearly-120-million-rumble-shares",
+   "title": "Tether converts pre-funded warrants into nearly 120 million Rumble shares",
+   "description": "The November exercise raised Tether’s issued Class A holding to 261.5 million shares, a total it had already reported in September as beneficial ownership. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next…",
+   "published_at": "2026-11-30T00:10:54Z",
+   "created_at": "2026-11-30T00:10:54Z",
+   "url": "https://cryptoslate.com/tether-converts-pre-funded-warrants-into-nearly-120-million-rumble-shares/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/11/tether-rumble-share-register.webp",
+   "category": "Markets"
+  },
+  {
+   "slug": "zcash-zec-litecoin-ltc-and-xrp-price-analysis-for-november-30-crypto-market-s-pi",
+   "title": "Zcash (ZEC), Litecoin (LTC) and XRP Price Analysis for November 30: Crypto Market's Pivotal Point",
+   "description": "Spot Bitcoin ETF outflows and $129 million in liquidations added pressure to the crypto market, leaving ZEC, LTC and XRP facing bearish conditions ahead of November 30.",
+   "published_at": "2026-11-30T00:01:00Z",
+   "created_at": "2026-11-30T00:01:00Z",
+   "url": "https://u.today/price-analysis/zcash-zec-litecoin-ltc-and-xrp-price-analysis-for-november-30-crypto-markets-pivotal-point",
+   "source": "U.Today",
+   "category": "Markets",
+   "coins": [
+    "XRP",
+    "LTC",
+    "ZEC"
+   ]
+  },
+  {
+   "slug": "anthropic-lattice-breakthrough-report-k-shaped-crypto-recovery-hodler-s-digest",
+   "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+   "description": "Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority.",
+   "published_at": "2026-11-29T23:10:47Z",
+   "created_at": "2026-11-29T23:10:47Z",
+   "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8MKVK0RAQEKXNXHKKKQZK47/collage-2.jpg",
+   "category": "Altcoins"
+  },
+  {
+   "slug": "zcash-proposal-would-close-an-older-privacy-pool-to-deposits-and-keep-withdrawal",
+   "title": "Zcash proposal would close an older privacy pool to deposits and keep withdrawals open",
+   "description": "A draft would close Sapling to new deposits. Orchard’s remaining balance and Gemini’s Ironwood route show what has to happen next. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your…",
+   "published_at": "2026-11-29T23:10:02Z",
+   "created_at": "2026-11-29T23:10:02Z",
+   "url": "https://cryptoslate.com/zcash-proposal-would-close-an-older-privacy-pool-to-deposits-and-keep-withdrawals-open/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/11/zcash-sapling-reservoir-gate.webp",
+   "category": "Mining",
+   "coins": [
+    "ZEC"
+   ]
+  },
+  {
+   "slug": "novatech-founders-ordered-to-pay-1-37b-in-new-york-crypto-ponzi-case",
+   "title": "NovaTech Founders Ordered to Pay $1.37B in New York Crypto Ponzi Case",
+   "description": "NovaTech's portal showed investor balances above $3 billion in May 2023, the month it collapsed, the complaint says. By then, the Petions had already sold their Florida home and fled to Panama.",
+   "published_at": "2026-11-29T22:55:08Z",
+   "created_at": "2026-11-29T22:55:08Z",
+   "url": "https://cryptopotato.com/novatech-founders-ordered-to-pay-1-37b-in-new-york-crypto-ponzi-case/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2022/03/Scam_Alert.jpg"
+  },
+  {
+   "slug": "russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu",
+   "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+   "description": "Deputy head Paulis Iļjenkovs said the A7 network hasn't slowed since its U.S. designation and flagged EU task force strain.",
+   "published_at": "2026-11-29T22:37:00Z",
+   "created_at": "2026-11-29T22:37:00Z",
+   "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+   "source": "CoinDesk",
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/80c232ab6ee71ec683b21c05c2e9a0c52cf8d6c4-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "slug": "prediction-market-court-moves-will-take-some-time-state-of-crypto",
+   "title": "Prediction market court moves will take some time: State of Crypto",
+   "description": "Two states sought to bar Kalshi from their borders, and one succeeded last week.",
+   "published_at": "2026-11-29T22:22:44Z",
+   "created_at": "2026-11-29T22:22:44Z",
+   "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+   "source": "CoinDesk",
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/39aef47b93f60ebf7e668e371d51320693bb79e3-3364x1894.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+   "category": "Markets"
+  },
+  {
+   "slug": "a-27-billion-parameter-ai-model-runs-faster-on-some-pcs-without-a-graphics-card",
+   "title": "A 27-billion-parameter AI model runs faster on some PCs without a graphics card",
+   "description": "Open Set Labs added optimized support for more Intel and AMD processors, opening up a faster way to run the compressed model locally. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your…",
+   "published_at": "2026-11-29T22:10:16Z",
+   "created_at": "2026-11-29T22:10:16Z",
+   "url": "https://cryptoslate.com/a-27-billion-parameter-ai-model-runs-faster-on-some-pcs-without-a-graphics-card/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/11/cpu-only-desktop-ai.webp"
   },
   {
    "slug": "cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over",
@@ -225,20 +352,6 @@
    ]
   },
   {
-   "slug": "riot-s-bitcoin-mine-could-lose-access-to-power-even-when-texas-has-electricity-t",
-   "title": "Riot’s Bitcoin mine could lose access to power even when Texas has electricity to spare",
-   "description": "At Riot Platforms' Bitcoin mine in Corsicana, Texas, the next constraint on how many machines can run may come from a customer somewhere else. If other large computing sites in the same part of the Texas grid start drawing enough power, the grid operator can…",
-   "published_at": "2026-11-29T15:10:36Z",
-   "created_at": "2026-11-29T15:10:36Z",
-   "url": "https://cryptoslate.com/texas-bitcoin-mine-power-cap-corsicana/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/11/03-poised-group-limit.webp",
-   "category": "Mining",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
    "slug": "wall-street-to-go-23-hour-from-december-6-what-this-could-mean-for-crypto",
    "title": "Wall Street to Go 23-Hour From December 6: What This Could Mean for Crypto",
    "description": "23-Hour stock trading coming to Wall Street in December with crypto market watching closely.",
@@ -260,16 +373,6 @@
    "coins": [
     "XRP"
    ]
-  },
-  {
-   "slug": "a-mirrored-tabletop-left-two-ai-robot-controllers-unable-to-stack-blocks",
-   "title": "A mirrored tabletop left two AI robot controllers unable to stack blocks",
-   "description": "Two AI controllers each stacked blocks eight times in ten attempts without a mirror. Both went zero for ten on the mirrored surface. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your…",
-   "published_at": "2026-11-29T14:10:41Z",
-   "created_at": "2026-11-29T14:10:41Z",
-   "url": "https://cryptoslate.com/a-mirrored-tabletop-left-two-ai-robot-controllers-unable-to-stack-blocks/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/11/robot-block-reflection-parallax.webp"
   },
   {
    "slug": "shiba-inu-dev-dispels-ryoshi-rumors-says-more-beyond-exit",
@@ -323,20 +426,6 @@
    "category": "Markets"
   },
   {
-   "slug": "bitcoin-lightning-fix-targets-funds-routing-nodes-could-lose-after-a-crash",
-   "title": "Bitcoin Lightning fix targets funds routing nodes could lose after a crash",
-   "description": "The LDK patch changes how affected routing nodes save recovery data, and operators can check the library in the build they run. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published_at": "2026-11-29T13:20:06Z",
-   "created_at": "2026-11-29T13:20:06Z",
-   "url": "https://cryptoslate.com/bitcoin-lightning-fix-targets-funds-routing-nodes-could-lose-after-a-crash/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/11/lightning-routing-recovery-bridge.webp",
-   "category": "Markets",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
    "slug": "crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts-report",
    "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
    "description": "States and municipalities have been cracking down on crypto ATM operators in response to incidents of residents being conned into sending funds to scammers.",
@@ -369,16 +458,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "slug": "the-sec-s-custody-proposal-could-leave-some-client-crypto-unstaked",
-   "title": "The SEC’s custody proposal could leave some client crypto unstaked",
-   "description": "The draft would reserve adviser self-custody for covered assets no qualified custodian will maintain, while the SEC asks how staking and lending affect control. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch…",
-   "published_at": "2026-11-29T12:20:52Z",
-   "created_at": "2026-11-29T12:20:52Z",
-   "url": "https://cryptoslate.com/the-secs-custody-proposal-could-leave-some-client-crypto-unstaked/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/11/client-token-return-key.webp"
   },
   {
    "slug": "hackers-drain-5-7-million-from-pots-money-sending-ibs-token-to-near-zero",
@@ -1781,91 +1860,7 @@
    "url": "https://decrypt.co/384121/binance-fully-lifts-withdrawal-suspension-four-weeks-after-6-4b-hack",
    "source": "Decrypt",
    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/10/binance-decrypt-style-02-gID_7.jpg"
-  },
-  {
-   "slug": "kalshi-turns-to-small-businesses-as-legal-battles-threaten-forecasts-on-sports",
-   "title": "Kalshi turns to small businesses as legal battles threaten forecasts on sports",
-   "description": "The prediction market is pitching protection against tariffs, weather and other business risks as courts challenge its ability to offer sports wagers.",
-   "published_at": "2026-11-27T13:19:10Z",
-   "created_at": "2026-11-27T13:19:10Z",
-   "url": "https://www.coindesk.com/business/2026/11/27/kalshi-turns-to-small-businesses-as-legal-battles-threaten-forecasts-on-sports",
-   "source": "CoinDesk",
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/f19cbe2eff297e6c2bd76b21568ebd507b6b42b2-6016x3600.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-   "category": "Markets"
-  },
-  {
-   "slug": "stellar-xlm-sees-22-weekly-drop-in-dex-volume-while-its-rwa-market-hits-4-3-bill",
-   "title": "Stellar (XLM) Sees 22% Weekly Drop in DEX Volume, while Its RWA Market Hits $4.3 Billion",
-   "description": "Stellar (XLM) is attempting to recover from its recent decline, but a 23.48% drop in spot trading volume and a 35.21% decline in futures activity suggest that market participation remains weak.",
-   "published_at": "2026-11-27T13:10:00Z",
-   "created_at": "2026-11-27T13:10:00Z",
-   "url": "https://u.today/stellar-xlm-sees-22-weekly-drop-in-dex-volume-while-its-rwa-market-hits-43-billion",
-   "source": "U.Today",
-   "category": "Markets"
-  },
-  {
-   "slug": "xrp-investors-face-a-major-warning-as-binance-deposit-activity-hits-a-7-year-hig",
-   "title": "XRP Investors Face a Major Warning as Binance Deposit Activity Hits a 7-Year High",
-   "description": "Binance's XRP deposit share has surged to its highest level since 2019.",
-   "published_at": "2026-11-27T13:03:54Z",
-   "created_at": "2026-11-27T13:03:54Z",
-   "url": "https://cryptopotato.com/xrp-investors-face-a-major-warning-as-binance-deposit-activity-hits-a-7-year-high/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2025/07/Ripple_Binance.jpg",
-   "category": "Altcoins",
-   "coins": [
-    "XRP"
-   ]
-  },
-  {
-   "slug": "brazil-s-stock-exchange-pushes-stablecoin-launch-back-to-2027",
-   "title": "Brazil’s stock exchange pushes stablecoin launch back to 2027",
-   "description": "Brazil’s stock exchange is working with six major financial institutions on a real-backed stablecoin that could launch as early as the first quarter of 2027.",
-   "published_at": "2026-11-27T12:39:54Z",
-   "created_at": "2026-11-27T12:39:54Z",
-   "url": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8ECVDEP6CX274CQ1JV8JWWX/stablecoin-delayed-launch.png",
-   "category": "Markets"
-  },
-  {
-   "slug": "after-95-crash-can-shiba-inu-shib-hit-500-million-christmas-rally",
-   "title": "After 95% Crash, Can Shiba Inu (SHIB) Hit $500 Million Christmas Rally?",
-   "description": "Shiba Inu (SHIB) rebounds off multi-year lows with a bullish RSI signal, eyeing a $500 million recovery despite four losing Decembers out of five.",
-   "published_at": "2026-11-27T12:32:05Z",
-   "created_at": "2026-11-27T12:32:05Z",
-   "url": "https://u.today/after-95-crash-can-shiba-inu-shib-hit-500-million-christmas-rally",
-   "source": "U.Today",
-   "category": "Markets",
-   "coins": [
-    "SHIB"
-   ]
-  },
-  {
-   "slug": "austria-supervised-crypto-firms-report-20-4b-euros-in-h1-trading-volume",
-   "title": "Austria-supervised crypto firms report 20.4B euros in H1 trading volume",
-   "description": "About 74% of accounts were based in other EEA countries, highlighting the market’s cross-border nature and putting Europe’s supervisory framework in focus, FMA said.",
-   "published_at": "2026-11-27T12:20:00Z",
-   "created_at": "2026-11-27T12:20:00Z",
-   "url": "https://cointelegraph.com/news/austria-supervised-crypto-firms-report-204b-h1-volume",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8EEEQZE84TRC860G2SR2NYP/hi-electricity-administrative-reform-new-tax-rules-how-blockchain-is-reaching-austria-copy.jpg",
-   "category": "Markets"
-  },
-  {
-   "slug": "bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13",
-   "title": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
-   "description": "Your day-ahead look for Nov. 27, 2026",
-   "published_at": "2026-11-27T12:16:07Z",
-   "created_at": "2026-11-27T12:16:07Z",
-   "url": "https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13",
-   "source": "CoinDesk",
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/3fe60647c4d6e45dd1a83f196fe8f288a3b88372-1600x900.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
   }
  ],
- "updatedAt": "2026-11-29T21:43:00Z"
+ "updatedAt": "2026-11-30T03:23:43Z"
 }
