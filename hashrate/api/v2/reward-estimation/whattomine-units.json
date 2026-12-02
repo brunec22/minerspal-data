@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T07:19:00Z",
+ "updatedAt": "2026-12-02T06:10:42Z",
  "coins": {
   "ABEL": {
    "id": 397,
@@ -84,12 +84,6 @@
    "algorithm": "DynexSolve",
    "unit": 1000.0,
    "unitLabel": "kh/s"
-  },
-  "EPIC": {
-   "id": 438,
-   "algorithm": "ProgPow",
-   "unit": 1000000.0,
-   "unitLabel": "Mh/s"
   },
   "ERG": {
    "id": 340,
