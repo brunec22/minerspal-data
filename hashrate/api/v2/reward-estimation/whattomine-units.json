@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T17:26:58Z",
+ "updatedAt": "2026-12-05T01:23:44Z",
  "coins": {
   "ABEL": {
    "id": 397,
@@ -252,12 +252,6 @@
    "algorithm": "CryptoNightGPU",
    "unit": 1000.0,
    "unitLabel": "kh/s"
-  },
-  "VRSC": {
-   "id": 333,
-   "algorithm": "VerusHash",
-   "unit": 1000000.0,
-   "unitLabel": "Mh/s"
   },
   "VTC": {
    "id": 5,
