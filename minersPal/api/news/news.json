@@ -1,6 +1,113 @@
 {
  "results": [
   {
+   "slug": "top-weekly-crypto-news-bitcoin-suffers-record-4-billion-capitulation-ripple-acce",
+   "title": "Top Weekly Crypto News: Bitcoin Suffers Record $4 Billion Capitulation, Ripple Accelerates Quantum-Safety Plans, XRPL Lending Upgrade Delayed",
+   "description": "This Week’s Top Stories: November 30 – December 4.",
+   "published_at": "2026-12-07T01:26:26Z",
+   "created_at": "2026-12-07T01:26:26Z",
+   "url": "https://u.today/top-weekly-crypto-news-bitcoin-suffers-record-4-billion-capitulation-ripple-accelerates-quantum",
+   "source": "U.Today",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters",
+   "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+   "description": "Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the request of the US National Security Agency.",
+   "published_at": "2026-12-07T00:57:00Z",
+   "created_at": "2026-12-07T00:57:00Z",
+   "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96Z1J3CV893ZSX8XSEYEYZW/hi-irs-crypto-broker-rules-explained-1.jpg"
+  },
+  {
+   "slug": "xrp-and-shiba-inu-shib-price-analysis-for-december-7-market-s-chance-to-make-it-",
+   "title": "XRP and Shiba Inu (SHIB) Price Analysis for December 7: Market's Chance to Make It Back",
+   "description": "XRP and Shiba Inu are attempting to rebound after a brutal market-wide sell-off, but persistent bearish trends and unresolved quantum-security concerns leave their recovery prospects uncertain.",
+   "published_at": "2026-12-07T00:01:00Z",
+   "created_at": "2026-12-07T00:01:00Z",
+   "url": "https://u.today/price-analysis/xrp-and-shiba-inu-shib-price-analysis-for-december-7-markets-chance-to-make-it-back",
+   "source": "U.Today",
+   "category": "Markets",
+   "coins": [
+    "XRP",
+    "SHIB"
+   ]
+  },
+  {
+   "slug": "cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says",
+   "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+   "description": "Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning.",
+   "published_at": "2026-12-06T23:49:31Z",
+   "created_at": "2026-12-06T23:49:31Z",
+   "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96VXX2TNB9MNAN2GM37R951/hi-someone-drained-your-exchange-account-heres-the-emergency-playbook.jpg",
+   "category": "Altcoins"
+  },
+  {
+   "slug": "kobeissi-says-bitcoin-isn-t-dead-after-the-quantum-sell-off-but-won-t-call-a-bot",
+   "title": "Kobeissi Says Bitcoin Isn’t Dead After the Quantum Sell-Off, but Won’t Call a Bottom",
+   "description": "The analysts still expect more selling, while gold has already given back most of its gains.",
+   "published_at": "2026-12-06T23:45:57Z",
+   "created_at": "2026-12-06T23:45:57Z",
+   "url": "https://cryptopotato.com/kobeissi-says-bitcoin-isnt-dead-after-the-quantum-sell-off-but-wont-call-a-bottom/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2024/08/Bitcoin_Darkness.jpg",
+   "category": "Markets",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodler-s-digest",
+   "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+   "description": "The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and politicians believe AI may be uncovering attacks already known to the NSA.",
+   "published_at": "2026-12-06T23:18:18Z",
+   "created_at": "2026-12-06T23:18:18Z",
+   "url": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96K0GYCS8MRXPFTPDS193Y4/screenshot-2026-12-07-080840.jpg"
+  },
+  {
+   "slug": "saylor-says-bitcoin-remains-secure-against-quantum-threats-hints-at-strategy-btc",
+   "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+   "description": "Saylor says Bitcoin's cryptography remains secure against quantum threats and backs an optional \"Quantum Transition,\" while hinting at more BTC buys.",
+   "published_at": "2026-12-06T22:39:01Z",
+   "created_at": "2026-12-06T22:39:01Z",
+   "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2235778540-scaled.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "kraken-clears-a-federal-hurdle-to-offer-fund-managers-a-second-us-custody-option",
+   "title": "Kraken clears a federal hurdle to offer fund managers a second US custody option",
+   "description": "Payward says it received conditional OCC approval for a trust company that would join Kraken’s Wyoming bank as a custody option for Prime clients. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The…",
+   "published_at": "2026-12-06T22:10:21Z",
+   "created_at": "2026-12-06T22:10:21Z",
+   "url": "https://cryptoslate.com/kraken-clears-a-federal-hurdle-to-offer-fund-managers-a-second-us-custody-option/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/kraken-custody-blueprint.webp",
+   "category": "Markets"
+  },
+  {
+   "slug": "nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and",
+   "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+   "description": "The report follows OpenAI and Anthropic's disclosure on Saturday that their unreleased models found weaknesses in some internet cryptography.",
+   "published_at": "2026-12-06T21:53:21Z",
+   "created_at": "2026-12-06T21:53:21Z",
+   "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-57585409.jpg"
+  },
+  {
    "slug": "base-s-quantum-security-plan-puts-wallet-signatures-and-ethereum-withdrawals-on-",
    "title": "Base’s quantum-security plan puts wallet signatures and Ethereum withdrawals on separate timelines",
    "description": "Base targets early 2027 for new account signatures, while its standard bridge still relies on proofs and a separate payout on Ethereum. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
@@ -395,16 +502,6 @@
    ]
   },
   {
-   "slug": "ai-agents-reached-a-payment-request-in-21-of-190-simulated-romance-scam-runs",
-   "title": "AI agents reached a payment request in 21 of 190 simulated romance-scam runs",
-   "description": "The Dec. 3 preprint recorded no real payments, while a live dating-app case shows where human workers still played a role. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published_at": "2026-12-06T13:10:52Z",
-   "created_at": "2026-12-06T13:10:52Z",
-   "url": "https://cryptoslate.com/ai-agents-reached-a-payment-request-in-21-of-190-simulated-romance-scam-runs/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/romance-scam-payment-request.webp"
-  },
-  {
    "slug": "xrp-price-recovery-starts-revealing-key-levels-for-the-asset",
    "title": "XRP Price Recovery Starts: Revealing Key Levels for the Asset",
    "description": "XRP has fallen to around $0.75 amid a sharp cryptocurrency market sell-off, with quantum-computing fears weighing on sentiment and $0.70 emerging as the next psychological support level.",
@@ -648,67 +745,6 @@
    ]
   },
   {
-   "slug": "openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat",
-   "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-   "description": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.",
-   "published_at": "2026-12-06T07:40:00Z",
-   "created_at": "2026-12-06T07:40:00Z",
-   "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg"
-  },
-  {
-   "slug": "genius-act-stablecoin-rules-for-credit-unions-reach-white-house",
-   "title": "GENIUS Act Stablecoin Rules for Credit Unions Reach White House",
-   "description": "US credit unions are moving closer to a new stablecoin framework after the NCUA submitted its final rule for White House review. Questions remain over withdrawal times and consumer protection.",
-   "published_at": "2026-12-06T07:32:42Z",
-   "created_at": "2026-12-06T07:32:42Z",
-   "url": "https://www.newsbtc.com/regulation/genius-act-stablecoin-rules-white-house/",
-   "source": "NewsBTC",
-   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/genius-act-stablecoin-white-house-featured-750x422.jpg"
-  },
-  {
-   "slug": "peter-schiff-thrives-during-the-crisis-here-s-his-doom-scenario-for-bitcoin-btc",
-   "title": "Peter Schiff Thrives During the Crisis: Here’s His Doom Scenario for Bitcoin (BTC)",
-   "description": "Can BTC collapse to a six-year low?",
-   "published_at": "2026-12-06T06:43:37Z",
-   "created_at": "2026-12-06T06:43:37Z",
-   "url": "https://cryptopotato.com/peter-schiff-thrives-during-the-crisis-heres-his-doom-scenario-for-bitcoin-btc/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2024/04/Peter_Schiff-1.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "strategy-s-bitcoin-loss-hits-27-5-billion-mstr-closes-below-65",
-   "title": "Strategy’s Bitcoin Loss Hits $27.5 Billion, MSTR Closes Below $65",
-   "description": "Michael Saylor’s Strategy is sitting on roughly $27.5 billion in unrealized Bitcoin losses. Its latest disclosures show how it is managing cash and preferred stock payments.",
-   "published_at": "2026-12-06T06:39:35Z",
-   "created_at": "2026-12-06T06:39:35Z",
-   "url": "https://bitcoinist.com/strategy-bitcoin-loss-mstr-stock/",
-   "source": "Bitcoinist",
-   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/strategy-bitcoin-loss-featured-640x360.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "antonopoulos-rejects-bitcoin-going-to-zero-narrative",
-   "title": "Antonopoulos Rejects 'Bitcoin Going to Zero' Narrative",
-   "description": "Legendary Bitcoin educator Andreas Antonopoulos has dismissed fears of Bitcoin going to zero, arguing that the urgency of quantum-proofing the cryptocurrency does not justify the current market panic.",
-   "published_at": "2026-12-06T06:36:18Z",
-   "created_at": "2026-12-06T06:36:18Z",
-   "url": "https://u.today/antonopoulos-rejects-bitcoin-going-to-zero-narrative",
-   "source": "U.Today",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
    "slug": "bitcoin-miners-face-record-pressure-with-hashprice-below-20",
    "title": "Bitcoin Miners Face Record Pressure With Hashprice Below $20",
    "description": "Bitcoin mining revenue per unit of computing power has fallen below $20, putting older mining machines under heavy pressure despite an expected difficulty cut.",
@@ -721,41 +757,7 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "slug": "binance-announces-major-bitcoin-cold-wallet-migration",
-   "title": "Binance Announces Major Bitcoin Cold Wallet Migration",
-   "description": "Binance is moving its Bitcoin holdings to new cold wallets as part of its accelerated post-quantum security efforts.",
-   "published_at": "2026-12-06T05:49:25Z",
-   "created_at": "2026-12-06T05:49:25Z",
-   "url": "https://u.today/binance-announces-major-bitcoin-cold-wallet-migration",
-   "source": "U.Today",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "what-jensen-huang-told-the-senate-key-notes-on-china-chip-smuggling-and-nvidia",
-   "title": "What Jensen Huang Told the Senate: Key Notes on China, Chip Smuggling, and Nvidia",
-   "description": "Here's what Huang said after more than three hours of hostile questioning from both Republicans and Democrats.",
-   "published_at": "2026-12-06T05:25:59Z",
-   "created_at": "2026-12-06T05:25:59Z",
-   "url": "https://cryptopotato.com/what-jensen-huang-told-the-senate-key-notes-on-china-chip-smuggling-and-nvidia/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2026/11/Jensen_Huang2.webp"
-  },
-  {
-   "slug": "algorand-price-jumps-nearly-50-in-three-days-is-algo-quantum-safe",
-   "title": "Algorand Price Jumps Nearly 50% in Three Days. Is ALGO Quantum Safe?",
-   "description": "Algorand has rallied nearly 50% in three days, bringing its quantum-resistant technology into focus. But how much of the network is actually protected?",
-   "published_at": "2026-12-06T03:52:02Z",
-   "created_at": "2026-12-06T03:52:02Z",
-   "url": "https://bitcoinist.com/algorand-price-quantum-security/",
-   "source": "Bitcoinist",
-   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/algorand-quantum-security-featured-640x360.jpg",
-   "category": "Markets"
   }
  ],
- "updatedAt": "2026-12-06T21:49:20Z"
+ "updatedAt": "2026-12-07T03:24:49Z"
 }

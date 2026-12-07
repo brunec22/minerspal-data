@@ -3,11 +3,118 @@
   {
    "slug": "minerspal-dev-feed",
    "title": "[DEV] MinersPal staging news feed",
-   "description": "Staging feed generated 2026-12-06T21:49:20Z. Production users read news.json.",
-   "published_at": "2026-12-06T21:49:20Z",
-   "created_at": "2026-12-06T21:49:20Z",
+   "description": "Staging feed generated 2026-12-07T03:24:49Z. Production users read news.json.",
+   "published_at": "2026-12-07T03:24:49Z",
+   "created_at": "2026-12-07T03:24:49Z",
    "url": "https://github.com/brunec22/minerspal-data",
    "source": "MinersPal"
+  },
+  {
+   "slug": "top-weekly-crypto-news-bitcoin-suffers-record-4-billion-capitulation-ripple-acce",
+   "title": "Top Weekly Crypto News: Bitcoin Suffers Record $4 Billion Capitulation, Ripple Accelerates Quantum-Safety Plans, XRPL Lending Upgrade Delayed",
+   "description": "This Week’s Top Stories: November 30 – December 4.",
+   "published_at": "2026-12-07T01:26:26Z",
+   "created_at": "2026-12-07T01:26:26Z",
+   "url": "https://u.today/top-weekly-crypto-news-bitcoin-suffers-record-4-billion-capitulation-ripple-accelerates-quantum",
+   "source": "U.Today",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters",
+   "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+   "description": "Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the request of the US National Security Agency.",
+   "published_at": "2026-12-07T00:57:00Z",
+   "created_at": "2026-12-07T00:57:00Z",
+   "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96Z1J3CV893ZSX8XSEYEYZW/hi-irs-crypto-broker-rules-explained-1.jpg"
+  },
+  {
+   "slug": "xrp-and-shiba-inu-shib-price-analysis-for-december-7-market-s-chance-to-make-it-",
+   "title": "XRP and Shiba Inu (SHIB) Price Analysis for December 7: Market's Chance to Make It Back",
+   "description": "XRP and Shiba Inu are attempting to rebound after a brutal market-wide sell-off, but persistent bearish trends and unresolved quantum-security concerns leave their recovery prospects uncertain.",
+   "published_at": "2026-12-07T00:01:00Z",
+   "created_at": "2026-12-07T00:01:00Z",
+   "url": "https://u.today/price-analysis/xrp-and-shiba-inu-shib-price-analysis-for-december-7-markets-chance-to-make-it-back",
+   "source": "U.Today",
+   "category": "Markets",
+   "coins": [
+    "XRP",
+    "SHIB"
+   ]
+  },
+  {
+   "slug": "cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says",
+   "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+   "description": "Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning.",
+   "published_at": "2026-12-06T23:49:31Z",
+   "created_at": "2026-12-06T23:49:31Z",
+   "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96VXX2TNB9MNAN2GM37R951/hi-someone-drained-your-exchange-account-heres-the-emergency-playbook.jpg",
+   "category": "Altcoins"
+  },
+  {
+   "slug": "kobeissi-says-bitcoin-isn-t-dead-after-the-quantum-sell-off-but-won-t-call-a-bot",
+   "title": "Kobeissi Says Bitcoin Isn’t Dead After the Quantum Sell-Off, but Won’t Call a Bottom",
+   "description": "The analysts still expect more selling, while gold has already given back most of its gains.",
+   "published_at": "2026-12-06T23:45:57Z",
+   "created_at": "2026-12-06T23:45:57Z",
+   "url": "https://cryptopotato.com/kobeissi-says-bitcoin-isnt-dead-after-the-quantum-sell-off-but-wont-call-a-bottom/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2024/08/Bitcoin_Darkness.jpg",
+   "category": "Markets",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodler-s-digest",
+   "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+   "description": "The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and politicians believe AI may be uncovering attacks already known to the NSA.",
+   "published_at": "2026-12-06T23:18:18Z",
+   "created_at": "2026-12-06T23:18:18Z",
+   "url": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96K0GYCS8MRXPFTPDS193Y4/screenshot-2026-12-07-080840.jpg"
+  },
+  {
+   "slug": "saylor-says-bitcoin-remains-secure-against-quantum-threats-hints-at-strategy-btc",
+   "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+   "description": "Saylor says Bitcoin's cryptography remains secure against quantum threats and backs an optional \"Quantum Transition,\" while hinting at more BTC buys.",
+   "published_at": "2026-12-06T22:39:01Z",
+   "created_at": "2026-12-06T22:39:01Z",
+   "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2235778540-scaled.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "kraken-clears-a-federal-hurdle-to-offer-fund-managers-a-second-us-custody-option",
+   "title": "Kraken clears a federal hurdle to offer fund managers a second US custody option",
+   "description": "Payward says it received conditional OCC approval for a trust company that would join Kraken’s Wyoming bank as a custody option for Prime clients. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The…",
+   "published_at": "2026-12-06T22:10:21Z",
+   "created_at": "2026-12-06T22:10:21Z",
+   "url": "https://cryptoslate.com/kraken-clears-a-federal-hurdle-to-offer-fund-managers-a-second-us-custody-option/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/kraken-custody-blueprint.webp",
+   "category": "Markets"
+  },
+  {
+   "slug": "nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and",
+   "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+   "description": "The report follows OpenAI and Anthropic's disclosure on Saturday that their unreleased models found weaknesses in some internet cryptography.",
+   "published_at": "2026-12-06T21:53:21Z",
+   "created_at": "2026-12-06T21:53:21Z",
+   "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-57585409.jpg"
   },
   {
    "slug": "base-s-quantum-security-plan-puts-wallet-signatures-and-ethereum-withdrawals-on-",
@@ -404,16 +511,6 @@
    ]
   },
   {
-   "slug": "ai-agents-reached-a-payment-request-in-21-of-190-simulated-romance-scam-runs",
-   "title": "AI agents reached a payment request in 21 of 190 simulated romance-scam runs",
-   "description": "The Dec. 3 preprint recorded no real payments, while a live dating-app case shows where human workers still played a role. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published_at": "2026-12-06T13:10:52Z",
-   "created_at": "2026-12-06T13:10:52Z",
-   "url": "https://cryptoslate.com/ai-agents-reached-a-payment-request-in-21-of-190-simulated-romance-scam-runs/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/romance-scam-payment-request.webp"
-  },
-  {
    "slug": "xrp-price-recovery-starts-revealing-key-levels-for-the-asset",
    "title": "XRP Price Recovery Starts: Revealing Key Levels for the Asset",
    "description": "XRP has fallen to around $0.75 amid a sharp cryptocurrency market sell-off, with quantum-computing fears weighing on sentiment and $0.70 emerging as the next psychological support level.",
@@ -782,7 +879,7 @@
   {
    "slug": "xrp-ledger-is-on-the-rise-can-xrp-defy-crypto-market",
    "title": "XRP Ledger Is On the Rise: Can XRP Defy Crypto Market?",
-   "description": "The XRP Ledger is expanding beyond cross-border payments, with new institutional partnerships, tokenization initiatives and DeFi development. However, the postponement of its proposed native lending protocol highlights the technical challenges facing the.",
+   "description": "The XRP Ledger is expanding beyond cross-border payments, with new institutional partnerships, tokenization initiatives and DeFi development. However, the postponement of its proposed native lending protocol highlights the technical challenges.",
    "published_at": "2026-12-06T02:27:52Z",
    "created_at": "2026-12-06T02:27:52Z",
    "url": "https://u.today/opinions/xrp-ledger-is-on-the-rise-can-xrp-defy-crypto-market",
@@ -1816,111 +1913,7 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "slug": "bitcoin-crashes-below-50k-as-crypto-fear-hits-record-low-what-s-next",
-   "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
-   "description": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
-   "published_at": "2026-12-04T18:44:59Z",
-   "created_at": "2026-12-04T18:44:59Z",
-   "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
-   "source": "Decrypt",
-   "image": "https://cdn.decrypt.co/wp-content/uploads/2026/10/panic-decrypt-style-02-gID_7.jpg",
-   "category": "Markets",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "blessing-in-disguise-here-s-why-ethereum-eth-may-explode-soon",
-   "title": "Blessing in Disguise? Here’s Why Ethereum (ETH) May Explode Soon",
-   "description": "\"The next massive bull run starts from here,\" one analyst speculated.",
-   "published_at": "2026-12-04T18:22:25Z",
-   "created_at": "2026-12-04T18:22:25Z",
-   "url": "https://cryptopotato.com/blessing-in-disguise-heres-why-ethereum-eth-may-explode-soon/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2026/07/ETH_CB-11.jpg",
-   "category": "Altcoins",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "slug": "standard-chartered-halves-bitcoin-price-targets-through-2030-on-ai-and-quantum-r",
-   "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
-   "description": "Standard Chartered has halved its bitcoin price forecasts for 2027 through 2030, citing advances in AI and quantum computing.",
-   "published_at": "2026-12-04T18:22:11Z",
-   "created_at": "2026-12-04T18:22:11Z",
-   "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
-   "source": "The Block",
-   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1767317006-e1796407123335.jpg",
-   "category": "Markets",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "elon-musk-says-bitcoin-faces-no-immediate-risk-from-ai-as-crypto-security-fears-",
-   "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-   "description": "Tesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings about AI’s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two years.",
-   "published_at": "2026-12-04T18:15:47Z",
-   "created_at": "2026-12-04T18:15:47Z",
-   "url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
-   "source": "Decrypt",
-   "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "bitcoin-plummets-below-50k-for-the-first-time-since-august-2024-as-liquidations-",
-   "title": "Bitcoin Plummets Below $50K for the First Time Since August 2024 as Liquidations Skyrocket",
-   "description": "It almost felt inevitable after the massive price declines lately.",
-   "published_at": "2026-12-04T18:08:30Z",
-   "created_at": "2026-12-04T18:08:30Z",
-   "url": "https://cryptopotato.com/bitcoin-plummets-below-50k-for-the-first-time-since-august-2024-as-liquidations-skyrocket/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2024/01/Bitcoin_red_cover-1.jpg",
-   "category": "Markets",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "cftc-sets-out-public-interest-test-for-prediction-markets",
-   "title": "CFTC sets out public-interest test for prediction markets",
-   "description": "The rule comes as the US Senate advances nominees who would restore bipartisan representation at both the SEC and CFTC.",
-   "published_at": "2026-12-04T17:48:49Z",
-   "created_at": "2026-12-04T17:48:49Z",
-   "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90X2NGHAHBE547ST6QCJMP8/hi-prediction-market-cftc-rule-3.png",
-   "category": "Markets"
-  },
-  {
-   "slug": "mark-cuban-turns-bearish-on-bitcoin-but-holds-millions-just-in-case",
-   "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
-   "description": "The billionaire investor says crypto never delivered the apps he expected, but he's keeping a smaller stake in case he's wrong.",
-   "published_at": "2026-12-04T17:36:03Z",
-   "created_at": "2026-12-04T17:36:03Z",
-   "url": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
-   "source": "Decrypt",
-   "image": "https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-mark-cuban-gID_7.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "jed-mccaleb-s-stellar-xlm-just-landed-the-first-sec-registered-sovereign-bond",
-   "title": "Jed McCaleb's Stellar (XLM) Just Landed the First SEC-Registered Sovereign Bond",
-   "description": "The Marshall Islands' USDM1 becomes the first SEC-registered onchain sovereign bond, and Stellar already uses it for citizen UBI payouts.",
-   "published_at": "2026-12-04T17:30:45Z",
-   "created_at": "2026-12-04T17:30:45Z",
-   "url": "https://u.today/jed-mccalebs-stellar-xlm-just-landed-the-first-sec-registered-sovereign-bond",
-   "source": "U.Today"
   }
  ],
- "updatedAt": "2026-12-06T21:49:20Z"
+ "updatedAt": "2026-12-07T03:24:49Z"
 }
