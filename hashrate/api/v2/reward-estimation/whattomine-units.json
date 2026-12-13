@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T15:06:17Z",
+ "updatedAt": "2026-12-13T06:38:50Z",
  "coins": {
   "ABEL": {
    "id": 397,
@@ -210,12 +210,6 @@
    "algorithm": "RandomX",
    "unit": 1000.0,
    "unitLabel": "kh/s"
-  },
-  "QTC": {
-   "id": 450,
-   "algorithm": "Qhash",
-   "unit": 1000000000.0,
-   "unitLabel": "Gh/s"
   },
   "QUAI": {
    "id": 443,
