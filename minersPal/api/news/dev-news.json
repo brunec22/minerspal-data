@@ -3,11 +3,252 @@
   {
    "slug": "minerspal-dev-feed",
    "title": "[DEV] MinersPal staging news feed",
-   "description": "Staging feed generated 2026-12-17T02:20:06Z. Production users read news.json.",
-   "published_at": "2026-12-17T02:20:06Z",
-   "created_at": "2026-12-17T02:20:06Z",
+   "description": "Staging feed generated 2026-12-17T10:55:23Z. Production users read news.json.",
+   "published_at": "2026-12-17T10:55:23Z",
+   "created_at": "2026-12-17T10:55:23Z",
    "url": "https://github.com/brunec22/minerspal-data",
    "source": "MinersPal"
+  },
+  {
+   "slug": "zec-and-link-rebound-8-btc-eyes-45k-market-watch",
+   "title": "ZEC and LINK Rebound 8%, BTC Eyes $45K: Market Watch",
+   "description": "Other notable gainers today include LIT, ENA, and PUMP.",
+   "published_at": "2026-12-17T10:15:52Z",
+   "created_at": "2026-12-17T10:15:52Z",
+   "url": "https://cryptopotato.com/zec-and-link-rebound-8-btc-eyes-45k-market-watch/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2024/01/BTC_LINK_MW.jpg",
+   "category": "Markets",
+   "coins": [
+    "BTC",
+    "ZEC"
+   ]
+  },
+  {
+   "slug": "kraken-parent-payward-tokenizes-88-hong-kong-listed-equities-via-xstocks-eyes-so",
+   "title": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
+   "description": "xStocks plans to tokenize additional Hong Kong-listed equities before expanding to South Korea and other Asia-Pacific markets.",
+   "published_at": "2026-12-17T09:56:37Z",
+   "created_at": "2026-12-17T09:56:37Z",
+   "url": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2229665846-scaled.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "coinbase-brings-blackrock-s-stock-gold-and-treasury-etfs-to-a-market-that-never-",
+   "title": "Coinbase brings BlackRock’s stock, gold and Treasury ETFs to a market that never closes",
+   "description": "The Base tokens give eligible investors outside the U.S. round-the-clock access to Treasury, equity and gold exposure. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published_at": "2026-12-17T09:30:26Z",
+   "created_at": "2026-12-17T09:30:26Z",
+   "url": "https://cryptoslate.com/coinbase-brings-blackrocks-stock-gold-and-treasury-etfs-to-a-market-that-never-closes/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-exposure-prism.webp",
+   "category": "Markets"
+  },
+  {
+   "slug": "zcash-activates-quantum-resistant-payments-in-latest-network-upgrade",
+   "title": "Zcash activates quantum-resistant payments in latest network upgrade",
+   "description": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
+   "published_at": "2026-12-17T09:26:02Z",
+   "created_at": "2026-12-17T09:26:02Z",
+   "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QD479E84FW5KWH0FVCRS42/hi-how-zcash-went-from-low-profile-token-to-the-most-searched-asset-in-november-2.jpg",
+   "category": "Mining",
+   "coins": [
+    "ZEC"
+   ]
+  },
+  {
+   "slug": "a-slap-in-the-face-xrp-holders-turn-on-ripple-over-rlusd-s-second-birthday",
+   "title": "‘A Slap in the Face’: XRP Holders Turn on Ripple Over RLUSD’s Second Birthday",
+   "description": "Critics contrasted the stablecoin's growth to about $3B in market cap with XRP's dump to around $0.75. Neverhtless, many still congratulaed Ripple.",
+   "published_at": "2026-12-17T09:08:52Z",
+   "created_at": "2026-12-17T09:08:52Z",
+   "url": "https://cryptopotato.com/a-slap-in-the-face-xrp-holders-turn-on-ripple-over-rlusds-second-birthday/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2025/08/Ripple_Divide.jpg",
+   "category": "Altcoins",
+   "coins": [
+    "XRP"
+   ]
+  },
+  {
+   "slug": "bitcoin-reclaims-45k-as-tech-stocks-rally-on-us-china-chip-optimism",
+   "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "description": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
+   "published_at": "2026-12-17T08:17:35Z",
+   "created_at": "2026-12-17T08:17:35Z",
+   "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1DJZ4SZ7N2QVWH79NE341M/hi-japan-ipo-stocks-explained2-1.jpg",
+   "category": "Markets",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "charles-hoskinson-wants-cardano-executives-to-get-rich-by-making-ada-holders-ric",
+   "title": "Charles Hoskinson wants Cardano executives to get rich by making ADA holders richer",
+   "description": "A new foundation built around Intersect would receive the trademark under his proposal, while Cardano’s on-chain voters would still approve withdrawals. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get…",
+   "published_at": "2026-12-17T08:10:45Z",
+   "created_at": "2026-12-17T08:10:45Z",
+   "url": "https://cryptoslate.com/charles-hoskinson-wants-cardano-executives-to-get-rich-by-making-ada-holders-richer/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/cardano-trademark-bookbinding.webp",
+   "category": "Altcoins",
+   "coins": [
+    "ADA"
+   ]
+  },
+  {
+   "slug": "bitcoin-s-2028-halving-could-put-miners-under-historic-pressure-unless-btc-explo",
+   "title": "Bitcoin’s 2028 Halving Could Put Miners Under Historic Pressure – Unless BTC Explodes Higher",
+   "description": "CryptoQuant founder and CEO Ki Young Ju explained why the next halving could push mining costs toward $124,000 per BTC.",
+   "published_at": "2026-12-17T07:37:37Z",
+   "created_at": "2026-12-17T07:37:37Z",
+   "url": "https://cryptopotato.com/bitcoins-2028-halving-could-put-miners-under-historic-pressure-unless-btc-explodes-higher/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2024/04/Bitcoin_Halving.jpg",
+   "category": "Mining",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "solana-s-anatoly-yakovenko-says-q1-target-for-post-quantum-finality-pretty-easy",
+   "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
+   "description": "However, achieving post-quantum chain liveness on Solana would take longer, as it requires a full upgrade of the underlying cryptography.",
+   "published_at": "2026-12-17T07:16:27Z",
+   "created_at": "2026-12-17T07:16:27Z",
+   "url": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2244047567-scaled-e1797489381305.jpg",
+   "category": "Altcoins",
+   "coins": [
+    "SOL"
+   ]
+  },
+  {
+   "slug": "third-hack-in-54-days-initia-loses-about-3-5m-usdc-but-init-jumps-25",
+   "title": "Third Hack in 54 Days: Initia Loses About 3.5M USDC but INIT Jumps 25%",
+   "description": "The native token has soared by double digits despite the latest security incident.",
+   "published_at": "2026-12-17T06:52:25Z",
+   "created_at": "2026-12-17T06:52:25Z",
+   "url": "https://cryptopotato.com/third-hack-in-54-days-initia-loses-about-3-5m-usdc-but-init-jumps-25/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2023/09/Exploit_hack.jpg",
+   "category": "Altcoins"
+  },
+  {
+   "slug": "here-s-what-happened-in-crypto-today",
+   "title": "Here’s what happened in crypto today",
+   "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published_at": "2026-12-17T06:00:00Z",
+   "created_at": "2026-12-17T06:00:00Z",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "hyperliquid-hype-21shares-50-8m-position-is-56-staked",
+   "title": "Hyperliquid (HYPE): 21Shares’ $50.8M Position Is 56% Staked",
+   "description": "Wallets attributed to 21Shares showed $50.8 million in HYPE in a December 17 snapshot. Net Coinbase transfers and a previous ETF filing explain why token balances matter more than dollar values.",
+   "published_at": "2026-12-17T05:48:42Z",
+   "created_at": "2026-12-17T05:48:42Z",
+   "url": "https://www.newsbtc.com/crypto-news/21shares-hyperliquid-hype-holdings/",
+   "source": "NewsBTC",
+   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/21shares-hyperliquid-hype-holdings-featured-37ee5b427f1f-750x422.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "arthur-hayes-seeks-a-charity-before-his-100k-hype-vs-sol-bet-ends",
+   "title": "Arthur Hayes Seeks a Charity Before His $100K HYPE vs SOL Bet Ends",
+   "description": "Arthur Hayes is seeking education charity suggestions before his $100,000 bet with Kyle Samani ends. HYPE has lost less than SOL in December's sell-off.",
+   "published_at": "2026-12-17T05:41:06Z",
+   "created_at": "2026-12-17T05:41:06Z",
+   "url": "https://bitcoinist.com/arthur-hayes-hype-vs-sol-charity-bet/",
+   "source": "Bitcoinist",
+   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/arthur-hayes-hype-vs-sol-featured-de45c79bc8f1-640x360.jpg",
+   "category": "Altcoins",
+   "coins": [
+    "SOL"
+   ]
+  },
+  {
+   "slug": "xrp-price-plunges-22-5-is-binance-s-selling-pressure-finally-easing",
+   "title": "XRP Price Plunges 22.5%: Is Binance’s Selling Pressure Finally Easing?",
+   "description": "XRP has fallen from about $0.95 to $0.736, even as Binance’s XRP deposit and withdrawal counts have moved much closer together. The latest exchange wallet balances explain why the 95% drop in the transaction gap does not mean selling has stopped.",
+   "published_at": "2026-12-17T05:17:18Z",
+   "created_at": "2026-12-17T05:17:18Z",
+   "url": "https://bitcoinist.com/xrp-price-binance-deposit-gap/",
+   "source": "Bitcoinist",
+   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/xrp-price-binance-deposit-gap-featured-570c7081cde6-640x360.jpg",
+   "category": "Markets",
+   "coins": [
+    "XRP"
+   ]
+  },
+  {
+   "slug": "justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days",
+   "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+   "description": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.",
+   "published_at": "2026-12-17T05:14:29Z",
+   "created_at": "2026-12-17T05:14:29Z",
+   "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA16PRKYHD2TBMF3H5HC4V91/hi-tornado-cash-shows-that-defi-cant-escape-regulation.jpg",
+   "category": "Altcoins"
+  },
+  {
+   "slug": "zcash-nu8-upgrade-goes-live-private-payments-still-face-quantum-risk",
+   "title": "Zcash NU8 Upgrade Goes Live: Private Payments Still Face Quantum Risk",
+   "description": "Zcash activated NU8 at block 3,685,000, introducing quantum-resistant public payments. The upgrade changes older privacy pools and future ZEC supply, but existing holdings do not automatically gain protection.",
+   "published_at": "2026-12-17T05:12:25Z",
+   "created_at": "2026-12-17T05:12:25Z",
+   "url": "https://www.newsbtc.com/altcoin-news/zcash-nu8-upgrade-quantum-resistant-payments/",
+   "source": "NewsBTC",
+   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/zcash-nu8-upgrade-quantum-featured-4c0fea50ea64-750x422.jpg",
+   "coins": [
+    "ZEC"
+   ]
+  },
+  {
+   "slug": "nebraska-sues-crypto-com-and-underdog-prediction-markets-over-sports-contracts",
+   "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
+   "description": "Nebraska sued OG.com, operated by Crypto.com, and Underdog, seeking injunctions to stop what the state calls illegal online sports betting.",
+   "published_at": "2026-12-17T05:09:21Z",
+   "created_at": "2026-12-17T05:09:21Z",
+   "url": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2309099784-scaled.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "coinbase-users-face-major-disruptions-this-weekend-here-s-what-s-happening",
+   "title": "Coinbase Users Face Major Disruptions This Weekend: Here’s What’s Happening",
+   "description": "Key services are expected to be unavailable for around four hours.",
+   "published_at": "2026-12-17T05:02:33Z",
+   "created_at": "2026-12-17T05:02:33Z",
+   "url": "https://cryptopotato.com/coinbase-users-face-major-disruptions-this-weekend-heres-whats-happening/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2026/05/Coinbase_CB-1.jpg"
+  },
+  {
+   "slug": "btc-holders-are-reducing-their-quantum-exposure-ai-research-claims-impractical-w",
+   "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
+   "description": "In today's newsletter, bitcoin's quantum-exposed supply falls by 919,000 BTC, per CryptoQuant; AI research claims a theoretical but impractical way to break Bitcoin's cryptography; and more.",
+   "published_at": "2026-12-17T04:35:00Z",
+   "created_at": "2026-12-17T04:35:00Z",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2185954510-scaled.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
   },
   {
    "slug": "sec-staff-says-certain-defi-lending-activities-don-t-require-registration",
@@ -75,17 +316,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "slug": "here-s-what-happened-in-crypto-today",
-   "title": "Here’s what happened in crypto today",
-   "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published_at": "2026-12-16T22:18:37Z",
-   "created_at": "2026-12-16T22:18:37Z",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-   "category": "Markets"
   },
   {
    "slug": "from-reading-lips-to-guessing-pins-gpt-6-3-astra-is-getting-creepy",
@@ -570,16 +800,6 @@
    ]
   },
   {
-   "slug": "singapore-hospital-recorded-17-fewer-specialist-follow-ups-per-100-patients-in-a",
-   "title": "Singapore hospital recorded 17 fewer specialist follow-ups per 100 patients in AI-assisted allergy care",
-   "description": "The matched study at one hospital counted 90-day return visits and left open how much follow-up care moved elsewhere. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published_at": "2026-12-16T14:30:28Z",
-   "created_at": "2026-12-16T14:30:28Z",
-   "url": "https://cryptoslate.com/singapore-hospital-recorded-17-fewer-specialist-follow-ups-per-100-patients-in-ai-assisted-allergy-care/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/allergy-checkin-care-loop.webp"
-  },
-  {
    "slug": "dutch-senate-passes-tax-on-unrealized-crypto-gains-from-2029",
    "title": "Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029",
    "description": "Bitcoin Magazine Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029 The Dutch Senate passed a new Box 3 wealth tax system that taxes bitcoin held in a personal wallet on its yearly change in value from 2029, while a switch to taxing gains at sale…",
@@ -642,16 +862,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "slug": "why-the-uk-s-24-hour-stablecoin-deadline-could-still-leave-you-waiting-until-mon",
-   "title": "Why the UK’s 24-hour stablecoin deadline could still leave you waiting until Monday",
-   "description": "A valid payment order can satisfy the Bank of England’s deadline, while the payout route determines when the holder can spend the pounds. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
-   "published_at": "2026-12-16T13:30:20Z",
-   "created_at": "2026-12-16T13:30:20Z",
-   "url": "https://cryptoslate.com/why-the-uks-24-hour-stablecoin-deadline-could-still-leave-you-waiting-until-monday/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/sterling-payout-route-junction.webp"
   },
   {
    "slug": "bitcoin-demand-turns-positive-with-61-of-supply-underwater",
@@ -1200,17 +1410,6 @@
    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg"
   },
   {
-   "slug": "senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fa",
-   "title": "Senators press OCC over World Liberty Financial bank charter after WLFI token fall",
-   "description": "The turbulence of President Donald Trump-backed World Liberty Financial’s token last month resurfaced Tuesday.",
-   "published_at": "2026-12-15T20:21:25Z",
-   "created_at": "2026-12-15T20:21:25Z",
-   "url": "https://www.theblock.co/news/regulation/2026-12-15-senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall-455693",
-   "source": "The Block",
-   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2294598652-594x594-1.jpg",
-   "category": "Altcoins"
-  },
-  {
    "slug": "certik-counts-record-9-6b-in-2026-crypto-hack-losses-two-thirds-from-binance-the",
    "title": "CertiK Counts Record $9.6B in 2026 Crypto Hack Losses, Two-Thirds From Binance Theft",
    "description": "Strip out Binance and the second half of 2026 still lost $1.80 billion across 442 incidents, more than the $1.42 billion lost in the whole first half.",
@@ -1316,17 +1515,6 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9X9WDN2FSV4A3A8EFB1X4B4/google-cloud.jpg"
   },
   {
-   "slug": "sec-no-action-letter-opens-the-door-for-wisdomtree-s-tokenized-500-company-etf",
-   "title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
-   "description": "On Tuesday, the SEC's Division of Corporation Finance said it would not recommend charges against WisdomTree for its operation of that ETF.",
-   "published_at": "2026-12-15T17:37:29Z",
-   "created_at": "2026-12-15T17:37:29Z",
-   "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
-   "source": "The Block",
-   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2261265088-594x594-1.jpg",
-   "category": "Markets"
-  },
-  {
    "slug": "ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
    "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
    "description": "Anthropic's stock unlock and Nvidia's leadership drama drove trading on Decrypt, as Bitcoin and Ethereum edged higher and NEAR slid.",
@@ -1370,16 +1558,6 @@
    ]
   },
   {
-   "slug": "coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-it-s-all",
-   "title": "Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’",
-   "description": "Coinbase is accelerating its post-quantum migration after spending 18 months preparing, according to Head of Cryptography Yehuda Lindell.",
-   "published_at": "2026-12-15T16:39:55Z",
-   "created_at": "2026-12-15T16:39:55Z",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628",
-   "source": "The Block",
-   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2013218538-scaled.jpg"
-  },
-  {
    "slug": "coinbase-takes-on-wall-street-with-57-us-stock-perpetuals",
    "title": "Coinbase Takes on Wall Street With 57 US Stock Perpetuals",
    "description": "Coinbase’s US rollout covers 57 stock and ETF perpetual futures, including Tesla, Visa and JPMorgan. The new listings expand its reach into equity trading, but liquidity and customer access will determine their impact.",
@@ -1389,34 +1567,6 @@
    "source": "NewsBTC",
    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/coinbase-stock-perpetuals-featured-259d656abc9e-750x422.jpg",
    "category": "Markets"
-  },
-  {
-   "slug": "bitcoin-supply-in-loss-hits-a-record-12-25-million-btc-after-rally-fails",
-   "title": "Bitcoin Supply in Loss Hits a Record 12.25 Million BTC After Rally Fails",
-   "description": "Bitcoin wiped out its first weekly gain since October within a day. A record 12.25 million BTC is now underwater, while only 6.4% of short-term supply was in profit on December 14.",
-   "published_at": "2026-12-15T16:32:33Z",
-   "created_at": "2026-12-15T16:32:33Z",
-   "url": "https://bitcoinist.com/bitcoin-supply-in-loss-record/",
-   "source": "Bitcoinist",
-   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/bitcoin-supply-in-loss-underwater-featured-cbabc63f5da8-640x360.jpg",
-   "category": "Markets",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "share-of-bitcoin-supply-held-at-a-loss-hits-11-year-high-as-btc-erases-first-wee",
-   "title": "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October",
-   "description": "K33 said some 60.7% of bitcoin’s circulating supply is now held at a loss, the highest proportion since 2015.",
-   "published_at": "2026-12-15T16:05:02Z",
-   "created_at": "2026-12-15T16:05:02Z",
-   "url": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
-   "source": "The Block",
-   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1472939339-e1797349355177.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
   },
   {
    "slug": "ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
@@ -1505,17 +1655,6 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XSR2FT6SXTJQ08TF9N7P67/bybit-runner-artwork.png"
   },
   {
-   "slug": "hong-kong-taps-wholesale-cbdc-for-after-hours-derivatives-trading",
-   "title": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
-   "description": "Hong Kong’s new wholesale CBDC payment system supports after-hours derivatives trading ahead of a planned 75-minute session extension in March 2027.",
-   "published_at": "2026-12-15T13:17:47Z",
-   "created_at": "2026-12-15T13:17:47Z",
-   "url": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9WVNVSCCY2ACP4VPD2PVWXY/coin-with-cbdc.png",
-   "category": "Markets"
-  },
-  {
    "slug": "4-reasons-why-bitcoin-btc-plunged-below-44k-today",
    "title": "4 Reasons Why Bitcoin (BTC) Plunged Below $44K Today",
    "description": "The ETFs are back in the red, while a Fed President said more hikes are coming next year.",
@@ -1530,16 +1669,6 @@
    ]
   },
   {
-   "slug": "eu-crypto-warning-your-exchange-s-license-may-not-protect-you",
-   "title": "EU Crypto Warning: Your Exchange’s License May Not Protect You",
-   "description": "Europe’s financial watchdog is warning crypto users against unauthorized providers. Even customers of familiar exchanges may lack important legal protections.",
-   "published_at": "2026-12-15T12:55:56Z",
-   "created_at": "2026-12-15T12:55:56Z",
-   "url": "https://bitcoinist.com/eu-crypto-warning/",
-   "source": "Bitcoinist",
-   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/eu-crypto-warning-featured-737e5707f71c-640x360.jpg"
-  },
-  {
    "slug": "us-stablecoin-market-opens-to-new-players-under-the-genius-act",
    "title": "US Stablecoin Market Opens to New Players Under the GENIUS Act",
    "description": "US regulators have opened stablecoin issuer applications to eligible nonbanks, setting the stage for new competition ahead of the January 2027 deadline.",
@@ -1549,16 +1678,6 @@
    "source": "NewsBTC",
    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/us-stablecoin-licensing-featured-3b0b426a5040-750x422.jpg",
    "category": "Markets"
-  },
-  {
-   "slug": "ledger-traces-private-key-vulnerability-to-operating-system-bug",
-   "title": "Ledger traces private key vulnerability to operating system bug",
-   "description": "Ledger revealed that a programming error produced predictable values used in digital signatures, allowing attackers to potentially recover private keys.",
-   "published_at": "2026-12-15T12:49:58Z",
-   "created_at": "2026-12-15T12:49:58Z",
-   "url": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4GRGXKMAHZKV9E9CX9KV3TA/cover-42a2e0df9fac2bb5.jpg"
   },
   {
    "slug": "important-ripple-news-and-xrp-price-update-december-15",
@@ -1585,20 +1704,6 @@
    "image": "https://cryptopotato.com/wp-content/uploads/2026/12/Revised_press_cover_with_payout_note_1797003584M27Gx4ZpoP.jpg"
   },
   {
-   "slug": "tether-s-27-billion-bet-how-much-damage-has-the-bitcoin-crash-done",
-   "title": "Tether’s $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done?",
-   "description": "Tether’s Bitcoin and gold holdings were worth $27.45 billion at the end of September. Bitcoin’s recent crash puts the company's financial cushion to the test.",
-   "published_at": "2026-12-15T12:07:01Z",
-   "created_at": "2026-12-15T12:07:01Z",
-   "url": "https://www.newsbtc.com/bitcoin-news/tether-bitcoin-gold-reserves/",
-   "source": "NewsBTC",
-   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/tether-bitcoin-gold-featured-3471afbf5207-750x422.jpg",
-   "category": "Markets",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
    "slug": "vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
    "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
    "description": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade.",
@@ -1611,17 +1716,6 @@
    "coins": [
     "ETH"
    ]
-  },
-  {
-   "slug": "euroclear-french-central-bank-launch-tokenized-debt-in-322b-market",
-   "title": "Euroclear, French central bank launch tokenized debt in $322B market",
-   "description": "France’s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave.",
-   "published_at": "2026-12-15T11:39:06Z",
-   "created_at": "2026-12-15T11:39:06Z",
-   "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M31SZBB8Q9BGS5MAPPJDRVD8/hi-the-digital-token-how-it-will-impact-the-current-financial-system-ecb-2.jpg",
-   "category": "Markets"
   },
   {
    "slug": "cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2-600-victims",
@@ -1699,17 +1793,6 @@
    "category": "Markets"
   },
   {
-   "slug": "australia-s-crypto-atm-crackdown-wipes-out-70-of-operators",
-   "title": "Australia’s Crypto ATM Crackdown Wipes Out 70% of Operators",
-   "description": "Australia has cancelled Cryptolink’s registration, leaving just three crypto ATM operators in a market that handles around A$275 million annually.",
-   "published_at": "2026-12-15T05:15:02Z",
-   "created_at": "2026-12-15T05:15:02Z",
-   "url": "https://www.newsbtc.com/news/australia-crypto-atm-crackdown/",
-   "source": "NewsBTC",
-   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/australia-crypto-atm-crackdown-cover-49a7a5310a2a-750x422.jpg",
-   "category": "Markets"
-  },
-  {
    "slug": "xrpl-records-fastest-network-upgrade-as-100-of-dunl-validators-adopt-version-3-5",
    "title": "XRPL Records Fastest Network Upgrade as 100% of dUNL Validators Adopt Version 3.5.0",
    "description": "The upgrade includes fixes affecting AMM liquidity tokens, escrow conditions, payment channels, and multi-purpose token calculations.",
@@ -1756,17 +1839,6 @@
    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/10/jonathan-gould-office-of-the-comptroller-of-the-currency-occ-decrypt-style-gID_7.jpg"
   },
   {
-   "slug": "this-token-s-near-total-collapse-exposes-the-risk-of-relying-on-exchange-listing",
-   "title": "This Token’s Near-Total Collapse Exposes the Risk of Relying on Exchange Listings: Analyst",
-   "description": "Acala users have until February 2027 to withdraw external assets, but ACA and KAR will remain on their respective blockchains.",
-   "published_at": "2026-12-14T21:09:15Z",
-   "created_at": "2026-12-14T21:09:15Z",
-   "url": "https://cryptopotato.com/this-tokens-near-total-collapse-exposes-the-risk-of-relying-on-exchange-listings-analyst/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2026/04/crash_cover.png",
-   "category": "Altcoins"
-  },
-  {
    "slug": "openai-launches-skydive-letting-chatgpt-control-your-computer-in-real-time",
    "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
    "description": "OpenAI’s new interface lets users operate desktop applications using voice commands, with action speeds up to 26 times faster than ChatGPT’s previous computer-use capabilities, while maintaining similar levels of accuracy.",
@@ -1786,56 +1858,7 @@
    "source": "Hashrate Index",
    "image": "https://storage.ghost.io/c/5f/b9/5fb98cf7-67da-41b5-a184-b1b39752525f/content/images/2026/12/hero.png",
    "category": "Mining"
-  },
-  {
-   "slug": "polymarket-launches-nex-a-rebuilt-exchange-that-places-orders-about-200x-faster",
-   "title": "Polymarket Launches NEX, a Rebuilt Exchange That Places Orders About 200x Faster",
-   "description": "[PRESS RELEASE – New York, United States, December 14th, 2026] Built from scratch in about four months, the new exchange cuts order times from more than a second to milliseconds and handles 10x the trading volume Orders on Polymarket now go through in…",
-   "published_at": "2026-12-14T19:44:59Z",
-   "created_at": "2026-12-14T19:44:59Z",
-   "url": "https://cryptopotato.com/polymarket-launches-nex-a-rebuilt-exchange-that-places-orders-about-200x-faster/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2026/12/nex_featured_logo_1797271672awHrkpkFUr.jpg",
-   "category": "Markets"
-  },
-  {
-   "slug": "can-cardano-ada-plunge-to-0-10-by-christmas-3-ais-weigh-in",
-   "title": "Can Cardano (ADA) Plunge to $0.10 by Christmas? 3 AIs Weigh In",
-   "description": "Gemini predicted that rather than extending its decline, ADA could stage a Santa Claus rally and climb above $0.15.",
-   "published_at": "2026-12-14T19:38:10Z",
-   "created_at": "2026-12-14T19:38:10Z",
-   "url": "https://cryptopotato.com/can-cardano-ada-plunge-to-0-10-by-christmas-3-ais-weigh-in/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2026/12/ADA_CB-13.jpg",
-   "category": "Altcoins",
-   "coins": [
-    "ADA"
-   ]
-  },
-  {
-   "slug": "bitmine-is-one-weekly-buy-away-from-ending-its-ethereum-streak",
-   "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
-   "description": "The firm added 7,578 ETH to reach 4.99% of supply, leaving it within a week's buy of the 5% cap Tom Lee has vowed to stop at—even as a falling ETH price shrinks the dollar value of its hoard.",
-   "published_at": "2026-12-14T19:36:04Z",
-   "created_at": "2026-12-14T19:36:04Z",
-   "url": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
-   "source": "Decrypt",
-   "image": "https://cdn.decrypt.co/wp-content/uploads/2026/10/tom-lee-decrypt-style-04-gID_7.jpg",
-   "category": "Altcoins",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "slug": "dario-amodei-consults-his-horse-on-big-decisions-and-the-internet-is-having-a-fi",
-   "title": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
-   "description": "Anthropic’s CEO told TIME that he talks through big decisions with his horse. Calypso now has a parody account with tens of thousands of followers and a thriving meme ecosystem.",
-   "published_at": "2026-12-14T19:09:41Z",
-   "created_at": "2026-12-14T19:09:41Z",
-   "url": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day",
-   "source": "Decrypt",
-   "image": "https://cdn.decrypt.co/wp-content/uploads/2026/12/collage-3840x2160-collage-maker-collagephotoapp.com_-gID_7.png"
   }
  ],
- "updatedAt": "2026-12-17T02:20:06Z"
+ "updatedAt": "2026-12-17T10:55:23Z"
 }
