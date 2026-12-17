@@ -1,6 +1,94 @@
 {
  "results": [
   {
+   "slug": "sec-staff-says-certain-defi-lending-activities-don-t-require-registration",
+   "title": "SEC staff says certain DeFi lending activities don’t require registration",
+   "description": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
+   "published_at": "2026-12-17T00:44:15Z",
+   "created_at": "2026-12-17T00:44:15Z",
+   "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg",
+   "category": "Altcoins"
+  },
+  {
+   "slug": "wisdomtree-sees-tokenization-helping-us-etfs-reach-50-trillion-but-liquidity-rem",
+   "title": "WisdomTree sees tokenization helping US ETFs reach $50 trillion, but liquidity remains a major hurdle",
+   "description": "A holder facing a poor after-hours bid could switch the same share to its listed form, then sell through a broker once the account is credited. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The…",
+   "published_at": "2026-12-17T00:10:07Z",
+   "created_at": "2026-12-17T00:10:07Z",
+   "url": "https://cryptoslate.com/wisdomtree-sees-tokenization-helping-us-etfs-reach-50-trillion-but-liquidity-remains-a-major-hurdle/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/wisdomtree-broker-stairway.webp",
+   "category": "Markets"
+  },
+  {
+   "slug": "robinhood-joins-crypto-firms-seeking-us-national-bank-charters",
+   "title": "Robinhood joins crypto firms seeking US national bank charters",
+   "description": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
+   "published_at": "2026-12-16T23:54:23Z",
+   "created_at": "2026-12-16T23:54:23Z",
+   "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3.jpg"
+  },
+  {
+   "slug": "cftc-plan-for-leveraged-crypto-trading-wins-coinbase-support",
+   "title": "CFTC Plan for Leveraged Crypto Trading Wins Coinbase Support",
+   "description": "Coinbase wants customers trading leveraged crypto products to receive the same asset protections as futures clients.",
+   "published_at": "2026-12-16T22:41:49Z",
+   "created_at": "2026-12-16T22:41:49Z",
+   "url": "https://cryptopotato.com/cftc-plan-for-leveraged-crypto-trading-wins-coinbase-support/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2022/06/cftc.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "sec-clarifies-certain-lending-pools-fall-outside-securities-registration-require",
+   "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
+   "description": "The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated.",
+   "published_at": "2026-12-16T22:35:09Z",
+   "created_at": "2026-12-16T22:35:09Z",
+   "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2291185387-594x594-1.jpg"
+  },
+  {
+   "slug": "blackrock-and-fidelity-wipe-out-nearly-all-of-bitcoin-etfs-809-million-rebound",
+   "title": "BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs’ $809 million rebound",
+   "description": "BlackRock and Fidelity accounted for $719 million in net outflows over four sessions through Dec. 15. Just $26.9 million of the three-day rebound remained. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next…",
+   "published_at": "2026-12-16T22:30:22Z",
+   "created_at": "2026-12-16T22:30:22Z",
+   "url": "https://cryptoslate.com/blackrock-and-fidelity-wipe-out-nearly-all-of-bitcoin-etfs-809-million-rebound/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-etf-outflow-tide.webp",
+   "category": "Markets",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "here-s-what-happened-in-crypto-today",
+   "title": "Here’s what happened in crypto today",
+   "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published_at": "2026-12-16T22:18:37Z",
+   "created_at": "2026-12-16T22:18:37Z",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "from-reading-lips-to-guessing-pins-gpt-6-3-astra-is-getting-creepy",
+   "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+   "description": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips.",
+   "published_at": "2026-12-16T22:15:02Z",
+   "created_at": "2026-12-16T22:15:02Z",
+   "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+   "source": "Decrypt",
+   "image": "https://cdn.decrypt.co/wp-content/uploads/2020/01/shutterstock_12431199641-gID_7.jpg"
+  },
+  {
    "slug": "bitcoin-mining-could-make-a-comeback-as-ai-economics-shift-schwab-strategist",
    "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
    "description": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
@@ -10,6 +98,20 @@
    "source": "Cointelegraph",
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9A7GA5KVVYGX94B35R87SB6/hi-top-5-biggest-bitcoin-mining-farms.jpg",
    "category": "Mining",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "alex-thorn-people-will-be-shocked-at-speed-of-bitcoin-s-post-quantum-upgrade",
+   "title": "Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
+   "description": "▶ Bitcoin Magazine Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade Galaxy Digital head of firmwide research Alex Thorn says people will be shocked at how fast Bitcoin's post-quantum upgrade arrives. This post Alex Thorn…",
+   "published_at": "2026-12-16T21:30:12Z",
+   "created_at": "2026-12-16T21:30:12Z",
+   "url": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
+   "source": "Bitcoin Magazine",
+   "image": "https://img.youtube.com/vi/FhEay3yR03s/hqdefault.jpg",
+   "category": "Bitcoin",
    "coins": [
     "BTC"
    ]
@@ -46,6 +148,20 @@
    "image": "https://cryptopotato.com/wp-content/uploads/2026/06/Zcash_ZEC.jpg",
    "coins": [
     "ZEC"
+   ]
+  },
+  {
+   "slug": "willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-up",
+   "title": "Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside”",
+   "description": "▶ Bitcoin Magazine Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside” Commodity Discovery Fund founder Willem Middelkoop sees Bitcoin bottoming near $35,000 before a potential surge into hard assets. This post Willem…",
+   "published_at": "2026-12-16T21:00:20Z",
+   "created_at": "2026-12-16T21:00:20Z",
+   "url": "https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside",
+   "source": "Bitcoin Magazine",
+   "image": "https://img.youtube.com/vi/BRWu3F7EU_s/hqdefault.jpg",
+   "category": "Markets",
+   "coins": [
+    "BTC"
    ]
   },
   {
@@ -519,17 +635,6 @@
    ]
   },
   {
-   "slug": "here-s-what-happened-in-crypto-today",
-   "title": "Here’s what happened in crypto today",
-   "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published_at": "2026-12-16T13:44:09Z",
-   "created_at": "2026-12-16T13:44:09Z",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-   "category": "Markets"
-  },
-  {
    "slug": "why-the-uk-s-24-hour-stablecoin-deadline-could-still-leave-you-waiting-until-mon",
    "title": "Why the UK’s 24-hour stablecoin deadline could still leave you waiting until Monday",
    "description": "A valid payment order can satisfy the Bank of England’s deadline, while the payout route determines when the holder can spend the pounds. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
@@ -618,118 +723,6 @@
    "category": "Markets"
   },
   {
-   "slug": "ethereum-s-quantum-upgrade-could-undermine-one-of-the-biggest-conveniences-of-cr",
-   "title": "Ethereum’s quantum upgrade could undermine one of the biggest conveniences of crypto payments",
-   "description": "In a Hegotá simulation, a legacy approval failed after migration and two routes that asked the wallet to verify a new signature worked. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
-   "published_at": "2026-12-16T12:30:13Z",
-   "created_at": "2026-12-16T12:30:13Z",
-   "url": "https://cryptoslate.com/ethereums-quantum-upgrade-could-undermine-one-of-the-biggest-conveniences-of-crypto-payments/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-wallet-key-compatibility.webp",
-   "category": "Altcoins",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "slug": "once-viral-meme-coin-crashes-50-in-a-day-is-binance-to-blame",
-   "title": "Once-Viral Meme Coin Crashes 50% in a Day: Is Binance to Blame?",
-   "description": "PNUT is now down 99.5% from its ATH registered in late 2024.",
-   "published_at": "2026-12-16T12:02:31Z",
-   "created_at": "2026-12-16T12:02:31Z",
-   "url": "https://cryptopotato.com/once-viral-meme-coin-crashes-50-in-a-day-is-binance-to-blame/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2026/12/PNUT_CB.jpg",
-   "category": "Markets"
-  },
-  {
-   "slug": "margex-launches-prediction-markets-for-event-trading-across-crypto-sports-and-ec",
-   "title": "Margex Launches Prediction Markets for Event Trading Across Crypto, Sports, and Economics",
-   "description": "[PRESS RELEASE – Victoria, Seychelles, December 16th, 2026] Margex, a specialized digital asset trading platform powered by proprietary MP Shield technology, has launched Prediction Markets, enabling users to trade on the outcome of real-world events across…",
-   "published_at": "2026-12-16T11:48:43Z",
-   "created_at": "2026-12-16T11:48:43Z",
-   "url": "https://cryptopotato.com/margex-launches-prediction-markets-for-event-trading-across-crypto-sports-and-economics/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2026/12/Margex_Release_white_1797411243ZmIx80OfzH.jpg",
-   "category": "Markets"
-  },
-  {
-   "slug": "core-lightning-urges-bitcoin-operators-to-upgrade-but-its-newest-release-comes-w",
-   "title": "Core Lightning urges Bitcoin operators to upgrade but its newest release comes with a catch",
-   "description": "The Dec. 15 maintenance release carries the same fixes as v26.12 and retains the bundled Validating Lightning Signer. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published_at": "2026-12-16T11:10:20Z",
-   "created_at": "2026-12-16T11:10:20Z",
-   "url": "https://cryptoslate.com/core-lightning-urges-bitcoin-operators-to-upgrade-but-its-newest-release-comes-with-a-catch/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/lightning-signer-matched-coupling.webp",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "ethereum-whale-hit-by-300m-in-liquidations-still-owes-115m",
-   "title": "Ethereum Whale Hit by $300M in Liquidations, Still Owes $115M",
-   "description": "A major Ethereum borrower reportedly had 221,000 ETH liquidated to cover $289 million in Aave loans. The remaining collateral is still exposed to further liquidation near $1,348.",
-   "published_at": "2026-12-16T11:00:18Z",
-   "created_at": "2026-12-16T11:00:18Z",
-   "url": "https://bitcoinist.com/ethereum-whale-liquidation/",
-   "source": "Bitcoinist",
-   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/ethereum-whale-aave-liquidations-featured-036f3f8b075c-640x360.jpg",
-   "category": "Markets",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "slug": "curve-finance-integrates-chainlink-into-block-oracle-to-work-alongside-layerzero",
-   "title": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
-   "description": "The project opted for a 2-of-3 setup, including the Curve Emergency DAO, to resolve disagreements between Chainlink and LayerZero.",
-   "published_at": "2026-12-16T11:00:00Z",
-   "created_at": "2026-12-16T11:00:00Z",
-   "url": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
-   "source": "The Block",
-   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/curve-finance.png"
-  },
-  {
-   "slug": "2-billion-in-bitcoin-leaves-exchanges-in-the-biggest-weekly-outflow-in-a-year",
-   "title": "$2 Billion in Bitcoin Leaves Exchanges in the Biggest Weekly Outflow in a Year",
-   "description": "Bitcoin recorded 46,601 BTC in net exchange outflows in a week, with nearly half coming on December 15. Futures open interest also fell to a one-year low, but BTC remained under pressure.",
-   "published_at": "2026-12-16T10:54:30Z",
-   "created_at": "2026-12-16T10:54:30Z",
-   "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-outflows-open-interest/",
-   "source": "NewsBTC",
-   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-exchange-outflows-featured-d774426a9344-750x422.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "bitcoin-safe-for-279-trillion-years-new-report-dismisses-ai-and-quantum-threats",
-   "title": "Bitcoin Safe for 279 Trillion Years? New Report Dismisses AI and Quantum Threats",
-   "description": "How real is the quantum threat to Bitcoin?",
-   "published_at": "2026-12-16T10:40:43Z",
-   "created_at": "2026-12-16T10:40:43Z",
-   "url": "https://cryptopotato.com/bitcoin-safe-for-279-trillion-years-new-report-dismisses-ai-and-quantum-threats/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2026/12/Bitcoin_Quantum.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "zksync-votes-to-end-mandatory-tokenholder-approval-for-protocol-upgrades",
-   "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
-   "description": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
-   "published_at": "2026-12-16T10:26:07Z",
-   "created_at": "2026-12-16T10:26:07Z",
-   "url": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z38KGDG022TNJQP326JRNK/hi-blockchain-based-voting-systems-have-potential-despite-security-concerns.jpg"
-  },
-  {
    "slug": "bitcoin-could-fall-to-30k-in-deep-bear-case-analyst-warns",
    "title": "Bitcoin Could Fall to $30K in Deep Bear Case, Analyst Warns",
    "description": "Spot BTC ETF holders are 42% underwater, and public Bitcoin miners are down 27% per BTC mined at current market prices.",
@@ -744,5 +737,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-16T22:10:40Z"
+ "updatedAt": "2026-12-17T02:20:06Z"
 }
