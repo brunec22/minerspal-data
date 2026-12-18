@@ -1,11 +1,124 @@
 {
  "results": [
   {
+   "slug": "zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool",
+   "title": "Zcash activates an opt-in quantum defense for its $8 billion public pool",
+   "description": "ZEC rose about 11% over 24 hours, and holders need a compatible wallet and a new address to use the protection. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published_at": "2026-12-18T01:10:45Z",
+   "created_at": "2026-12-18T01:10:45Z",
+   "url": "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/zcash-transparent-inspection-bay.webp",
+   "category": "Mining",
+   "coins": [
+    "ZEC"
+   ]
+  },
+  {
+   "slug": "block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures",
+   "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "description": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
+   "published_at": "2026-12-18T00:18:02Z",
+   "created_at": "2026-12-18T00:18:02Z",
+   "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22T4WSTAGZ7E6YW1EWZGJDW/dollar-fiat-money-bitcoin-1.jpg",
+   "category": "Bitcoin"
+  },
+  {
+   "slug": "uphold-s-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-t",
+   "title": "Uphold’s new XRP yield product could leave users waiting days to recover their tokens",
+   "description": "The wait can depend on how quickly the vault frees assets and how quickly Flare’s system turns FXRP back into native XRP. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published_at": "2026-12-17T23:50:43Z",
+   "created_at": "2026-12-17T23:50:43Z",
+   "url": "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/01-exit-clock.webp",
+   "category": "Altcoins",
+   "coins": [
+    "XRP"
+   ]
+  },
+  {
+   "slug": "ledger-customer-data-exposed-again-this-time-through-bitcoin-wallet-maker-s-revi",
+   "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+   "description": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.",
+   "published_at": "2026-12-17T22:59:41Z",
+   "created_at": "2026-12-17T22:59:41Z",
+   "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+   "source": "Decrypt",
+   "image": "https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "jack-dorsey-s-block-to-pay-nearly-1-billion-over-cash-app-s-money-laundering-fai",
+   "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+   "description": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years.",
+   "published_at": "2026-12-17T22:41:13Z",
+   "created_at": "2026-12-17T22:41:13Z",
+   "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+   "source": "Decrypt",
+   "image": "https://cdn.decrypt.co/wp-content/uploads/2025/07/jack-dorsey-twitter-square-bitcoin-decrypt-style-gID_7.jpg",
+   "category": "Bitcoin"
+  },
+  {
+   "slug": "solana-s-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-",
+   "title": "Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years",
+   "description": "With activation still pending, the proposed schedule would cut issuance rewards for delegators and reduce dilution for unstaked holders. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
+   "published_at": "2026-12-17T22:40:30Z",
+   "created_at": "2026-12-17T22:40:30Z",
+   "url": "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/solana-issuance-material-trays.webp",
+   "category": "Markets",
+   "coins": [
+    "SOL"
+   ]
+  },
+  {
+   "slug": "us-democrats-put-anti-crypto-army-in-charge-of-key-committees",
+   "title": "US Democrats Put ‘Anti-Crypto Army’ in Charge of Key Committees",
+   "description": "Brown's new Agriculture role gives him oversight of the CFTC, putting crypto derivatives and prediction markets within his committee's reach.",
+   "published_at": "2026-12-17T22:37:14Z",
+   "created_at": "2026-12-17T22:37:14Z",
+   "url": "https://cryptopotato.com/us-democrats-put-anti-crypto-army-in-charge-of-key-committees/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2021/07/ElizabethWarren-1.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
+   "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
+   "description": "▶ Bitcoin Magazine Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin BitHedge founder and managing partner Daniel Holbrook explains why stress in commercial real estate could push capital toward Bitcoin. This post Daniel Holbrook…",
+   "published_at": "2026-12-17T22:27:14Z",
+   "created_at": "2026-12-17T22:27:14Z",
+   "url": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
+   "source": "Bitcoin Magazine",
+   "image": "https://img.youtube.com/vi/aeRmboXM7CU/hqdefault.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-asia-express",
+   "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+   "description": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
+   "published_at": "2026-12-17T22:02:28Z",
+   "created_at": "2026-12-17T22:02:28Z",
+   "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-alley-asia.png"
+  },
+  {
    "slug": "here-s-what-happened-in-crypto-today",
    "title": "Here’s what happened in crypto today",
    "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published_at": "2026-12-17T21:53:05Z",
-   "created_at": "2026-12-17T21:53:05Z",
+   "published_at": "2026-12-17T21:59:21Z",
+   "created_at": "2026-12-17T21:59:21Z",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
    "source": "Cointelegraph",
    "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
@@ -31,33 +144,6 @@
    "url": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
    "source": "Decrypt",
    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/nvidia-logo-decrypt-style-1-gID_7.png"
-  },
-  {
-   "slug": "eth-price-jumps-11-as-s-p-ranks-ethereum-lowest-risk-network",
-   "title": "ETH Price Jumps 11% as S&P Ranks Ethereum Lowest-Risk Network",
-   "description": "Ethereum was trading at $1,488, up 10.58% in 24 hours, after S&P Global Ratings ranked it the lowest-risk network among four assessed for on-chain lending vaults.",
-   "published_at": "2026-12-17T21:33:58Z",
-   "created_at": "2026-12-17T21:33:58Z",
-   "url": "https://u.today/eth-price-jumps-11-as-sp-ranks-ethereum-lowest-risk-network",
-   "source": "U.Today",
-   "category": "Markets",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "slug": "xrp-crushes-ethereum-in-south-korea-official-data-shows",
-   "title": "XRP Crushes Ethereum in South Korea, Official Data Shows",
-   "description": "XRP holdings on South Korean crypto exchanges have eclipsed those of Ethereum, Solana and Dogecoin combined, according to official government data.",
-   "published_at": "2026-12-17T21:30:37Z",
-   "created_at": "2026-12-17T21:30:37Z",
-   "url": "https://u.today/xrp-crushes-ethereum-in-south-korea-official-data-shows",
-   "source": "U.Today",
-   "category": "Altcoins",
-   "coins": [
-    "ETH",
-    "XRP"
-   ]
   },
   {
    "slug": "sec-proposal-gives-wall-street-a-980-000-reason-to-favor-one-stablecoin-over-ano",
@@ -225,15 +311,6 @@
    "coins": [
     "XRP"
    ]
-  },
-  {
-   "slug": "moneygram-tests-quantum-resistant-technology-on-stellar",
-   "title": "MoneyGram Tests Quantum-Resistant Technology on Stellar",
-   "description": "MoneyGram has made history by becoming the first global payments company to complete a post-quantum transaction on Stellar.",
-   "published_at": "2026-12-17T18:46:54Z",
-   "created_at": "2026-12-17T18:46:54Z",
-   "url": "https://u.today/moneygram-tests-quantum-resistant-technology-on-stellar",
-   "source": "U.Today"
   },
   {
    "slug": "the-sec-just-blessed-defi-lending-without-writing-a-rule",
@@ -484,31 +561,6 @@
    ]
   },
   {
-   "slug": "barry-silbert-declares-dawn-of-quantumcurrency-era-with-zcash",
-   "title": "Barry Silbert Declares Dawn of 'Quantumcurrency' Era With Zcash",
-   "description": "Digital Currency Group founder Barry Silbert has hailed Zcash as a pioneer of the post-quantum crypto era following its latest network upgrade.",
-   "published_at": "2026-12-17T16:13:20Z",
-   "created_at": "2026-12-17T16:13:20Z",
-   "url": "https://u.today/barry-silbert-declares-dawn-of-quantumcurrency-era-with-zcash",
-   "source": "U.Today",
-   "coins": [
-    "ZEC"
-   ]
-  },
-  {
-   "slug": "xrp-at-10-000-it-would-dwarf-entire-58-billion-defi-market-flare-ceo-says",
-   "title": "XRP at $10,000? It Would Dwarf Entire $58 Billion DeFi Market, Flare CEO Says",
-   "description": "At $10,000 per XRP, Flare would hold $1.5 trillion with no new coins, CEO Hugo Philion said while urging holders to put their tokens to work.",
-   "published_at": "2026-12-17T16:02:25Z",
-   "created_at": "2026-12-17T16:02:25Z",
-   "url": "https://u.today/xrp-at-10000-it-would-dwarf-entire-58-billion-defi-market-flare-ceo-says",
-   "source": "U.Today",
-   "category": "Markets",
-   "coins": [
-    "XRP"
-   ]
-  },
-  {
    "slug": "cleanspark-sells-7-442-btc-and-secures-585-mw-in-texas-from-ercot",
    "title": "CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT",
    "description": "CleanSpark has sold about 7,442 BTC for $372M and received final ERCOT classifications for 585 MW across its Sealy and Brazoria campuses.",
@@ -565,20 +617,6 @@
    ]
   },
   {
-   "slug": "xrp-flips-ethereum-to-become-south-korea-s-second-largest-crypto-holding",
-   "title": "XRP Flips Ethereum to Become South Korea’s Second-Largest Crypto Holding",
-   "description": "XRP has emerged as South Korea’s second-largest cryptocurrency by holdings value, accounting for 23.5% of the valuation of the country's top crypto assets.",
-   "published_at": "2026-12-17T15:36:44Z",
-   "created_at": "2026-12-17T15:36:44Z",
-   "url": "https://u.today/xrp-flips-ethereum-to-become-south-koreas-second-largest-crypto-holding",
-   "source": "U.Today",
-   "category": "Altcoins",
-   "coins": [
-    "ETH",
-    "XRP"
-   ]
-  },
-  {
    "slug": "bitcoin-price-analysis-is-btc-out-of-the-woods-after-surging-past-45k",
    "title": "Bitcoin Price Analysis: Is BTC Out of the Woods After Surging Past $45K?",
    "description": "Bitcoin has rebounded toward $45K after returning to the lower end of its recent consolidation range. The recovery comes as futures volume remains overheated, suggesting that volatility could persist while the market establishes its next direction. Bitcoin…",
@@ -604,19 +642,6 @@
    "category": "Bitcoin",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "slug": "hyperliquid-hype-just-flipped-binance-s-bnb-at-61-67-billion-in-full-valuation",
-   "title": "Hyperliquid (HYPE) Just Flipped Binance's BNB at $61.67 Billion in Full Valuation",
-   "description": "BNB is still over three times bigger by market cap, but Hyperliquid now leads in fully diluted value and earns more than BNB Smart Chain.",
-   "published_at": "2026-12-17T15:27:10Z",
-   "created_at": "2026-12-17T15:27:10Z",
-   "url": "https://u.today/hyperliquid-hype-just-flipped-binances-bnb-at-6167-billion-in-full-valuation",
-   "source": "U.Today",
-   "category": "Markets",
-   "coins": [
-    "BNB"
    ]
   },
   {
@@ -700,21 +725,6 @@
    "image": "https://bitcoinist.com/wp-content/uploads/2026/12/bitgo-crypto-wallet-quantum-threat-featured-4282a7f84bf8-640x360.jpg"
   },
   {
-   "slug": "ethereum-beats-solana-and-base-in-s-p-s-risk-test-scoring-12-out-of-12",
-   "title": "Ethereum Beats Solana and Base in S&P’s Risk Test, Scoring 12 Out of 12",
-   "description": "Ethereum received the best overall blockchain risk score among four networks assessed by S&P Global. All 12 areas were classified as low risk, ahead of Solana, Arbitrum and Base.",
-   "published_at": "2026-12-17T14:04:36Z",
-   "created_at": "2026-12-17T14:04:36Z",
-   "url": "https://www.newsbtc.com/altcoin-news/ethereum-sp-global-blockchain-risk-assessment/",
-   "source": "NewsBTC",
-   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/ethereum-sp-global-risk-assessment-featured-8416a8ddcee8-750x422.jpg",
-   "category": "Altcoins",
-   "coins": [
-    "ETH",
-    "SOL"
-   ]
-  },
-  {
    "slug": "bitcoin-halving-could-push-mining-costs-to-124-000-is-186-000-btc-next",
    "title": "Bitcoin Halving Could Push Mining Costs to $124,000: Is $186,000 BTC Next?",
    "description": "A new estimate suggests Bitcoin mining costs could double after the 2028 halving. But the $186,000 price scenario depends on more than the block subsidy alone.",
@@ -723,19 +733,6 @@
    "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-halving-mining-cost-186000/",
    "source": "NewsBTC",
    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-halving-mining-crisis-featured-f0e57b43dfeb-750x422.jpg",
-   "category": "Mining",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "2028-halving-could-set-up-332-bitcoin-rally-to-186-000-cryptoquant-ceo-says",
-   "title": "2028 Halving Could Set Up 332% Bitcoin Rally to $186,000, CryptoQuant CEO Says",
-   "description": "Miners lose 27% on every new Bitcoin, and the 2028 halving could double their costs to $124,000, but Ki Young Ju still sees a path to a 4x rally.",
-   "published_at": "2026-12-17T09:28:55Z",
-   "created_at": "2026-12-17T09:28:55Z",
-   "url": "https://u.today/2028-halving-could-set-up-332-bitcoin-rally-to-186000-cryptoquant-ceo-says",
-   "source": "U.Today",
    "category": "Mining",
    "coins": [
     "BTC"
@@ -756,5 +753,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-17T21:59:43Z"
+ "updatedAt": "2026-12-18T01:27:58Z"
 }
