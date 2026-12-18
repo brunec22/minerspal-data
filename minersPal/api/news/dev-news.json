@@ -3,11 +3,152 @@
   {
    "slug": "minerspal-dev-feed",
    "title": "[DEV] MinersPal staging news feed",
-   "description": "Staging feed generated 2026-12-18T01:27:58Z. Production users read news.json.",
-   "published_at": "2026-12-18T01:27:58Z",
-   "created_at": "2026-12-18T01:27:58Z",
+   "description": "Staging feed generated 2026-12-18T08:08:17Z. Production users read news.json.",
+   "published_at": "2026-12-18T08:08:17Z",
+   "created_at": "2026-12-18T08:08:17Z",
    "url": "https://github.com/brunec22/minerspal-data",
    "source": "MinersPal"
+  },
+  {
+   "slug": "ether-reclaims-no-2-spot-from-usdt-as-bitcoin-slips-below-45k",
+   "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+   "description": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
+   "published_at": "2026-12-18T07:24:15Z",
+   "created_at": "2026-12-18T07:24:15Z",
+   "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3X4WBRWQRN3CP6RYNVS6XJ/hi-ethereum-eth-vs-tether.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "bitcoin-investors-face-worst-month-of-losses-since-ftx-collapse",
+   "title": "Bitcoin Investors Face Worst Month of Losses Since FTX Collapse",
+   "description": "Holders who bought BTC months ago are now selling under cost, and December's losses have already doubled November's full month total.",
+   "published_at": "2026-12-18T06:51:25Z",
+   "created_at": "2026-12-18T06:51:25Z",
+   "url": "https://cryptopotato.com/bitcoin-investors-face-worst-month-of-losses-since-ftx-collapse/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2024/01/Bitcoin_Darkness.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "jack-dorsey-s-block-to-pay-964-million-to-settle-doj-anti-money-laundering-charg",
+   "title": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
+   "description": "The DOJ will defer prosecution for three years and seek to dismiss the charges if Block complies with the terms of the agreement.",
+   "published_at": "2026-12-18T06:12:39Z",
+   "created_at": "2026-12-18T06:12:39Z",
+   "url": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1321753374-scaled.jpg"
+  },
+  {
+   "slug": "here-s-what-happened-in-crypto-today",
+   "title": "Here’s what happened in crypto today",
+   "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published_at": "2026-12-18T06:00:00Z",
+   "created_at": "2026-12-18T06:00:00Z",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "jpmorgan-says-quantum-fears-turn-bitcoin-traders-extremely-bearish-justin-drake-",
+   "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
+   "description": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and more.",
+   "published_at": "2026-12-18T05:40:00Z",
+   "created_at": "2026-12-18T05:40:00Z",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-473006008-scaled.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "what-happens-to-bitcoin-if-strategy-dumps-all-its-btc-3-ais-weigh-in",
+   "title": "What Happens to Bitcoin if Strategy Dumps All Its BTC? 3 AIs Weigh In",
+   "description": "\"Once the panic selling is over, Bitcoin will still be Bitcoin,\" Perplexity said.",
+   "published_at": "2026-12-18T05:11:35Z",
+   "created_at": "2026-12-18T05:11:35Z",
+   "url": "https://cryptopotato.com/what-happens-to-bitcoin-if-strategy-dumps-all-its-btc-3-ais-weigh-in/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2026/12/Strategy-AI_CB.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "bitcoin-developers-publish-revised-waystone-quantum-upgrade-proposal-following-c",
+   "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
+   "description": "Bitcoin developers released the revised 'Waystone' proposal, removing the Tripwire feature and expected disabling.",
+   "published_at": "2026-12-18T04:44:13Z",
+   "created_at": "2026-12-18T04:44:13Z",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/michael-fortsch-JjI1w2okMhQ-unsplash-scaled.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "crypto-firms-make-case-for-flexibility-in-ethereum-s-quantum-upgrade",
+   "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+   "description": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
+   "published_at": "2026-12-18T04:43:46Z",
+   "created_at": "2026-12-18T04:43:46Z",
+   "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3PPZJCCNCNM7TMAQZM5GR8/hi-coinbase-wallet-users-can-back-keys-on-google-drive.jpg",
+   "category": "Altcoins",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "slug": "ethereum-s-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-wi",
+   "title": "Ethereum’s January upgrade could leave stETH balances temporarily out of sync with staking rewards",
+   "description": "Ethereum confirmed Jan. 26 for Glamsterdam, giving Lido a tight window to keep stETH balance updates and wstETH conversion rates on schedule. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst…",
+   "published_at": "2026-12-18T03:30:54Z",
+   "created_at": "2026-12-18T03:30:54Z",
+   "url": "https://cryptoslate.com/ethereums-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-with-staking-rewards/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/lido-accounting-dispatch-gap.webp",
+   "category": "Altcoins",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "slug": "no-longer-just-a-crypto-company-coinbase-ceo-brian-armstrong-declares-agentic-fi",
+   "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
+   "description": "Coinbase has already rolled out its in-app AI agents and a feature allowing users to connect their agents to the trading app.",
+   "published_at": "2026-12-18T02:36:49Z",
+   "created_at": "2026-12-18T02:36:49Z",
+   "url": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2249752682-scaled-e1797559632373.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia",
+   "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+   "description": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
+   "published_at": "2026-12-18T01:45:14Z",
+   "created_at": "2026-12-18T01:45:14Z",
+   "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3BQY9GN0C6GSX7YM3BVFM9/hi-an-overview-of-the-cryptocurrency-regulations-in-australia.jpg",
+   "category": "Markets"
   },
   {
    "slug": "zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool",
@@ -121,17 +262,6 @@
    "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest",
    "source": "Cointelegraph",
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-alley-asia.png"
-  },
-  {
-   "slug": "here-s-what-happened-in-crypto-today",
-   "title": "Here’s what happened in crypto today",
-   "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published_at": "2026-12-17T21:59:21Z",
-   "created_at": "2026-12-17T21:59:21Z",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-   "category": "Markets"
   },
   {
    "slug": "base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap",
@@ -699,20 +829,6 @@
    ]
   },
   {
-   "slug": "bitcoin-deposits-at-a-loss-rose-on-binance-as-29-077-btc-left-exchanges-on-net",
-   "title": "Bitcoin deposits at a loss rose on Binance as 29,077 BTC left exchanges on net",
-   "description": "Binance’s BTC/USDT records show sellers initiated far less volume on Dec. 16 UTC than they did on Dec. 5. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published_at": "2026-12-17T14:25:47Z",
-   "created_at": "2026-12-17T14:25:47Z",
-   "url": "https://cryptoslate.com/bitcoin-deposits-at-a-loss-rose-on-binance-as-29077-btc-left-exchanges-on-net/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-exchange-harbor-outflow.webp",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
    "slug": "brazil-senate-passes-bill-to-ring-fence-crypto-customer-funds",
    "title": "Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds",
    "description": "Bitcoin Magazine Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds Brazil’s Senate approved PL 4.932/2023 on Tuesday, a bill that keeps customer cash and bitcoin at crypto firms apart from company assets and sends them back to customers if a firm…",
@@ -1113,20 +1229,6 @@
    "image": "https://cryptopotato.com/wp-content/uploads/2026/05/Coinbase_CB-1.jpg"
   },
   {
-   "slug": "btc-holders-are-reducing-their-quantum-exposure-ai-research-claims-impractical-w",
-   "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
-   "description": "In today's newsletter, bitcoin's quantum-exposed supply falls by 919,000 BTC, per CryptoQuant; AI research claims a theoretical but impractical way to break Bitcoin's cryptography; and more.",
-   "published_at": "2026-12-17T04:35:00Z",
-   "created_at": "2026-12-17T04:35:00Z",
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
-   "source": "The Block",
-   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2185954510-scaled.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
    "slug": "sec-staff-says-certain-defi-lending-activities-don-t-require-registration",
    "title": "SEC staff says certain DeFi lending activities don’t require registration",
    "description": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
@@ -1157,16 +1259,6 @@
    "source": "CryptoPotato",
    "image": "https://cryptopotato.com/wp-content/uploads/2022/06/cftc.jpg",
    "category": "Markets"
-  },
-  {
-   "slug": "sec-clarifies-certain-lending-pools-fall-outside-securities-registration-require",
-   "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
-   "description": "The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated.",
-   "published_at": "2026-12-16T22:35:09Z",
-   "created_at": "2026-12-16T22:35:09Z",
-   "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
-   "source": "The Block",
-   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2291185387-594x594-1.jpg"
   },
   {
    "slug": "from-reading-lips-to-guessing-pins-gpt-6-3-astra-is-getting-creepy",
@@ -1280,17 +1372,6 @@
    ]
   },
   {
-   "slug": "robinhood-seeks-occ-national-trust-bank-charter-to-provide-crypto-custody",
-   "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
-   "description": "Robinhood Markets is seeking a federal bank charter from the Office of the Comptroller of the Currency to offer custody services.",
-   "published_at": "2026-12-16T19:21:42Z",
-   "created_at": "2026-12-16T19:21:42Z",
-   "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
-   "source": "The Block",
-   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2305766397-594x594-1.jpg",
-   "category": "Markets"
-  },
-  {
    "slug": "cathie-wood-buys-the-dip-again-ark-adds-16m-of-coinbase-and-circle-at-one-year-l",
    "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
    "description": "The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh one-year lows.",
@@ -1334,20 +1415,6 @@
    "url": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax",
    "source": "Cointelegraph",
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0C5QPNJ1E7M5F26ZGDGQT8/hi-taxes-on-restricted-crypto-and-options-can-be-confusing-bitcoin-2.png"
-  },
-  {
-   "slug": "bitcoin-supply-exposed-to-quantum-risk-drops-by-919-000-btc-as-coins-move-crypto",
-   "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
-   "description": "Most of the drop came from Binance and Upbit, which moved over 700,000 BTC to addresses with hidden public keys, CryptoQuant said.",
-   "published_at": "2026-12-16T18:12:13Z",
-   "created_at": "2026-12-16T18:12:13Z",
-   "url": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
-   "source": "The Block",
-   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1238502627-scaled.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
   },
   {
    "slug": "vitalik-buterin-glamsterdam-will-help-ethereum-handle-pqai-signature-costs",
@@ -1492,20 +1559,6 @@
    ]
   },
   {
-   "slug": "ai-paper-claims-cryptographic-advance-poses-no-immediate-bitcoin-threat",
-   "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-   "description": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
-   "published_at": "2026-12-16T13:05:34Z",
-   "created_at": "2026-12-16T13:05:34Z",
-   "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZCFGTGJ66RY49229JVJSMN/hi-can-quantum-computers-mine-bitcoin-faster.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
    "slug": "from-apple-shares-to-treasuries-coinbase-adds-blackrock-etfs-to-its-base-lineup",
    "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
    "description": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
@@ -1575,30 +1628,6 @@
    "url": "https://cryptopotato.com/bitcoin-safe-for-279-trillion-years-new-report-dismisses-ai-and-quantum-threats/",
    "source": "CryptoPotato",
    "image": "https://cryptopotato.com/wp-content/uploads/2026/12/Bitcoin_Quantum.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "zksync-votes-to-end-mandatory-tokenholder-approval-for-protocol-upgrades",
-   "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
-   "description": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
-   "published_at": "2026-12-16T10:26:07Z",
-   "created_at": "2026-12-16T10:26:07Z",
-   "url": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z38KGDG022TNJQP326JRNK/hi-blockchain-based-voting-systems-have-potential-despite-security-concerns.jpg"
-  },
-  {
-   "slug": "strategy-admits-strc-overissuance-eyes-cash-for-bitcoin-downturns",
-   "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-   "description": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
-   "published_at": "2026-12-16T10:05:34Z",
-   "created_at": "2026-12-16T10:05:34Z",
-   "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YZ6KK2H7PJKSZ2YEY3JA0M/11111111-2.png",
    "category": "Bitcoin",
    "coins": [
     "BTC"
@@ -1859,31 +1888,7 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "slug": "ethereum-price-analysis-what-s-next-for-eth-as-whales-stay-quiet-and-retail-domi",
-   "title": "Ethereum Price Analysis: What’s Next for ETH as Whales Stay Quiet and Retail Dominates Futures?",
-   "description": "Ethereum remains under heavy selling pressure after failing to sustain its recovery above the $1.5K region. The broader trend is still bearish, but the price is approaching the lower boundary of a descending channel and a major demand area, where a more…",
-   "published_at": "2026-12-15T15:46:18Z",
-   "created_at": "2026-12-15T15:46:18Z",
-   "url": "https://cryptopotato.com/ethereum-price-analysis-whats-next-for-eth-as-whales-stay-quiet-and-retail-dominates-futures/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2026/12/ETH-D-7.jpg",
-   "category": "Markets",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "slug": "how-crypto-payments-make-it-easy-for-businesses-to-serve-global-customers",
-   "title": "How Crypto Payments Make It Easy for Businesses to Serve Global Customers",
-   "description": "In today’s competitive business environment, many businesses look for ways to reach more customers around the world. But attracting customers is one thing; making it easy for them to pay for products and services is another challenge. Traditional payment…",
-   "published_at": "2026-12-15T14:35:03Z",
-   "created_at": "2026-12-15T14:35:03Z",
-   "url": "https://cryptopotato.com/how-crypto-payments-make-it-easy-for-businesses-to-serve-global-customers/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2026/12/enigmoss_sponsored.jpg"
   }
  ],
- "updatedAt": "2026-12-18T01:27:58Z"
+ "updatedAt": "2026-12-18T08:08:17Z"
 }
