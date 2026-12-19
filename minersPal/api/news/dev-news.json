@@ -3,11 +3,116 @@
   {
    "slug": "minerspal-dev-feed",
    "title": "[DEV] MinersPal staging news feed",
-   "description": "Staging feed generated 2026-12-19T18:21:52Z. Production users read news.json.",
-   "published_at": "2026-12-19T18:21:52Z",
-   "created_at": "2026-12-19T18:21:52Z",
+   "description": "Staging feed generated 2026-12-19T22:58:50Z. Production users read news.json.",
+   "published_at": "2026-12-19T22:58:50Z",
+   "created_at": "2026-12-19T22:58:50Z",
    "url": "https://github.com/brunec22/minerspal-data",
    "source": "MinersPal"
+  },
+  {
+   "slug": "names-emails-and-order-details-ledger-warns-customers-of-another-security-incide",
+   "title": "Names, Emails, and Order Details: Ledger Warns Customers of Another Security Incident",
+   "description": "This company statement came just after another warning from a week ago.",
+   "published_at": "2026-12-19T22:48:12Z",
+   "created_at": "2026-12-19T22:48:12Z",
+   "url": "https://cryptopotato.com/names-emails-and-order-details-ledger-warns-customers-of-another-security-incident/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2023/06/ledger_cover.jpg"
+  },
+  {
+   "slug": "audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-explo",
+   "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+   "description": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
+   "published_at": "2026-12-19T21:47:34Z",
+   "created_at": "2026-12-19T21:47:34Z",
+   "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/sasun-bughdaryan-KdCJ1nIkgOU-unsplash-scaled.jpg",
+   "category": "Altcoins"
+  },
+  {
+   "slug": "report-crypto-theft-hits-record-high-as-north-korea-takes-8-billion",
+   "title": "Report: Crypto Theft Hits Record High as North Korea Takes $8 Billion",
+   "description": "North Korean-linked hackers accounted for nearly 86% of stolen crypto value in 2026, despite being connected to only 41 of 350 attacks.",
+   "published_at": "2026-12-19T21:04:09Z",
+   "created_at": "2026-12-19T21:04:09Z",
+   "url": "https://cryptopotato.com/report-crypto-theft-hits-record-high-as-north-korea-takes-8-billion/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2020/12/Hacking-min.jpg"
+  },
+  {
+   "slug": "how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold",
+   "title": "How Solana lost market share even as its tokenized stock trading grew 28-fold",
+   "description": "Solana led by holding addresses, while after-close Tesla and Nvidia quotes showed how the swap route varied by token and trade direction. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
+   "published_at": "2026-12-19T20:30:04Z",
+   "created_at": "2026-12-19T20:30:04Z",
+   "url": "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/solana-trading-loading-platform.webp",
+   "category": "Markets",
+   "coins": [
+    "SOL"
+   ]
+  },
+  {
+   "slug": "japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisa-s-growth-allowan",
+   "title": "Japan could allow Bitcoin ETFs and still leave them out of NISA’s growth allowance",
+   "description": "The coalition’s Dec. 18 proposal would exclude covered crypto funds from NISA if Japan amends its investment-trust rules. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published_at": "2026-12-19T19:30:12Z",
+   "created_at": "2026-12-19T19:30:12Z",
+   "url": "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/japan-bitcoin-etf-passage.webp",
+   "category": "Markets",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "another-fake-interview-trap-hits-crypto-what-the-fbi-found",
+   "title": "Another Fake Interview Trap Hits Crypto: What the FBI Found",
+   "description": "The FBI identified four CITA Lab domains and urged crypto companies to check whether employees had interacted with the fake recruiters.",
+   "published_at": "2026-12-19T19:14:10Z",
+   "created_at": "2026-12-19T19:14:10Z",
+   "url": "https://cryptopotato.com/another-fake-interview-trap-hits-crypto-what-the-fbi-found/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2021/11/FBI.jpg"
+  },
+  {
+   "slug": "gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fu",
+   "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+   "description": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it.",
+   "published_at": "2026-12-19T18:32:21Z",
+   "created_at": "2026-12-19T18:32:21Z",
+   "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kier-in-sight-archives-GJr3JFS5Xls-unsplash-scaled.jpg",
+   "category": "Altcoins"
+  },
+  {
+   "slug": "bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end",
+   "title": "Bitcoin options expire 16 hours apart this Christmas. When does your hedge end?",
+   "description": "CME’s standard December futures and monthly options settle on Christmas Eve, 16 hours before Deribit’s inverse Bitcoin options expire. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
+   "published_at": "2026-12-19T18:30:43Z",
+   "created_at": "2026-12-19T18:30:43Z",
+   "url": "https://cryptoslate.com/bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-christmas-expiry-cover.webp",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "america-s-energy-bottleneck-is-forcing-a-race-for-the-arctic",
+   "title": "America’s Energy Bottleneck is Forcing a Race for the Arctic",
+   "description": "▶ Bitcoin Magazine America’s Energy Bottleneck is Forcing a Race for the Arctic Bitzero CEO Mohammed Bakhashwain says America's energy bottleneck is pushing data center demand north to Norway and Finland. This post America’s Energy Bottleneck is Forcing a…",
+   "published_at": "2026-12-19T18:30:04Z",
+   "created_at": "2026-12-19T18:30:04Z",
+   "url": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
+   "source": "Bitcoin Magazine",
+   "image": "https://img.youtube.com/vi/2zOgSpP1Bfg/hqdefault.jpg",
+   "category": "Bitcoin"
   },
   {
    "slug": "trump-linked-usd1-holders-had-no-claim-on-a-potential-108-million-in-annual-rese",
@@ -272,34 +377,6 @@
    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/usdt-receipt-return-slot.webp"
   },
   {
-   "slug": "bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection",
-   "title": "Bitcoin users may need custodians to prove their wallets have quantum protection",
-   "description": "Waystone would make a hash-based backup optional, so the same address format could represent different defenses against quantum attacks. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
-   "published_at": "2026-12-18T23:40:53Z",
-   "created_at": "2026-12-18T23:40:53Z",
-   "url": "https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-archive-reserve-layer.webp",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-p",
-   "title": "Block estimated suspected unemployment fraud accounted for 15.4% of its Bitcoin profits in one quarter",
-   "description": "A Cash App employee estimated that suspect unemployment payments converted to Bitcoin for withdrawal accounted for 15.4% of Block’s Q2 2020 Bitcoin profits. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next…",
-   "published_at": "2026-12-18T22:30:12Z",
-   "created_at": "2026-12-18T22:30:12Z",
-   "url": "https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/cash-app-audit-dossier.webp",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
    "slug": "block-admits-aml-violations-in-964m-doj-deal-as-filings-flag-weak-bitcoin-monito",
    "title": "Block Admits AML Violations in $964M DOJ Deal as Filings Flag Weak Bitcoin Monitoring",
    "description": "Jack Dorsey's Block admitted criminal AML violations and agreed to a $964 million penalty and forfeiture over Cash App.",
@@ -375,20 +452,6 @@
    "source": "The Block",
    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2302659444-scaled.jpg",
    "category": "Markets"
-  },
-  {
-   "slug": "aave-s-6-000-eth-windfall-from-december-s-crash-could-help-erase-debt-from-an-ap",
-   "title": "Aave’s 6,000 ETH windfall from December’s crash could help erase debt from an April exploit",
-   "description": "TokenLogic proposes drawing up to 39,639 ETH from the DAO’s holdings to help cover the shortfall on Aave’s main Ethereum market. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published_at": "2026-12-18T21:10:16Z",
-   "created_at": "2026-12-18T21:10:16Z",
-   "url": "https://cryptoslate.com/aaves-6000-eth-windfall-from-decembers-crash-could-help-erase-debt-from-an-april-exploit/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/aave-treasury-reserve-tray.webp",
-   "category": "Markets",
-   "coins": [
-    "ETH"
-   ]
   },
   {
    "slug": "texas-adopts-new-power-grid-fees-for-bitcoin-miners-ai-data-centers",
@@ -1204,20 +1267,6 @@
    "category": "Markets"
   },
   {
-   "slug": "daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
-   "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
-   "description": "▶ Bitcoin Magazine Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin BitHedge founder and managing partner Daniel Holbrook explains why stress in commercial real estate could push capital toward Bitcoin. This post Daniel Holbrook…",
-   "published_at": "2026-12-17T22:27:14Z",
-   "created_at": "2026-12-17T22:27:14Z",
-   "url": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
-   "source": "Bitcoin Magazine",
-   "image": "https://img.youtube.com/vi/aeRmboXM7CU/hqdefault.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
    "slug": "north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-asia-express",
    "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
    "description": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
@@ -1459,30 +1508,6 @@
    ]
   },
   {
-   "slug": "bitcoin-fell-32-tokenized-assets-grew-65",
-   "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
-   "description": "The SEC Sets a Two-Year Course for Tokenized Markets The SEC’s top markets official laid out a two-year plan for tokenized securities last week. Jamie Selway, director of the Division of Trading and Markets, told a Dec 9 policy summit that his agenda centers…",
-   "published_at": "2026-12-17T17:00:00Z",
-   "created_at": "2026-12-17T17:00:00Z",
-   "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
-   "source": "The Block",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "eigen-labs-proposes-ending-token-inflation-and-scaling-back-crypto-operations-to",
-   "title": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
-   "description": "Eigen Labs is targeting Feb. 1 to end EIGEN token inflation and plans to burn nearly 60 million tokens, chief growth officer JT Rose told The Block.",
-   "published_at": "2026-12-17T16:55:02Z",
-   "created_at": "2026-12-17T16:55:02Z",
-   "url": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
-   "source": "The Block",
-   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/sreeram-kannan.jpg",
-   "category": "Markets"
-  },
-  {
    "slug": "top-internet-computer-price-predictions-as-icp-collapses-42-monthly",
    "title": "Top Internet Computer Price Predictions as ICP Collapses 42% Monthly",
    "description": "\"ICP will reach $15 in the next 120 days,\" one analyst envisioned.",
@@ -1712,21 +1737,6 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1S61STASSJKJJNBSYS4A9P/hi-crypto-offers-russia-no-way-out-from-western-sanctions.jpg"
   },
   {
-   "slug": "zec-and-link-rebound-8-btc-eyes-45k-market-watch",
-   "title": "ZEC and LINK Rebound 8%, BTC Eyes $45K: Market Watch",
-   "description": "Other notable gainers today include LIT, ENA, and PUMP.",
-   "published_at": "2026-12-17T10:15:52Z",
-   "created_at": "2026-12-17T10:15:52Z",
-   "url": "https://cryptopotato.com/zec-and-link-rebound-8-btc-eyes-45k-market-watch/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2024/01/BTC_LINK_MW.jpg",
-   "category": "Markets",
-   "coins": [
-    "BTC",
-    "ZEC"
-   ]
-  },
-  {
    "slug": "zcash-activates-quantum-resistant-payments-in-latest-network-upgrade",
    "title": "Zcash activates quantum-resistant payments in latest network upgrade",
    "description": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
@@ -1738,34 +1748,6 @@
    "category": "Mining",
    "coins": [
     "ZEC"
-   ]
-  },
-  {
-   "slug": "a-slap-in-the-face-xrp-holders-turn-on-ripple-over-rlusd-s-second-birthday",
-   "title": "‘A Slap in the Face’: XRP Holders Turn on Ripple Over RLUSD’s Second Birthday",
-   "description": "Critics contrasted the stablecoin's growth to about $3B in market cap with XRP's dump to around $0.75. Neverhtless, many still congratulaed Ripple.",
-   "published_at": "2026-12-17T09:08:52Z",
-   "created_at": "2026-12-17T09:08:52Z",
-   "url": "https://cryptopotato.com/a-slap-in-the-face-xrp-holders-turn-on-ripple-over-rlusds-second-birthday/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2025/08/Ripple_Divide.jpg",
-   "category": "Altcoins",
-   "coins": [
-    "XRP"
-   ]
-  },
-  {
-   "slug": "bitcoin-s-2028-halving-could-put-miners-under-historic-pressure-unless-btc-explo",
-   "title": "Bitcoin’s 2028 Halving Could Put Miners Under Historic Pressure – Unless BTC Explodes Higher",
-   "description": "CryptoQuant founder and CEO Ki Young Ju explained why the next halving could push mining costs toward $124,000 per BTC.",
-   "published_at": "2026-12-17T07:37:37Z",
-   "created_at": "2026-12-17T07:37:37Z",
-   "url": "https://cryptopotato.com/bitcoins-2028-halving-could-put-miners-under-historic-pressure-unless-btc-explodes-higher/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2024/04/Bitcoin_Halving.jpg",
-   "category": "Mining",
-   "coins": [
-    "BTC"
    ]
   },
   {
@@ -1882,5 +1864,5 @@
    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/north-korean-hackers-crypto-theft-featured-42070b62306f-750x422.jpg"
   }
  ],
- "updatedAt": "2026-12-19T18:21:52Z"
+ "updatedAt": "2026-12-19T22:58:50Z"
 }
