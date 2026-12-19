@@ -3,11 +3,68 @@
   {
    "slug": "minerspal-dev-feed",
    "title": "[DEV] MinersPal staging news feed",
-   "description": "Staging feed generated 2026-12-19T07:49:59Z. Production users read news.json.",
-   "published_at": "2026-12-19T07:49:59Z",
-   "created_at": "2026-12-19T07:49:59Z",
+   "description": "Staging feed generated 2026-12-19T14:05:27Z. Production users read news.json.",
+   "published_at": "2026-12-19T14:05:27Z",
+   "created_at": "2026-12-19T14:05:27Z",
    "url": "https://github.com/brunec22/minerspal-data",
    "source": "MinersPal"
+  },
+  {
+   "slug": "crypto-market-cap-adds-100b-as-btc-soars-past-47k-and-eth-gains-9-weekend-watch",
+   "title": "Crypto Market Cap Adds $100B as BTC Soars Past $47K and ETH Gains 9%: Weekend Watch",
+   "description": "Alts like SOL and DOGE have marked also massive gains today.",
+   "published_at": "2026-12-19T12:18:23Z",
+   "created_at": "2026-12-19T12:18:23Z",
+   "url": "https://cryptopotato.com/crypto-market-cap-adds-100b-as-btc-soars-past-47k-and-eth-gains-9-weekend-watch/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2024/01/Bitcoin_Ethereum_MW.jpg",
+   "category": "Markets",
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  {
+   "slug": "bitcoin-s-biggest-enemy-is-winning-but-santiment-sees-a-potential-bullish-twist",
+   "title": "Bitcoin’s Biggest Enemy Is Winning, but Santiment Sees a Potential Bullish Twist",
+   "description": "The greenback has surged to a 21-month high while BTC continues to struggle below $50,000. History points to a reversal, though.",
+   "published_at": "2026-12-19T10:19:12Z",
+   "created_at": "2026-12-19T10:19:12Z",
+   "url": "https://cryptopotato.com/bitcoins-biggest-enemy-is-winning-but-santiment-sees-a-potential-bullish-twist/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2021/11/Bitcoin_Dollar.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "ethereum-drops-23-proposals-from-hegot-to-focus-on-quantum-defense-as-bittensor-",
+   "title": "Ethereum Drops 23 Proposals From Hegotá to Focus on Quantum Defense as Bittensor Goes Live",
+   "description": "Bittensor's validators already sign blocks with post-quantum keys, while regular wallet stay classical, backed by an emergency brake.",
+   "published_at": "2026-12-19T08:40:10Z",
+   "created_at": "2026-12-19T08:40:10Z",
+   "url": "https://cryptopotato.com/ethereum-drops-23-proposals-from-hegota-to-focus-on-quantum-defense-as-bittensor-goes-live/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2024/04/Ethereum_Network.jpg",
+   "category": "Altcoins",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "slug": "why-evernorth-needed-20-million-more-xrp-just-to-stand-still",
+   "title": "Why Evernorth needed 20 million more XRP just to stand still",
+   "description": "Anyone holding 100 shares of Evernorth when the company completed its public merger in October held an indirect claim on roughly 607 XRP inside its corporate treasury. Over the following seven weeks, Evernorth bought roughly 28 million more tokens, nudging…",
+   "published_at": "2026-12-19T08:30:39Z",
+   "created_at": "2026-12-19T08:30:39Z",
+   "url": "https://cryptoslate.com/why-evernorth-needed-20-million-more-xrp-just-to-stand-still/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/evernorth-xrp-share-press.webp",
+   "category": "Altcoins",
+   "coins": [
+    "XRP"
+   ]
   },
   {
    "slug": "coming-true-now-kiyosaki-calls-another-crash-as-old-warnings-and-crypto-u-turns-",
@@ -466,20 +523,6 @@
    "source": "CryptoPotato",
    "image": "https://cryptopotato.com/wp-content/uploads/2024/12/market_update_cover_new.jpg",
    "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "i-d-still-keep-buying-btc-if-it-fell-back-to-1-so-what-scares-me-about-this-bitc",
-   "title": "I’d still keep buying BTC if it fell back to $1. So what scares me about this Bitcoin bear market?",
-   "description": "Bitcoin has fallen nearly 68% from its peak, and the Fear & Greed Index is lower than it was at the last two cycle lows. Even if Bitcoin falls to $1, I’ll still be buying as long as I can trust the network. Read the full story on CryptoSlate Understand the…",
-   "published_at": "2026-12-18T16:05:42Z",
-   "created_at": "2026-12-18T16:05:42Z",
-   "url": "https://cryptoslate.com/bitcoin-was-also-down-65-this-far-into-the-last-bear-market-why-does-it-feel-so-much-worse-now/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/cover-1.webp",
-   "category": "Markets",
    "coins": [
     "BTC"
    ]
@@ -1776,20 +1819,6 @@
    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/12/dario-amodei-anthropic-decrypt-style-03-gID_7.jpg"
   },
   {
-   "slug": "46-000-btc-scooped-up-by-whales-is-retail-next",
-   "title": "46,000 BTC Scooped Up by Whales: Is Retail Next?",
-   "description": "Large investors bought more than $2 billion worth of BTC in less than a week.",
-   "published_at": "2026-12-16T19:30:28Z",
-   "created_at": "2026-12-16T19:30:28Z",
-   "url": "https://cryptopotato.com/46000-btc-scooped-up-by-whales-is-retail-next/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2024/09/BTC-Whales_CB.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
    "slug": "cathie-wood-buys-the-dip-again-ark-adds-16m-of-coinbase-and-circle-at-one-year-l",
    "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
    "description": "The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh one-year lows.",
@@ -1809,20 +1838,6 @@
    "url": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
    "source": "Decrypt",
    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/12/DOJ-gID_7.jpg"
-  },
-  {
-   "slug": "vitalik-buterin-glamsterdam-will-help-ethereum-handle-pqai-signature-costs",
-   "title": "Vitalik Buterin: Glamsterdam Will Help Ethereum Handle PQAI Signature Costs",
-   "description": "Glamsterdam has cleared Hoodi, its final testnet, while Hegotá developers have begun testing post-quantum signatures on a joint devnet.",
-   "published_at": "2026-12-16T17:44:09Z",
-   "created_at": "2026-12-16T17:44:09Z",
-   "url": "https://cryptopotato.com/vitalik-buterin-glamsterdam-will-help-ethereum-handle-pqai-signature-costs/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2026/10/Glamsterdam.jpg",
-   "category": "Altcoins",
-   "coins": [
-    "ETH"
-   ]
   },
   {
    "slug": "nvidia-s-jensen-huang-admits-to-more-affairs-as-legal-troubles-mount",
@@ -1857,21 +1872,7 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "slug": "important-cardano-news-and-ada-price-update-december-16",
-   "title": "Important Cardano News and ADA Price Update: December 16",
-   "description": "ADA whales have reportedly accumulated 280 million coins since December 9.",
-   "published_at": "2026-12-16T14:55:38Z",
-   "created_at": "2026-12-16T14:55:38Z",
-   "url": "https://cryptopotato.com/important-cardano-news-and-ada-price-update-december-16/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2026/08/cardano_news_cover.jpg",
-   "category": "Markets",
-   "coins": [
-    "ADA"
-   ]
   }
  ],
- "updatedAt": "2026-12-19T07:49:59Z"
+ "updatedAt": "2026-12-19T14:05:27Z"
 }
