@@ -3,11 +3,145 @@
   {
    "slug": "minerspal-dev-feed",
    "title": "[DEV] MinersPal staging news feed",
-   "description": "Staging feed generated 2026-12-19T14:05:27Z. Production users read news.json.",
-   "published_at": "2026-12-19T14:05:27Z",
-   "created_at": "2026-12-19T14:05:27Z",
+   "description": "Staging feed generated 2026-12-19T18:21:52Z. Production users read news.json.",
+   "published_at": "2026-12-19T18:21:52Z",
+   "created_at": "2026-12-19T18:21:52Z",
    "url": "https://github.com/brunec22/minerspal-data",
    "source": "MinersPal"
+  },
+  {
+   "slug": "trump-linked-usd1-holders-had-no-claim-on-a-potential-108-million-in-annual-rese",
+   "title": "Trump-linked USD1 holders had no claim on a potential $108 million in annual reserve income",
+   "description": "Nearly $2.8 billion backing Donald Trump's USD1 stablecoin was invested in a single Fidelity money market fund at the end of October. At the prevailing interest rate, that investment could have generated $107.6 million a year for the businesses behind the…",
+   "published_at": "2026-12-19T17:30:06Z",
+   "created_at": "2026-12-19T17:30:06Z",
+   "url": "https://cryptoslate.com/trump-stablecoin-reserve-interest/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/usd1-holder-yield-access.webp",
+   "category": "Markets"
+  },
+  {
+   "slug": "eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-overhe",
+   "title": "ETH Price Analysis: Ethereum Breaks Out, but a Heavy Supply Wall Is Waiting Overhead",
+   "description": "Ethereum has rallied toward $1.57K after breaking above a descending channel and moving past a recent daily high. The recovery has improved the short-term structure, with a major supply zone and a concentration of estimated liquidations now sitting overhead…",
+   "published_at": "2026-12-19T17:11:35Z",
+   "created_at": "2026-12-19T17:11:35Z",
+   "url": "https://cryptopotato.com/eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-overhead/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2026/12/ETH-D-9.jpg",
+   "category": "Markets",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "slug": "playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
+   "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
+   "description": "▶ Bitcoin Magazine Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum Real estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin will outperform property once the Fed pivots to lower rates. This post Playing the Fed…",
+   "published_at": "2026-12-19T16:00:11Z",
+   "created_at": "2026-12-19T16:00:11Z",
+   "url": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
+   "source": "Bitcoin Magazine",
+   "image": "https://img.youtube.com/vi/0AGERAchdtE/hqdefault.jpg",
+   "category": "Markets",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "is-bitcoin-s-jump-to-47k-a-relief-bounce-or-something-bigger-analysts-weigh-in",
+   "title": "Is Bitcoin’s Jump to $47K a Relief Bounce or Something Bigger? Analysts Weigh In",
+   "description": "Snetiment has barely budged from the recent 10-year low, and traders remain split on what's next for BTC despite today's impressive rebound.",
+   "published_at": "2026-12-19T16:00:05Z",
+   "created_at": "2026-12-19T16:00:05Z",
+   "url": "https://cryptopotato.com/is-bitcoins-jump-to-47k-a-relief-bounce-or-something-bigger-analysts-weigh-in/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2026/02/BTC_CB-11.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "why-bitcoin-miner-terawulf-is-offering-100-million-toward-kentucky-power-bills",
+   "title": "Why Bitcoin miner TeraWulf is offering $100 million toward Kentucky power bills",
+   "description": "If you're going to put a Bitcoin miner's name on somebody's electricity bill, the best place to do it is probably right next to a minus sign. TeraWulf has negotiated just such a spot on the winter bills of households across eastern Kentucky. Under a deal now…",
+   "published_at": "2026-12-19T15:53:29Z",
+   "created_at": "2026-12-19T15:53:29Z",
+   "url": "https://cryptoslate.com/bitcoin-miner-terawulf-100-million-electricity-bills/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/kentucky-meter-campus-shadow.webp",
+   "category": "Mining",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "bitcoin-loses-ground-to-gold-as-chinese-demand-hits-a-multi-year-high",
+   "title": "Bitcoin Loses Ground to Gold as Chinese Demand Hits a Multi-Year High",
+   "description": "BTC tanked by $20,000 in days amid quantum security concerns, while gold posted some gains. However, Citi questioned the precious metal's capabilities.",
+   "published_at": "2026-12-19T15:06:49Z",
+   "created_at": "2026-12-19T15:06:49Z",
+   "url": "https://cryptopotato.com/bitcoin-loses-ground-to-gold-as-chinese-demand-hits-a-multi-year-high/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2020/11/BitcoinGold-min-1.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "base-and-arbitrum-race-to-quantum-proof-your-crypto-wallet-by-2027",
+   "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+   "description": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
+   "published_at": "2026-12-19T15:01:03Z",
+   "created_at": "2026-12-19T15:01:03Z",
+   "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+   "source": "Decrypt",
+   "image": "https://cdn.decrypt.co/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg",
+   "category": "Altcoins"
+  },
+  {
+   "slug": "paybis-review-2026-fees-and-limits-for-small-ethereum-purchases",
+   "title": "Paybis Review 2026: Fees and Limits for Small Ethereum Purchases",
+   "description": "Buying small amounts of cryptocurrency hasn’t always been easy, as high transaction fees and minimum purchase requirements can make the process expensive or even impossible for some investors. Paybis offers a solution. It allows users to buy Ethereum (ETH) on…",
+   "published_at": "2026-12-19T14:53:54Z",
+   "created_at": "2026-12-19T14:53:54Z",
+   "url": "https://cryptopotato.com/paybis-review-2026-fees-and-limits-for-small-ethereum-purchases/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2026/12/paybis_sponsored2.jpg",
+   "category": "Altcoins",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "slug": "flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change",
+   "title": "Flare is retiring two XRP payment routes at year-end. Which addresses change?",
+   "description": "Wallets using the old routes need to switch to the Core Vault and check the result of each request on Flare. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published_at": "2026-12-19T14:53:26Z",
+   "created_at": "2026-12-19T14:53:26Z",
+   "url": "https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/flare-xrp-vault-intake.webp",
+   "category": "Altcoins",
+   "coins": [
+    "XRP"
+   ]
+  },
+  {
+   "slug": "why-are-lawsuit-tagged-bitcoin-wallets-from-2016-suddenly-moving-6-have-now-empt",
+   "title": "Why Are Lawsuit-Tagged Bitcoin Wallets From 2016 Suddenly Moving? 6 Have Now Emptied",
+   "description": "One of the new wallets was funded in the same 2016 blocks as addresses that moved hours earlier.",
+   "published_at": "2026-12-19T14:38:13Z",
+   "created_at": "2026-12-19T14:38:13Z",
+   "url": "https://cryptopotato.com/why-are-lawsuit-tagged-bitcoin-wallets-from-2016-suddenly-moving-6-have-now-emptied/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2026/09/BTC_CB-27.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
   },
   {
    "slug": "crypto-market-cap-adds-100b-as-btc-soars-past-47k-and-eth-gains-9-weekend-watch",
@@ -325,17 +459,6 @@
    "category": "Markets"
   },
   {
-   "slug": "waymo-s-driverless-cars-record-84-fewer-injury-crash-involvements-than-human-dri",
-   "title": "Waymo’s driverless cars record 84% fewer injury-crash involvements than human drivers",
-   "description": "The robotaxi company’s new comparisons extend beyond its established markets, while a few unresolved cases could double its pooled severe-crash rate. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The…",
-   "published_at": "2026-12-18T20:00:19Z",
-   "created_at": "2026-12-18T20:00:19Z",
-   "url": "https://cryptoslate.com/waymos-driverless-cars-record-84-fewer-injury-crash-involvements-than-human-drivers/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/waymo-six-city-expansion.webp",
-   "category": "Markets"
-  },
-  {
    "slug": "13-years-ago-a-bitcoin-meme-was-born-who-is-still-hodling",
    "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
    "description": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
@@ -372,20 +495,6 @@
    "url": "https://cryptopotato.com/ripple-cto-david-schwartz-backs-open-source-pioneers-attack-on-ai-coding-bans/",
    "source": "CryptoPotato",
    "image": "https://cryptopotato.com/wp-content/uploads/2023/08/ripple_david_cover.jpg"
-  },
-  {
-   "slug": "traders-are-shorting-blackrock-s-bitcoin-etf-at-record-levels-as-its-assets-shri",
-   "title": "Traders are shorting BlackRock’s Bitcoin ETF at record levels as its assets shrink by $30 billion",
-   "description": "Traders held 51.3 million IBIT shares short at the November 30 settlement, before Bitcoin fell roughly another quarter by December 17. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
-   "published_at": "2026-12-18T18:40:46Z",
-   "created_at": "2026-12-18T18:40:46Z",
-   "url": "https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/ibit-short-interest-brace.webp",
-   "category": "Markets",
-   "coins": [
-    "BTC"
-   ]
   },
   {
    "slug": "justin-sun-warns-usd1-is-simply-not-safe-as-world-liberty-ceo-hits-back",
@@ -441,20 +550,6 @@
    "category": "Bitcoin",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "slug": "gemini-s-thin-xrp-order-book-raises-concerns-over-another-potential-price-spike",
-   "title": "Gemini’s thin XRP order book raises concerns over another potential price spike",
-   "description": "RampAtlas put the same Dec. 18 market buy about 0.03% above the midpoint on both Coinbase and Kraken, before fees. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published_at": "2026-12-18T17:25:19Z",
-   "created_at": "2026-12-18T17:25:19Z",
-   "url": "https://cryptoslate.com/geminis-thin-xrp-order-book-raises-concerns-over-another-potential-price-spike/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/gemini-xrp-depth-test.webp",
-   "category": "Markets",
-   "coins": [
-    "XRP"
    ]
   },
   {
@@ -1176,20 +1271,6 @@
    "category": "Markets"
   },
   {
-   "slug": "joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2",
-   "title": "Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Horse” in 2027",
-   "description": "▶ Bitcoin Magazine Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Horse” in 2027 Theya head of growth Joe Consorti warns the Fed risks a massive policy error by hiking rates to fight oil-driven inflation. This post Joe Consorti: Fed…",
-   "published_at": "2026-12-17T20:35:38Z",
-   "created_at": "2026-12-17T20:35:38Z",
-   "url": "https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027",
-   "source": "Bitcoin Magazine",
-   "image": "https://img.youtube.com/vi/sDZ0PExJwYQ/hqdefault.jpg",
-   "category": "Markets",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
    "slug": "jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears",
    "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
    "description": "Several of JPMorgan's bitcoin positioning and flow indicators have moved into \"extreme bearish territory\" amid concerns over the threat quantum computing could pose to Bitcoin.",
@@ -1688,17 +1769,6 @@
    ]
   },
   {
-   "slug": "third-hack-in-54-days-initia-loses-about-3-5m-usdc-but-init-jumps-25",
-   "title": "Third Hack in 54 Days: Initia Loses About 3.5M USDC but INIT Jumps 25%",
-   "description": "The native token has soared by double digits despite the latest security incident.",
-   "published_at": "2026-12-17T06:52:25Z",
-   "created_at": "2026-12-17T06:52:25Z",
-   "url": "https://cryptopotato.com/third-hack-in-54-days-initia-loses-about-3-5m-usdc-but-init-jumps-25/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2023/09/Exploit_hack.jpg",
-   "category": "Altcoins"
-  },
-  {
    "slug": "hyperliquid-hype-21shares-50-8m-position-is-56-staked",
    "title": "Hyperliquid (HYPE): 21Shares’ $50.8M Position Is 56% Staked",
    "description": "Wallets attributed to 21Shares showed $50.8 million in HYPE in a December 17 snapshot. Net Coinbase transfers and a previous ETF filing explain why token balances matter more than dollar values.",
@@ -1737,27 +1807,6 @@
    ]
   },
   {
-   "slug": "coinbase-users-face-major-disruptions-this-weekend-here-s-what-s-happening",
-   "title": "Coinbase Users Face Major Disruptions This Weekend: Here’s What’s Happening",
-   "description": "Key services are expected to be unavailable for around four hours.",
-   "published_at": "2026-12-17T05:02:33Z",
-   "created_at": "2026-12-17T05:02:33Z",
-   "url": "https://cryptopotato.com/coinbase-users-face-major-disruptions-this-weekend-heres-whats-happening/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2026/05/Coinbase_CB-1.jpg"
-  },
-  {
-   "slug": "cftc-plan-for-leveraged-crypto-trading-wins-coinbase-support",
-   "title": "CFTC Plan for Leveraged Crypto Trading Wins Coinbase Support",
-   "description": "Coinbase wants customers trading leveraged crypto products to receive the same asset protections as futures clients.",
-   "published_at": "2026-12-16T22:41:49Z",
-   "created_at": "2026-12-16T22:41:49Z",
-   "url": "https://cryptopotato.com/cftc-plan-for-leveraged-crypto-trading-wins-coinbase-support/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2022/06/cftc.jpg",
-   "category": "Markets"
-  },
-  {
    "slug": "from-reading-lips-to-guessing-pins-gpt-6-3-astra-is-getting-creepy",
    "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
    "description": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips.",
@@ -1768,19 +1817,6 @@
    "image": "https://cdn.decrypt.co/wp-content/uploads/2020/01/shutterstock_12431199641-gID_7.jpg"
   },
   {
-   "slug": "zebra-8-0-0-what-zcash-users-need-to-know-before-nu8",
-   "title": "Zebra 8.0.0: What Zcash Users Need to Know Before NU8",
-   "description": "Zebra node operators must back up their databases before upgrading, as the database conversion cannot be reversed once started.",
-   "published_at": "2026-12-16T21:08:32Z",
-   "created_at": "2026-12-16T21:08:32Z",
-   "url": "https://cryptopotato.com/zebra-8-0-0-what-zcash-users-need-to-know-before-nu8/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2026/06/Zcash_ZEC.jpg",
-   "coins": [
-    "ZEC"
-   ]
-  },
-  {
    "slug": "chinese-researcher-uses-openai-to-attack-bitcoin-s-cryptography-should-holders-b",
    "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
    "description": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
@@ -1789,20 +1825,6 @@
    "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
    "source": "Decrypt",
    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "strategy-s-mstr-plummets-to-near-3-year-low-as-bitcoin-paper-losses-mount",
-   "title": "Strategy’s MSTR Plummets to Near 3-Year Low as Bitcoin Paper Losses Mount",
-   "description": "Strategy made a massive transfer today, while BTC's price tanked as well.",
-   "published_at": "2026-12-16T19:54:33Z",
-   "created_at": "2026-12-16T19:54:33Z",
-   "url": "https://cryptopotato.com/strategys-mstr-plummets-to-near-3-year-low-as-bitcoin-paper-losses-mount/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2025/02/Strategy-3.jpg",
    "category": "Bitcoin",
    "coins": [
     "BTC"
@@ -1858,21 +1880,7 @@
    "url": "https://www.newsbtc.com/crypto-news/north-korean-hackers-crypto-theft-2026/",
    "source": "NewsBTC",
    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/north-korean-hackers-crypto-theft-featured-42070b62306f-750x422.jpg"
-  },
-  {
-   "slug": "bitcoin-keeps-sliding-as-extreme-fear-grips-crypto-market",
-   "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-   "description": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
-   "published_at": "2026-12-16T16:18:09Z",
-   "created_at": "2026-12-16T16:18:09Z",
-   "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
-   "source": "Decrypt",
-   "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png",
-   "category": "Markets",
-   "coins": [
-    "BTC"
-   ]
   }
  ],
- "updatedAt": "2026-12-19T14:05:27Z"
+ "updatedAt": "2026-12-19T18:21:52Z"
 }
