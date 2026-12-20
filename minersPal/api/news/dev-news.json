@@ -3,11 +3,21 @@
   {
    "slug": "minerspal-dev-feed",
    "title": "[DEV] MinersPal staging news feed",
-   "description": "Staging feed generated 2026-12-19T22:58:50Z. Production users read news.json.",
-   "published_at": "2026-12-19T22:58:50Z",
-   "created_at": "2026-12-19T22:58:50Z",
+   "description": "Staging feed generated 2026-12-20T04:52:24Z. Production users read news.json.",
+   "published_at": "2026-12-20T04:52:24Z",
+   "created_at": "2026-12-20T04:52:24Z",
    "url": "https://github.com/brunec22/minerspal-data",
    "source": "MinersPal"
+  },
+  {
+   "slug": "canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rol",
+   "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+   "description": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.",
+   "published_at": "2026-12-19T23:08:53Z",
+   "created_at": "2026-12-19T23:08:53Z",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Canton-post-quantum-header-scaled.jpg"
   },
   {
    "slug": "names-emails-and-order-details-ledger-warns-customers-of-another-security-incide",
@@ -1423,17 +1433,6 @@
    ]
   },
   {
-   "slug": "ondo-perps-adopts-chainlink-data-streams-for-16-us-stock-perps-including-apple-c",
-   "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
-   "description": "Ondo Perps is using Chainlink Data Streams to price 16 perpetual markets on U.S. stocks and ETFs with 24/5 coverage.",
-   "published_at": "2026-12-17T18:05:02Z",
-   "created_at": "2026-12-17T18:05:02Z",
-   "url": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
-   "source": "The Block",
-   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/tyler-prahm-lmV3gJSAgbo-unsplash-scaled.jpg",
-   "category": "Markets"
-  },
-  {
    "slug": "bitcoin-bounces-but-fear-index-stays-low-is-a-double-bottom-forming",
    "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
    "description": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
@@ -1864,5 +1863,5 @@
    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/north-korean-hackers-crypto-theft-featured-42070b62306f-750x422.jpg"
   }
  ],
- "updatedAt": "2026-12-19T22:58:50Z"
+ "updatedAt": "2026-12-20T04:52:24Z"
 }
