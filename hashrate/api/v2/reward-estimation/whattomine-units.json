@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T18:51:41Z",
+ "updatedAt": "2026-12-20T23:52:16Z",
  "coins": {
   "ABEL": {
    "id": 397,
@@ -102,12 +102,6 @@
    "algorithm": "Ethash",
    "unit": 1000000.0,
    "unitLabel": "Mh/s"
-  },
-  "ETI": {
-   "id": 388,
-   "algorithm": "RandomX",
-   "unit": 1000.0,
-   "unitLabel": "kh/s"
   },
   "EVR": {
    "id": 413,
