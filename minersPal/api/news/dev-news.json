@@ -3,11 +3,248 @@
   {
    "slug": "minerspal-dev-feed",
    "title": "[DEV] MinersPal staging news feed",
-   "description": "Staging feed generated 2026-12-22T02:06:19Z. Production users read news.json.",
-   "published_at": "2026-12-22T02:06:19Z",
-   "created_at": "2026-12-22T02:06:19Z",
+   "description": "Staging feed generated 2026-12-22T08:49:01Z. Production users read news.json.",
+   "published_at": "2026-12-22T08:49:01Z",
+   "created_at": "2026-12-22T08:49:01Z",
    "url": "https://github.com/brunec22/minerspal-data",
    "source": "MinersPal"
+  },
+  {
+   "slug": "kleros-already-has-courts-for-ai-agents-and-now-wants-them-to-become-judges",
+   "title": "Kleros already has courts for AI agents and now wants them to become judges",
+   "description": "The DAO and app integrators will have 40% of the vote at full membership as the cooperative shifts work toward AI disputes. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published_at": "2026-12-22T08:30:33Z",
+   "created_at": "2026-12-22T08:30:33Z",
+   "url": "https://cryptoslate.com/kleros-already-has-courts-for-ai-agents-and-now-wants-them-to-become-judges/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/kleros-assembly-open-seats.webp"
+  },
+  {
+   "slug": "bitcoin-exchange-inflows-fell-58-last-christmas-but-the-network-got-busier",
+   "title": "Bitcoin Exchange Inflows Fell 58% Last Christmas but the Network Got Busier",
+   "description": "Bitcoin miners confirmed 26,226 more transactions than usual last Christmas. Two sets of exchange records help explain why deposits went the other way.",
+   "published_at": "2026-12-22T08:15:52Z",
+   "created_at": "2026-12-22T08:15:52Z",
+   "url": "https://bitcoinist.com/bitcoin-exchange-inflows-christmas/",
+   "source": "Bitcoinist",
+   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/bitcoin-christmas-ae2cdb8d62eb-640x360.jpg",
+   "category": "Mining",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "ethereum-open-interest-jumps-20-on-binance-but-only-about-8-in-eth",
+   "title": "Ethereum Open Interest Jumps 20% on Binance but Only About 8% in ETH",
+   "description": "ETH’s price gain explains more than half the rise in Binance futures exposure. On Monday, sellers pushed ether below $1,500 in a single hour.",
+   "published_at": "2026-12-22T08:09:13Z",
+   "created_at": "2026-12-22T08:09:13Z",
+   "url": "https://www.newsbtc.com/altcoin-news/ethereum-open-interest-binance-price-impact/",
+   "source": "NewsBTC",
+   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/ethereum-binance-3b86e4ebfa70-750x422.jpg",
+   "category": "Altcoins",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "slug": "ondo-founder-s-mother-plans-to-hire-new-ceo-after-court-victory",
+   "title": "Ondo founder’s mother plans to hire new CEO after court victory",
+   "description": "Ondo Finance acting chair Kathleen Allman plans to ask the board to search for a permanent CEO following a Delaware court ruling on corporate control.",
+   "published_at": "2026-12-22T07:55:40Z",
+   "created_at": "2026-12-22T07:55:40Z",
+   "url": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAE7FC3DFBN36R2ESMNT0DFY/giving-off-office-badge.jpg"
+  },
+  {
+   "slug": "bitgo-shares-jump-8-after-court-orders-galaxy-digital-to-pay-100-million-over-fa",
+   "title": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
+   "description": "Galaxy terminated the acquisition deal in August 2022, citing BitGo's failure to deliver compliant audited financial statements.",
+   "published_at": "2026-12-22T07:43:19Z",
+   "created_at": "2026-12-22T07:43:19Z",
+   "url": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2277625166-scaled.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "circle-brings-native-usdc-to-canton-with-a-payment-detail-that-could-leave-depos",
+   "title": "Circle brings native USDC to Canton with a payment detail that could leave deposits uncredited",
+   "description": "Eligible Mint customers can move Circle-issued USDC directly, with separate rules for crediting deposits and approving withdrawals. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your…",
+   "published_at": "2026-12-22T07:10:33Z",
+   "created_at": "2026-12-22T07:10:33Z",
+   "url": "https://cryptoslate.com/circle-brings-native-usdc-to-canton-with-a-payment-detail-that-could-leave-deposits-uncredited/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/canton-usdc-dispatch.webp"
+  },
+  {
+   "slug": "bitcoin-selling-pressure-eases-but-sellers-still-lead-by-85m-a-day",
+   "title": "Bitcoin Selling Pressure Eases but Sellers Still Lead by $85M a Day",
+   "description": "Buyers led Bitcoin trading against Tether on Binance for seven straight days. They still ended the week below the price where they started.",
+   "published_at": "2026-12-22T07:01:11Z",
+   "created_at": "2026-12-22T07:01:11Z",
+   "url": "https://bitcoinist.com/bitcoin-selling-pressure-coinbase-binance/",
+   "source": "Bitcoinist",
+   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/bitcoin-selling-f670b95d8dad-640x360.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "bitcoin-realized-losses-hit-a-15-year-high-was-2018-worse",
+   "title": "Bitcoin Realized Losses Hit a 15-Year High. Was 2018 Worse?",
+   "description": "Bitcoin’s 30-day net loss reached 1.49 million BTC. Relative to supply, it was almost a tie with 2018. In 2022, Bitcoin took another 133 days to bottom after its worst reading.",
+   "published_at": "2026-12-22T06:53:54Z",
+   "created_at": "2026-12-22T06:53:54Z",
+   "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-realized-losses-2018-comparison/",
+   "source": "NewsBTC",
+   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-red-26be59be1532-750x422.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "ethereum-price-analysis-eth-s-rejection-at-1-55k-puts-1-25k-on-the-map",
+   "title": "Ethereum Price Analysis: ETH’s Rejection at $1.55K Puts $1.25K on the Map",
+   "description": "Ethereum is pulling back to around $1.47K after its rebound failed once again at the $1.55K resistance, the level that has capped the price for most of December. The rejection comes days after Glamsterdam went live on Hoodi, Ethereum’s last testnet before…",
+   "published_at": "2026-12-22T06:51:22Z",
+   "created_at": "2026-12-22T06:51:22Z",
+   "url": "https://cryptopotato.com/ethereum-price-analysis-eths-rejection-at-1-55k-puts-1-25k-on-the-map/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2026/12/ETH-D-1-1.jpg",
+   "category": "Markets",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "slug": "solana-price-falls-4-56-in-24-hours-erasing-74-of-a-6-day-gain",
+   "title": "Solana Price Falls 4.56% in 24 Hours, Erasing 74% of a 6 Day Gain",
+   "description": "SOL had earned buyers $3.69 per coin in six days. A day later, just 95 cents remained. One corporate seller has explained why it needed cash.",
+   "published_at": "2026-12-22T06:02:41Z",
+   "created_at": "2026-12-22T06:02:41Z",
+   "url": "https://bitcoinist.com/solana-price-six-day-gain-december/",
+   "source": "Bitcoinist",
+   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/solana-week-c40d06428d1e-640x360.jpg",
+   "category": "Markets",
+   "coins": [
+    "SOL"
+   ]
+  },
+  {
+   "slug": "here-s-what-happened-in-crypto-today",
+   "title": "Here’s what happened in crypto today",
+   "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published_at": "2026-12-22T06:00:00Z",
+   "created_at": "2026-12-22T06:00:00Z",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "zcash-price-slips-below-600-after-wiping-out-a-4-day-rally",
+   "title": "Zcash Price Slips Below $600 After Wiping Out a 4 Day Rally",
+   "description": "ZEC gave up four days of gains in two sessions. Trading volume fell each day of the rally, and the latest dip brought buyers back just above last week’s lows.",
+   "published_at": "2026-12-22T05:54:09Z",
+   "created_at": "2026-12-22T05:54:09Z",
+   "url": "https://www.newsbtc.com/altcoin-news/zcash-price-below-600/",
+   "source": "NewsBTC",
+   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/zcash-cliff-f1b2b4f85e66-750x422.jpg",
+   "category": "Markets",
+   "coins": [
+    "ZEC"
+   ]
+  },
+  {
+   "slug": "south-korea-s-largest-bitcoin-treasury-firm-soars-30-on-plans-to-sell-all-btc",
+   "title": "South Korea's Largest Bitcoin Treasury Firm Soars 30% on Plans to Sell All BTC",
+   "description": "South Korea's largest publicly traded Bitcoin holder has seen its shares skyrocket by 30% after announcing plans to part ways with all of its 551.5 BTC.",
+   "published_at": "2026-12-22T05:51:45Z",
+   "created_at": "2026-12-22T05:51:45Z",
+   "url": "https://u.today/south-koreas-largest-bitcoin-treasury-firm-soars-30-on-plans-to-sell-all-btc",
+   "source": "U.Today",
+   "category": "Markets",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "why-withdrawing-from-morpho-could-require-buying-someone-else-s-debt",
+   "title": "Why withdrawing from Morpho could require buying someone else’s debt",
+   "description": "Dec. 21 readings from two Steakhouse vaults show the gap between app liquidity and direct withdrawals before either held Midnight credit. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
+   "published_at": "2026-12-22T05:50:55Z",
+   "created_at": "2026-12-22T05:50:55Z",
+   "url": "https://cryptoslate.com/why-withdrawing-from-morpho-could-require-buying-someone-elses-debt/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/morpho-withdrawal-claim.webp"
+  },
+  {
+   "slug": "xrp-whales-go-quiet-on-binance-but-does-it-mean-less-selling",
+   "title": "XRP Whales Go Quiet on Binance, but Does It Mean Less Selling?",
+   "description": "Binance whale inflows once topped 1 billion XRP in 30 days; the latest total is about 159 million, with some daily readings at zero.",
+   "published_at": "2026-12-22T05:11:23Z",
+   "created_at": "2026-12-22T05:11:23Z",
+   "url": "https://cryptopotato.com/xrp-whales-go-quiet-on-binance-but-does-it-mean-less-selling/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2025/07/Ripple_Binance.jpg",
+   "category": "Altcoins",
+   "coins": [
+    "XRP"
+   ]
+  },
+  {
+   "slug": "strategy-s-saylor-warns-against-rushing-bitcoin-s-quantum-upgrade-ethereum-og-mo",
+   "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+   "description": "In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more.",
+   "published_at": "2026-12-22T04:45:00Z",
+   "created_at": "2026-12-22T04:45:00Z",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Michael_Saylor_54559703245-scaled.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  {
+   "slug": "sofi-s-stablecoin-takes-on-circle-s-usdc-for-institutional-crypto-settlement-at-",
+   "title": "SoFi’s stablecoin takes on Circle’s USDC for institutional crypto settlement at EDX",
+   "description": "The exchange plans to accept SoFiUSD for trading, collateral and daily settlement, with institutional access to SoFi Earn still undated. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
+   "published_at": "2026-12-22T04:40:09Z",
+   "created_at": "2026-12-22T04:40:09Z",
+   "url": "https://cryptoslate.com/sofis-stablecoin-takes-on-circles-usdc-for-institutional-crypto-settlement-at-edx/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/sofi-edx-transfer-rails.webp",
+   "category": "Markets"
+  },
+  {
+   "slug": "bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger",
+   "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+   "description": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.",
+   "published_at": "2026-12-22T03:36:21Z",
+   "created_at": "2026-12-22T03:36:21Z",
+   "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADX3JW7JSMRFR08X6XW9AJP/hi-crypto-bankruptcy-laws-remain-a-mystery-1.jpg"
+  },
+  {
+   "slug": "bitcoin-holders-move-1-6-million-btc-away-from-addresses-with-exposed-public-key",
+   "title": "Bitcoin holders move 1.6 million BTC away from addresses with exposed public keys",
+   "description": "Glassnode says the shift extended beyond exchanges, while Coinbase separately reported that 92% of stored Bitcoin meets its wallet security criteria. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The…",
+   "published_at": "2026-12-22T02:30:14Z",
+   "created_at": "2026-12-22T02:30:14Z",
+   "url": "https://cryptoslate.com/bitcoin-holders-move-1-6-million-btc-away-from-addresses-with-exposed-public-keys/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-key-exposure.webp",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
   },
   {
    "slug": "two-crypto-bridge-attacks-cost-nearly-10-million-in-two-days",
@@ -139,17 +376,6 @@
    "coins": [
     "SOL"
    ]
-  },
-  {
-   "slug": "here-s-what-happened-in-crypto-today",
-   "title": "Here’s what happened in crypto today",
-   "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published_at": "2026-12-21T22:20:25Z",
-   "created_at": "2026-12-21T22:20:25Z",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-   "category": "Markets"
   },
   {
    "slug": "doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme",
@@ -361,17 +587,6 @@
    "category": "Mining"
   },
   {
-   "slug": "equiniti-s-stock-tokenization-plan-could-cut-share-transfers-from-days-to-hours",
-   "title": "Equiniti’s stock tokenization plan could cut share transfers from days to hours",
-   "description": "A Dec. 18 SEC staff letter addresses a proposed two-way conversion that would let eligible investors keep the same shares, voting rights and rights to distributions. Read the full story on CryptoSlate Understand the crypto stories that matter and what to…",
-   "published_at": "2026-12-21T19:10:00Z",
-   "created_at": "2026-12-21T19:10:00Z",
-   "url": "https://cryptoslate.com/what-shareholders-would-keep-under-equinitis-stock-tokenization-plan/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/shareholder-transfer-desk.webp",
-   "category": "Markets"
-  },
-  {
    "slug": "stellar-has-6-billion-in-tokenized-assets-but-xlm-still-can-t-hold-0-12",
    "title": "Stellar Has $6 Billion in Tokenized Assets but XLM Still Can’t Hold $0.12",
    "description": "XLM closed above $0.12 just once last week. A million new Stellar accounts could do more for token demand than another billion dollars in an existing fund.",
@@ -450,20 +665,6 @@
    "category": "Altcoins",
    "coins": [
     "SOL"
-   ]
-  },
-  {
-   "slug": "cftc-gives-bitcoin-traders-a-new-window-into-wall-street-s-futures-positions",
-   "title": "CFTC gives Bitcoin traders a new window into Wall Street’s futures positions",
-   "description": "The first Monday-to-Wednesday comparison showed 1,738 more open contracts, with leveraged funds’ net short near 14.2% of open interest on both dates. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The…",
-   "published_at": "2026-12-21T18:10:41Z",
-   "created_at": "2026-12-21T18:10:41Z",
-   "url": "https://cryptoslate.com/bitcoin-traders-now-get-two-cme-positioning-snapshots-a-week/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/cme-bitcoin-exchange-snapshots.webp",
-   "category": "Markets",
-   "coins": [
-    "BTC"
    ]
   },
   {
@@ -558,20 +759,6 @@
    "category": "Markets"
   },
   {
-   "slug": "adam-back-thinks-satoshi-will-move-his-bitcoin-what-would-that-actually-prove",
-   "title": "Adam Back thinks Satoshi will move his Bitcoin. What would that actually prove?",
-   "description": "I went back to check what happened to 50 BTC mined in 2009 that moved earlier this month. Sixteen days later, the new output was still unspent. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The…",
-   "published_at": "2026-12-21T17:00:10Z",
-   "created_at": "2026-12-21T17:00:10Z",
-   "url": "https://cryptoslate.com/adam-back-thinks-satoshi-will-move-his-bitcoin-what-would-that-actually-prove/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/satoshi-bitcoin-50-btc-key.webp",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
    "slug": "could-satoshi-finally-move-his-bitcoin-adam-back-shares-his-view",
    "title": "Could Satoshi Finally Move His Bitcoin? Adam Back Shares His View",
    "description": "Back's early correspondence with Satoshi remains one reason his name continues to appear in debates about Bitcoin's mysterious creator.",
@@ -646,16 +833,6 @@
    "url": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
    "source": "The Block",
    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/hong-kong-unsplash-crop-scaled.jpg"
-  },
-  {
-   "slug": "tether-s-55-million-usdt-wind-down-reveals-a-growing-liquidity-divide",
-   "title": "Tether’s $55 million USDT wind-down reveals a growing liquidity divide",
-   "description": "About $55 million in USDT remained on Dec. 20, and two local pools show how differently the alternatives trade. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published_at": "2026-12-21T16:00:02Z",
-   "created_at": "2026-12-21T16:00:02Z",
-   "url": "https://cryptoslate.com/tethers-55-million-usdt-wind-down-reveals-a-growing-liquidity-divide/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/tether-usdt-redemption-window.webp"
   },
   {
    "slug": "5-trillion-jpmorgan-brings-24-7-cross-border-payments-to-japanese-banks",
@@ -736,20 +913,6 @@
    ]
   },
   {
-   "slug": "strategy-bought-1-500-btc-and-spent-nearly-five-times-as-much-buying-back-strc",
-   "title": "Strategy bought 1,500 BTC and spent nearly five times as much buying back STRC",
-   "description": "Strategy bought 1,500 BTC last week, three times as many as the week before. It spent nearly five times as much buying back its STRC preferred shares as it spent on Bitcoin. The company paid about $68 million for the coins, or $45,551 each on average…",
-   "published_at": "2026-12-21T15:30:40Z",
-   "created_at": "2026-12-21T15:30:40Z",
-   "url": "https://cryptoslate.com/strategys-biggest-bitcoin-purchase-of-q4-is-overshadowed-by-growing-strc-repurchases/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/strategy-preferred-stock-punch.webp",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
    "slug": "bitmine-reaches-5-of-ethereum-supply-with-smallest-weekly-buy-of-2026",
    "title": "BitMine Reaches 5% of Ethereum Supply With Smallest Weekly Buy of 2026",
    "description": "BitMine measured its stake against 120.7 million ETH until late August, below the 121.35 million Coin Metrics counted in January.",
@@ -761,20 +924,6 @@
    "category": "Altcoins",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "slug": "bitcoin-demand-tops-500-000-btc-why-is-the-price-still-falling",
-   "title": "Bitcoin Demand Tops 500,000 BTC. Why Is the Price Still Falling?",
-   "description": "Bitcoin gave up Saturday’s gains. A closer look at Binance shows why counting bullish accounts can give the wrong impression about the biggest bets.",
-   "published_at": "2026-12-21T15:05:36Z",
-   "created_at": "2026-12-21T15:05:36Z",
-   "url": "https://bitcoinist.com/bitcoin-demand-futures-whales/",
-   "source": "Bitcoinist",
-   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/bitcoin-futures-whale-15d21e1dcd17-640x360.jpg",
-   "category": "Markets",
-   "coins": [
-    "BTC"
    ]
   },
   {
@@ -1068,17 +1217,6 @@
    "category": "Markets"
   },
   {
-   "slug": "ondo-price-crashes-18-in-24-hours-on-271-million-in-trades",
-   "title": "ONDO Price Crashes 18% in 24 Hours on $271 Million in Trades",
-   "description": "ONDO fell below $0.18 on a day when trading volume nearly quintupled. Its holders can vote on lending rules, but who gets to choose the CEO?",
-   "published_at": "2026-12-21T11:55:44Z",
-   "created_at": "2026-12-21T11:55:44Z",
-   "url": "https://bitcoinist.com/ondo-price-drops-18-trending/",
-   "source": "Bitcoinist",
-   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/ondo-price-9c2bb1467f45-640x360.jpg",
-   "category": "Markets"
-  },
-  {
    "slug": "ethereum-ico-whale-moves-100-000-eth-to-20-new-wallets-after-six-years-of-silenc",
    "title": "Ethereum ICO Whale Moves 100,000 ETH to 20 New Wallets After Six Years of Silence",
    "description": "The whale paid $0.31 per coin 11 years ago, and their original wallet still holds over 2,000 ETH.",
@@ -1145,16 +1283,6 @@
    ]
   },
   {
-   "slug": "pump-fun-scraps-callout-rewards-rule-that-favored-selling-early",
-   "title": "Pump.fun Scraps Callout Rewards Rule That Favored Selling Early",
-   "description": "Selling a coin stopped the clock on a caller’s score. Pump.fun is going back to a formula that counts gains followers might never see.",
-   "published_at": "2026-12-21T10:55:58Z",
-   "created_at": "2026-12-21T10:55:58Z",
-   "url": "https://bitcoinist.com/pump-fun-callout-rewards-rollback/",
-   "source": "Bitcoinist",
-   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/pump-fun-callout-rewards-fc720cf3ed42-640x360.jpg"
-  },
-  {
    "slug": "anthony-pompliano-warns-ai-industry-is-repeating-crypto-s-regulatory-mistakes",
    "title": "Anthony Pompliano Warns AI Industry Is Repeating Crypto’s Regulatory Mistakes",
    "description": "Anthony Pompliano says the AI industry is mimicking a regulatory capture playbook that the crypto industry went through for years.",
@@ -1162,16 +1290,6 @@
    "created_at": "2026-12-21T10:55:36Z",
    "url": "https://u.today/anthony-pompliano-warns-ai-industry-is-repeating-cryptos-regulatory-mistakes",
    "source": "U.Today"
-  },
-  {
-   "slug": "kakao-pay-and-coinbase-want-to-move-korean-won-across-borders-in-seconds",
-   "title": "Kakao Pay and Coinbase Want to Move Korean Won Across Borders in Seconds",
-   "description": "Kakao Pay already lets travelers pay abroad. A digital won could change how stores get paid and how much shoppers get back on a return.",
-   "published_at": "2026-12-21T10:40:05Z",
-   "created_at": "2026-12-21T10:40:05Z",
-   "url": "https://www.newsbtc.com/crypto-news/kakao-pay-coinbase-won-backed-stablecoin/",
-   "source": "NewsBTC",
-   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/kakao-pay-coinbase-won-e337fe35a718-750x422.jpg"
   },
   {
    "slug": "xrp-comeback-to-top-5-is-possible-but-it-needs-10-billion",
@@ -1208,8 +1326,8 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC1TDWV2NV6KZ3D60FSTWR9/hi-better-know-a-crypto-candidate2.jpg"
   },
   {
-   "slug": "late-ondo-founder-s-mother-wins-key-ruling-in-battle-for-control-report",
-   "title": "Late Ondo founder’s mother wins key ruling in battle for control: Report",
+   "slug": "late-ondo-founder-s-mother-wins-key-ruling-in-battle-for-control",
+   "title": "Late Ondo founder’s mother wins key ruling in battle for control",
    "description": "A Delaware court upheld Kathleen Allman’s appointment of herself as Ondo Finance CEO, but Ian De Bode remains acting CEO under an earlier court order.",
    "published_at": "2026-12-21T10:22:30Z",
    "created_at": "2026-12-21T10:22:30Z",
@@ -1339,20 +1457,6 @@
    ]
   },
   {
-   "slug": "adam-back-thinks-satoshi-nakamoto-will-finally-move-his-bitcoin",
-   "title": "Adam Back Thinks Satoshi Nakamoto Will Finally Move His Bitcoin",
-   "description": "A single payment could show that someone still controls an early Bitcoin wallet. How much would actually be up for sale?",
-   "published_at": "2026-12-21T08:06:02Z",
-   "created_at": "2026-12-21T08:06:02Z",
-   "url": "https://www.newsbtc.com/bitcoin-news/adam-back-satoshi-nakamoto-bitcoin/",
-   "source": "NewsBTC",
-   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/satoshi-bitcoin-6909b3eb08d7-750x422.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
    "slug": "coinbase-ceo-admits-most-crypto-tokens-were-noise-and-speculation",
    "title": "Coinbase CEO Admits Most Crypto Tokens Were 'Noise and Speculation'",
    "description": "Coinbase CEO Brian Armstrong has declared crypto's speculative era over after his own exchange went from supporting just four cryptocurrencies to giving users access to millions of tokens.",
@@ -1361,17 +1465,6 @@
    "url": "https://u.today/coinbase-ceo-admits-most-crypto-tokens-were-noise-and-speculation",
    "source": "U.Today",
    "category": "Altcoins"
-  },
-  {
-   "slug": "anthropic-draws-nearly-twice-nvidia-s-open-interest-on-hyperliquid",
-   "title": "Anthropic Draws Nearly Twice Nvidia’s Open Interest on Hyperliquid",
-   "description": "Only Bitcoin, HYPE and Ethereum ranked above Anthropic on Hyperliquid. A closer look at the 5,570 shorts shows why the count can fool traders.",
-   "published_at": "2026-12-21T07:34:23Z",
-   "created_at": "2026-12-21T07:34:23Z",
-   "url": "https://www.newsbtc.com/news/anthropic-hyperliquid-open-interest/",
-   "source": "NewsBTC",
-   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/anthropic-hyperliquid-59611cb485a1-750x422.jpg",
-   "category": "Bitcoin"
   },
   {
    "slug": "south-korea-s-kakao-pay-partners-with-coinbase-on-won-stablecoin-push",
@@ -1749,99 +1842,7 @@
    "coins": [
     "SHIB"
    ]
-  },
-  {
-   "slug": "it-s-literally-unwinnable-cardano-ada-founder-responds-to-critics-amid-60x-testn",
-   "title": "'It's Literally Unwinnable': Cardano (ADA) Founder Responds to Critics Amid 60x Testnet Speedup",
-   "description": "Charles Hoskinson pushes back on X after skeptics dismiss Cardano's 60x Leios testnet speed boost as useless without real-world adoption.",
-   "published_at": "2026-12-20T10:28:15Z",
-   "created_at": "2026-12-20T10:28:15Z",
-   "url": "https://u.today/its-literally-unwinnable-cardano-ada-founder-responds-to-critics-amid-60x-testnet-speedup",
-   "source": "U.Today",
-   "category": "Altcoins",
-   "coins": [
-    "ADA"
-   ]
-  },
-  {
-   "slug": "coinbase-ceo-shares-elon-musk-inspired-playbook-for-billion-dollar-startup-ideas",
-   "title": "Coinbase CEO Shares Elon Musk-Inspired Playbook for Billion-Dollar Startup Ideas",
-   "description": "Coinbase CEO explains startup idea formula used by tech billionaires including Elon Musk.",
-   "published_at": "2026-12-20T10:00:00Z",
-   "created_at": "2026-12-20T10:00:00Z",
-   "url": "https://u.today/coinbase-ceo-shares-elon-musk-inspired-playbook-for-billion-dollar-startup-ideas",
-   "source": "U.Today",
-   "category": "Markets"
-  },
-  {
-   "slug": "bitcoin-price-slips-after-fresh-ai-security-scare-as-altcoins-struggle-weekend-w",
-   "title": "Bitcoin Price Slips After Fresh AI Security Scare as Altcoins Struggle: Weekend Watch",
-   "description": "BTC's price dipped again but there's no immediate danger.",
-   "published_at": "2026-12-20T09:44:09Z",
-   "created_at": "2026-12-20T09:44:09Z",
-   "url": "https://cryptopotato.com/bitcoin-price-slips-after-fresh-ai-security-scare-as-altcoins-struggle-weekend-watch/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2025/09/Bitcoin_mw.jpg",
-   "category": "Markets",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "bitcoin-btc-eyes-quantum-security-upgrade-with-hashstone-proposal",
-   "title": "Bitcoin (BTC) Eyes Quantum Security Upgrade With Hashstone Proposal",
-   "description": "Bitcoin developers are exploring Hashstone, a proposal that could help protect the network against future quantum threats while preserving its existing cryptographic system.",
-   "published_at": "2026-12-20T09:30:00Z",
-   "created_at": "2026-12-20T09:30:00Z",
-   "url": "https://u.today/bitcoin-btc-eyes-quantum-security-upgrade-with-hashstone-proposal",
-   "source": "U.Today",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "tyler-winklevoss-celebrates-major-zcash-milestone-amid-bitcoin-quantum-fears",
-   "title": "Tyler Winklevoss Celebrates Major Zcash Milestone Amid Bitcoin Quantum Fears",
-   "description": "Gemini co-founder Tyler Winklevoss has celebrated a major post-quantum milestone for Zcash as concerns over Bitcoin's long-term security continue to mount.",
-   "published_at": "2026-12-20T09:11:10Z",
-   "created_at": "2026-12-20T09:11:10Z",
-   "url": "https://u.today/tyler-winklevoss-celebrates-major-zcash-milestone-amid-bitcoin-quantum-fears",
-   "source": "U.Today",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC",
-    "ZEC"
-   ]
-  },
-  {
-   "slug": "ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
-   "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-   "description": "Developers have scheduled two upgrades for the Hegótá fork next year",
-   "published_at": "2026-12-20T09:05:00Z",
-   "created_at": "2026-12-20T09:05:00Z",
-   "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9AYBHNMCQM2DNRH5R69MCS/gym-up-eth-1.jpg",
-   "category": "Altcoins",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "slug": "is-strategy-holding-bitcoin-back-critics-attack-mstr-s-2022-comeback-pitch",
-   "title": "Is Strategy Holding Bitcoin Back? Critics Attack MSTR’s 2022 Comeback Pitch",
-   "description": "Is the over $18 billion in combined debt and preferred stock alongside $1.3 billion in annual payouts a massive BTC problem?",
-   "published_at": "2026-12-20T07:58:23Z",
-   "created_at": "2026-12-20T07:58:23Z",
-   "url": "https://cryptopotato.com/is-strategy-holding-bitcoin-back-critics-attack-mstrs-2022-comeback-pitch/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2026/07/Strategy.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
   }
  ],
- "updatedAt": "2026-12-22T02:06:19Z"
+ "updatedAt": "2026-12-22T08:49:01Z"
 }
