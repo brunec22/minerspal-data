@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T11:51:32Z",
+ "updatedAt": "2026-12-23T19:19:18Z",
  "coins": {
   "ABEL": {
    "id": 397,
@@ -78,12 +78,6 @@
    "algorithm": "Scrypt",
    "unit": 1000000000.0,
    "unitLabel": "Gh/s"
-  },
-  "DNX": {
-   "id": 359,
-   "algorithm": "DynexSolve",
-   "unit": 1000.0,
-   "unitLabel": "kh/s"
   },
   "ERG": {
    "id": 340,
