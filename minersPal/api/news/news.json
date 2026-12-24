@@ -1,6 +1,132 @@
 {
  "results": [
   {
+   "slug": "here-s-what-happened-in-crypto-today",
+   "title": "Here’s what happened in crypto today",
+   "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published_at": "2026-12-24T06:00:00Z",
+   "created_at": "2026-12-24T06:00:00Z",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "pump-price-jumps-9-but-why-are-weekend-buyers-still-in-the-red",
+   "title": "PUMP Price Jumps 9% but Why Are Weekend Buyers Still in the Red?",
+   "description": "PUMP gained more in four hours than it kept by midnight. A second bounce near $0.00246 gave buyers another chance to take back $0.0029.",
+   "published_at": "2026-12-24T05:42:22Z",
+   "created_at": "2026-12-24T05:42:22Z",
+   "url": "https://www.newsbtc.com/altcoin-news/pump-price-rally-weekend-high/",
+   "source": "NewsBTC",
+   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/pump-fun-2e197ebe9076-750x422.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "did-2-56-billion-in-bitcoin-really-leave-gemini-s-control",
+   "title": "Did $2.56 Billion in Bitcoin Really Leave Gemini’s Control?",
+   "description": "Binance holds more Bitcoin than at any point on a chart going back to March 2024. At Gemini, a wallet change may explain part of a $2.56 billion outflow.",
+   "published_at": "2026-12-24T05:32:06Z",
+   "created_at": "2026-12-24T05:32:06Z",
+   "url": "https://bitcoinist.com/gemini-bitcoin-outflows-binance-reserves/",
+   "source": "Bitcoinist",
+   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/bitcoin-vaults-c858b97176fb-640x360.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "bitcoin-drops-nearly-570-in-an-hour-as-us-economic-data-delivers-mixed-signals",
+   "title": "Bitcoin drops nearly $570 in an hour as US economic data delivers mixed signals",
+   "description": "Headline inflation eased to 3.8% in November, while GDP and durable goods arrived in the same US data window. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published_at": "2026-12-24T05:30:32Z",
+   "created_at": "2026-12-24T05:30:32Z",
+   "url": "https://cryptoslate.com/bitcoin-drops-nearly-570-in-an-hour-as-us-economic-data-delivers-mixed-signals/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-pce-release-clock.webp",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "google-search-can-now-see-your-crypto-if-you-link-coinbase",
+   "title": "Google Search Can Now See Your Crypto If You Link Coinbase",
+   "description": "Google Search can now use a linked Coinbase account to answer crypto questions. A second wallet can turn a 41% Bitcoin allocation into 61%.",
+   "published_at": "2026-12-24T05:25:53Z",
+   "created_at": "2026-12-24T05:25:53Z",
+   "url": "https://www.newsbtc.com/news/coinbase-google-ai-mode/",
+   "source": "NewsBTC",
+   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/coinbase-google-search-8846a507c6d9-750x422.jpg",
+   "category": "Bitcoin"
+  },
+  {
+   "slug": "over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals",
+   "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+   "description": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
+   "published_at": "2026-12-24T04:27:05Z",
+   "created_at": "2026-12-24T04:27:05Z",
+   "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5ES4410V5T0TB2Z1ESB86ZY/hi-south-korea-lifts-9-year-corporate-crypto-ban-what-the-policy-change-means-2.jpg"
+  },
+  {
+   "slug": "ethereum-plans-to-suspend-a-key-staking-penalty-in-its-january-26-upgrade",
+   "title": "Ethereum plans to suspend a key staking penalty in its January 26 upgrade",
+   "description": "Glamsterdam would pause slashing for certain conflicting validator votes while keeping stake penalties for conflicting block proposals. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
+   "published_at": "2026-12-24T03:30:59Z",
+   "created_at": "2026-12-24T03:30:59Z",
+   "url": "https://cryptoslate.com/ethereum-plans-to-suspend-a-key-staking-penalty-in-its-jan-26-upgrade/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-selective-slashing-press.webp",
+   "category": "Altcoins",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "slug": "singapore-police-tether-recover-3-8m-in-stolen-crypto-in-6-hours",
+   "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+   "description": "Tether froze more than $3.7 billion in illicit assets this year.",
+   "published_at": "2026-12-24T02:53:07Z",
+   "created_at": "2026-12-24T02:53:07Z",
+   "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7WNFYH0FRWPZX615E3RNKNQ/sponsored-marina-bay-sand-singapore-light-water11-1.jpg"
+  },
+  {
+   "slug": "evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr",
+   "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+   "description": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
+   "published_at": "2026-12-24T01:28:26Z",
+   "created_at": "2026-12-24T01:28:26Z",
+   "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJTDWS015EBRKM2T5WZGG3N/not-like-before-digital-currencies-debut-amid-covid-19.jpg"
+  },
+  {
+   "slug": "drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds",
+   "title": "Drift hack lawsuit tests whether Circle had a legal duty to freeze stolen funds",
+   "description": "A federal judge kept Drift users’ suit alive and asked Massachusetts’ highest court when crypto firms may owe a duty to third parties. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
+   "published_at": "2026-12-24T01:00:50Z",
+   "created_at": "2026-12-24T01:00:50Z",
+   "url": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/usdc-freeze-duty.webp",
+   "category": "Markets"
+  },
+  {
+   "slug": "5-unsettling-ways-ai-could-change-privacy-forever",
+   "title": "5 unsettling ways AI could change privacy forever",
+   "description": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over.",
+   "published_at": "2026-12-24T00:20:48Z",
+   "created_at": "2026-12-24T00:20:48Z",
+   "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJP3NFGEW67T1NZV0AHBABV/hi-chinese-anonym-bitcoin-mask.jpg"
+  },
+  {
    "slug": "did-four-year-bitcoin-btc-cycle-finally-die-in-2026-not-really",
    "title": "Did Four-Year Bitcoin (BTC) Cycle Finally Die in 2026? Not Really",
    "description": "Despite claims from analysts and institutional voices that Bitcoin's four-year cycle has ended, the 2026 drawdown suggests the pattern is evolving in volatility rather than disappearing.",
@@ -38,12 +164,12 @@
   {
    "slug": "allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
    "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
-   "description": "Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasury companies like Strategy, Strive and Metaplanet. This post…",
+   "description": "▶ Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasury companies like Strategy, Strive and Metaplanet. This…",
    "published_at": "2026-12-23T23:15:20Z",
    "created_at": "2026-12-23T23:15:20Z",
    "url": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
    "source": "Bitcoin Magazine",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f7e7.png",
+   "image": "https://img.youtube.com/vi/f7g-rZ9sQXQ/hqdefault.jpg",
    "category": "Markets",
    "coins": [
     "BTC"
@@ -98,17 +224,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "slug": "here-s-what-happened-in-crypto-today",
-   "title": "Here’s what happened in crypto today",
-   "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published_at": "2026-12-23T21:19:00Z",
-   "created_at": "2026-12-23T21:19:00Z",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-   "category": "Markets"
   },
   {
    "slug": "bitcoin-puell-multiple-falls-to-levels-last-seen-when-btc-cost-16-600",
@@ -450,20 +565,6 @@
    "source": "U.Today"
   },
   {
-   "slug": "france-offers-bitcoin-holders-lower-tax-penalties-but-wants-their-wallet-histori",
-   "title": "France offers Bitcoin holders lower tax penalties but wants their wallet histories",
-   "description": "From Jan. 1, eligible applicants need exchange records for hosted accounts and sworn histories for coins they held themselves. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published_at": "2026-12-23T17:00:31Z",
-   "created_at": "2026-12-23T17:00:31Z",
-   "url": "https://cryptoslate.com/france-offers-bitcoin-holders-lower-tax-penalties-but-wants-their-wallet-histories/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-wallet-provenance-trail.webp",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
    "slug": "xrp-s-quantum-security-gets-a-major-boost-as-ripple-accelerates-plans",
    "title": "XRP’s Quantum Security Gets a Major Boost as Ripple Accelerates Plans",
    "description": "The new update, published earlier today, reveals the new deadline, which is a lot sooner than expected.",
@@ -570,20 +671,6 @@
    ]
   },
   {
-   "slug": "ten-wallets-held-97-2-of-solana-s-tokenized-treasuries-as-the-market-nearly-trip",
-   "title": "Ten wallets held 97.2% of Solana’s tokenized Treasuries as the market nearly tripled",
-   "description": "Birdeye found that the ten largest wallets held 97.2% of the market on Dec. 22, while JPMorgan’s JLTXX gained share on Solana as its two-chain supply fell. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next…",
-   "published_at": "2026-12-23T15:50:25Z",
-   "created_at": "2026-12-23T15:50:25Z",
-   "url": "https://cryptoslate.com/ten-wallets-held-97-2-of-solanas-tokenized-treasuries-as-the-market-nearly-tripled/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/solana-treasury-vault-concentration.webp",
-   "category": "Markets",
-   "coins": [
-    "SOL"
-   ]
-  },
-  {
    "slug": "over-500-million-xrp-5-directors-ripple-backed-evernorth-fixes-board-error-in-ne",
    "title": "Over 500 Million XRP, 5 Directors: Ripple-Backed Evernorth Fixes Board Error in New SEC Filing",
    "description": "Ripple-backed Evernorth (XRPN), which holds over 500 million XRP, has corrected its corporate charter to show that its board has five seats, not nine.",
@@ -646,106 +733,6 @@
    ]
   },
   {
-   "slug": "bitcoin-s-january-futures-premium-was-just-71-before-borrowing-costs",
-   "title": "Bitcoin’s January futures premium was just $71 before borrowing costs",
-   "description": "JPMorgan Chase and Bank of America avoided higher surcharges. Bitcoin traders are watching whether dollar borrowing costs rise faster than the futures premium. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch…",
-   "published_at": "2026-12-23T14:50:39Z",
-   "created_at": "2026-12-23T14:50:39Z",
-   "url": "https://cryptoslate.com/bitcoins-january-futures-premium-was-just-71-before-borrowing-costs/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/fed-capital-ratchet.webp",
-   "category": "Markets",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "ethereum-foundation-launches-ethbench-to-test-whether-ai-models-actually-underst",
-   "title": "Ethereum Foundation Launches EthBench to Test Whether AI Models Actually Understand ETH",
-   "description": "The Ethereum Foundation gave 17 AI models 195 custom tasks in EthBench, so they cannot rely on Ethereum upgrades they already memorized.",
-   "published_at": "2026-12-23T14:39:35Z",
-   "created_at": "2026-12-23T14:39:35Z",
-   "url": "https://u.today/ethereum-foundation-launches-ethbench-to-test-whether-ai-models-actually-understand-eth",
-   "source": "U.Today",
-   "category": "Altcoins",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "slug": "from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
-   "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
-   "description": "A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.",
-   "published_at": "2026-12-23T14:34:13Z",
-   "created_at": "2026-12-23T14:34:13Z",
-   "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
-   "source": "Decrypt",
-   "image": "https://cdn.decrypt.co/wp-content/uploads/2026/01/crypto-trading-gen-z-decrypt-style-gID_7.jpg",
-   "category": "Markets"
-  },
-  {
-   "slug": "uae-backed-entity-gives-up-49-stake-in-trump-s-crypto-firm-hands-it-to-democrat-",
-   "title": "UAE-Backed Entity Gives Up 49% Stake in Trump’s Crypto Firm, Hands It to Democrat-Led Trust",
-   "description": "Former Democratic Senator Tom Harkin oversees the US charitable trust receiving a 49% stake donated by an entity backed by Sheikh Tahnoon.",
-   "published_at": "2026-12-23T14:31:38Z",
-   "created_at": "2026-12-23T14:31:38Z",
-   "url": "https://cryptopotato.com/uae-backed-entity-gives-up-49-stake-in-trumps-crypto-firm-hands-it-to-democrat-led-trust/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2020/10/DonaldJTrump-min.jpg"
-  },
-  {
-   "slug": "solana-price-slips-below-60-with-354-000-more-sol-in-open-bets",
-   "title": "Solana Price Slips Below $60 With 354,000 More SOL in Open Bets",
-   "description": "Solana closed above $60 on Saturday and gave it back on Sunday. It closed above $60 again on Tuesday. At 12:06 UTC on Wednesday SOL was trading around $59.12, with nearly 354,000 more coins tied to open futures positions than at the start of Tuesday’s rally.",
-   "published_at": "2026-12-23T14:24:49Z",
-   "created_at": "2026-12-23T14:24:49Z",
-   "url": "https://www.newsbtc.com/news/solana/solana-price-60-futures-bets/",
-   "source": "NewsBTC",
-   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/sol-cover-791e0c290661-750x422.jpg",
-   "category": "Markets",
-   "coins": [
-    "SOL"
-   ]
-  },
-  {
-   "slug": "hyperliquid-fees-jump-51-how-much-goes-back-into-hype",
-   "title": "Hyperliquid Fees Jump 51%. How Much Goes Back Into HYPE?",
-   "description": "Hyperliquid recorded $4.11 million in fees on December 22. Dividing that by the day’s closing HYPE price gives you almost 60,000 tokens. It also gives you the wrong answer if you want to know how much HYPE the platform bought.",
-   "published_at": "2026-12-23T14:12:04Z",
-   "created_at": "2026-12-23T14:12:04Z",
-   "url": "https://bitcoinist.com/hyperliquid-fees-hype-buybacks/",
-   "source": "Bitcoinist",
-   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/hype-cover-8e04651d660a-640x360.jpg",
-   "category": "Markets"
-  },
-  {
-   "slug": "xrp-ledger-becomes-fifth-largest-blockchain-by-total-rwas",
-   "title": "XRP Ledger Becomes Fifth-Largest Blockchain by Total RWAs",
-   "description": "XRP Ledger emerges as the fifth-largest blockchain network by total RWAs, sitting right behind Solana as Ethereum leads with about $14.7 billion in tokenized assets.",
-   "published_at": "2026-12-23T14:04:46Z",
-   "created_at": "2026-12-23T14:04:46Z",
-   "url": "https://u.today/xrp-ledger-becomes-fifth-largest-blockchain-by-total-rwas",
-   "source": "U.Today",
-   "category": "Altcoins",
-   "coins": [
-    "XRP"
-   ]
-  },
-  {
-   "slug": "ethereum-price-hits-a-wall-just-10-short-of-1-600-what-s-holding-eth-back",
-   "title": "Ethereum Price Hits a Wall Just $10 Short of $1,600. What’s Holding ETH Back?",
-   "description": "Three Ethereum rallies in four days ended inside the same six-dollar range. Saturday’s high was 1,589.97 USDT. Sunday’s was 1,584.89. After a retreat on Monday, Tuesday’s rally stopped at 1,584.57.",
-   "published_at": "2026-12-23T13:56:00Z",
-   "created_at": "2026-12-23T13:56:00Z",
-   "url": "https://www.newsbtc.com/news/ethereum/ethereum-price-1585-resistance/",
-   "source": "NewsBTC",
-   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/eth-cover-663687396bc5-750x422.jpg",
-   "category": "Markets",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
    "slug": "china-takes-another-swing-at-bitcoin-mining-this-time-targets-rig-production",
    "title": "China takes another swing at Bitcoin mining, this time targets rig production",
    "description": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
@@ -760,5 +747,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-24T00:15:30Z"
+ "updatedAt": "2026-12-24T06:05:13Z"
 }
