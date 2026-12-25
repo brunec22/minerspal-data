@@ -3,11 +3,45 @@
   {
    "slug": "minerspal-dev-feed",
    "title": "[DEV] MinersPal staging news feed",
-   "description": "Staging feed generated 2026-12-25T00:10:03Z. Production users read news.json.",
-   "published_at": "2026-12-25T00:10:03Z",
-   "created_at": "2026-12-25T00:10:03Z",
+   "description": "Staging feed generated 2026-12-25T05:53:00Z. Production users read news.json.",
+   "published_at": "2026-12-25T05:53:00Z",
+   "created_at": "2026-12-25T05:53:00Z",
    "url": "https://github.com/brunec22/minerspal-data",
    "source": "MinersPal"
+  },
+  {
+   "slug": "asia-s-tokenization-push-gains-momentum-in-2026-as-singapore-and-hong-kong-lead-",
+   "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+   "description": "Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure.",
+   "published_at": "2026-12-25T02:01:02Z",
+   "created_at": "2026-12-25T02:01:02Z",
+   "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1919361199-scaled.jpg"
+  },
+  {
+   "slug": "6-of-the-biggest-crypto-security-questions-this-year",
+   "title": "6 of the biggest crypto security questions this year",
+   "description": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
+   "published_at": "2026-12-25T01:49:00Z",
+   "created_at": "2026-12-25T01:49:00Z",
+   "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9W0QDTN1QHQPDM9HFNBKK8T/hi-quadrigacx-ceo-died-what-next.jpg"
+  },
+  {
+   "slug": "stellar-xlm-xrp-and-monero-xmr-price-analysis-for-december-25-what-ignites-the-c",
+   "title": "Stellar (XLM), XRP and Monero (XMR) Price Analysis for December 25: What Ignites the Comeback?",
+   "description": "XLM, XRP and XMR are showing signs of stabilization following December's market crash, but declining trading volume and resistance at key moving averages continue to raise doubts about the strength of the recovery.",
+   "published_at": "2026-12-25T00:01:00Z",
+   "created_at": "2026-12-25T00:01:00Z",
+   "url": "https://u.today/price-analysis/stellar-xlm-xrp-and-monero-xmr-price-analysis-for-december-25-what-ignites-the-comeback",
+   "source": "U.Today",
+   "category": "Markets",
+   "coins": [
+    "XRP",
+    "XMR"
+   ]
   },
   {
    "slug": "bitcoin-s-9-5-billion-christmas-options-expiry-may-be-the-wrong-thing-to-worry-a",
@@ -631,17 +665,6 @@
    "coins": [
     "XRP"
    ]
-  },
-  {
-   "slug": "here-s-what-happened-in-crypto-today",
-   "title": "Here’s what happened in crypto today",
-   "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published_at": "2026-12-24T13:25:01Z",
-   "created_at": "2026-12-24T13:25:01Z",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-   "category": "Markets"
   },
   {
    "slug": "brale-launches-nx-a-post-quantum-protocol-for-stablecoin-clearing-and-settlement",
@@ -1845,31 +1868,7 @@
     "BTC",
     "ZEC"
    ]
-  },
-  {
-   "slug": "bitcoin-s-on-chain-signals-are-flashing-a-major-bottom-but-there-s-a-catch",
-   "title": "Bitcoin’s On-Chain Signals Are Flashing a Major Bottom, But There’s a Catch",
-   "description": "On-chain valuation and long-term holder conviction indicate a historically attractive accumulation zone, but derivatives positioning suggests leverage has not been fully cleared.",
-   "published_at": "2026-12-23T05:02:09Z",
-   "created_at": "2026-12-23T05:02:09Z",
-   "url": "https://cryptopotato.com/bitcoins-on-chain-signals-are-flashing-a-major-bottom-but-theres-a-catch/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2024/01/Bitcoin_Bottom.jpg",
-   "category": "Markets",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "governments-take-services-offline-as-ai-hackers-threaten-christmas",
-   "title": "Governments take services offline as AI hackers threaten Christmas",
-   "description": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.",
-   "published_at": "2026-12-23T04:07:23Z",
-   "created_at": "2026-12-23T04:07:23Z",
-   "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1H2YME5WK16MEE643RQSSVQ/layoffs-fired-human-resource-hr-leaving-quit-closing-breaking-news-3.jpg"
   }
  ],
- "updatedAt": "2026-12-25T00:10:03Z"
+ "updatedAt": "2026-12-25T05:53:00Z"
 }
