@@ -3,11 +3,59 @@
   {
    "slug": "minerspal-dev-feed",
    "title": "[DEV] MinersPal staging news feed",
-   "description": "Staging feed generated 2026-12-25T19:47:26Z. Production users read news.json.",
-   "published_at": "2026-12-25T19:47:26Z",
-   "created_at": "2026-12-25T19:47:26Z",
+   "description": "Staging feed generated 2026-12-25T23:56:15Z. Production users read news.json.",
+   "published_at": "2026-12-25T23:56:15Z",
+   "created_at": "2026-12-25T23:56:15Z",
    "url": "https://github.com/brunec22/minerspal-data",
    "source": "MinersPal"
+  },
+  {
+   "slug": "xrp-s-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripple-s-holding",
+   "title": "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings",
+   "description": "Voting rules put Jan. 1 beyond reach, but a later change could still affect any escrow awaiting completion. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published_at": "2026-12-25T22:00:12Z",
+   "created_at": "2026-12-25T22:00:12Z",
+   "url": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-escrow-closed-gate.webp",
+   "category": "Altcoins",
+   "coins": [
+    "XRP"
+   ]
+  },
+  {
+   "slug": "lido-operator-launchnodes-to-exit-ethereum-validators-following-security-breach",
+   "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+   "description": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+   "published_at": "2026-12-25T21:50:46Z",
+   "created_at": "2026-12-25T21:50:46Z",
+   "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg",
+   "category": "Altcoins",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "slug": "walletconnect-suffers-security-breach-what-happened-and-should-users-be-worried",
+   "title": "WalletConnect Suffers Security Breach: What Happened and Should Users Be Worried?",
+   "description": "Despite the breach, WalletConnect asserted that users' private keys and recovery phrases remain outside its systems and have not been compromised.",
+   "published_at": "2026-12-25T21:40:51Z",
+   "created_at": "2026-12-25T21:40:51Z",
+   "url": "https://cryptopotato.com/walletconnect-suffers-security-breach-what-happened-and-should-users-be-worried/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2023/09/Exploit_hack.jpg"
+  },
+  {
+   "slug": "finland-s-plan-to-automate-crypto-taxes-has-one-big-problem",
+   "title": "Finland’s plan to automate crypto taxes has one big problem",
+   "description": "Finland will start including crypto gains and losses in prefilled tax returns in spring 2027, using information that exchanges have been collecting throughout 2026. The new reporting system should make tax season much easier for people who trade only on…",
+   "published_at": "2026-12-25T20:30:24Z",
+   "created_at": "2026-12-25T20:30:24Z",
+   "url": "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/finland-crypto-tax-roll.webp"
   },
   {
    "slug": "can-vvv-break-its-record-arthur-hayes-keeps-buying-but-a-sell-signal-flashes",
@@ -755,34 +803,6 @@
    "url": "https://cryptopotato.com/tether-steps-in-as-singapore-police-recover-nearly-3-84m-from-crypto-theft/",
    "source": "CryptoPotato",
    "image": "https://cryptopotato.com/wp-content/uploads/2022/04/Singapore-1.jpg"
-  },
-  {
-   "slug": "grayscale-s-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-et",
-   "title": "Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation",
-   "description": "At December staking levels, CryptoSlate estimates ETHE would need a 5.45% gross yield to match annual supply growth after fees, versus 1.26% for Mini. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The…",
-   "published_at": "2026-12-24T22:40:48Z",
-   "created_at": "2026-12-24T22:40:48Z",
-   "url": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/01-high-striker.webp",
-   "category": "Markets",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "slug": "bitcoin-miner-bitdeer-s-66-million-profit-turns-into-a-179-million-loss-under-us",
-   "title": "Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules",
-   "description": "US rules stripped a $284.3 million gain on convertible debt from Bitdeer’s 2025 earnings, while other adjustments softened the impact. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
-   "published_at": "2026-12-24T21:30:14Z",
-   "created_at": "2026-12-24T21:30:14Z",
-   "url": "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/01-bitdeer-split-flap.webp",
-   "category": "Mining",
-   "coins": [
-    "BTC"
-   ]
   },
   {
    "slug": "ripple-joins-blackrock-and-barclays-on-ireland-s-new-digital-assets-advisory-gro",
@@ -1845,31 +1865,7 @@
    "coins": [
     "XRP"
    ]
-  },
-  {
-   "slug": "china-proposes-wider-definition-of-crypto-mining-that-covers-rig-production-sale",
-   "title": "China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs",
-   "description": "Bitcoin Magazine China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs China’s top planning agency released a draft Tuesday that would count the import, production, sale, storage and repair of mining machines as…",
-   "published_at": "2026-12-23T16:00:00Z",
-   "created_at": "2026-12-23T16:00:00Z",
-   "url": "https://bitcoinmagazine.com/news/china-proposes-wider-crypto-mining",
-   "source": "Bitcoin Magazine",
-   "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/China-Proposes-Wider-Definition-of-Crypto-Mining-That-Covers-Rig-Production-Sales-and-Repairs.jpg",
-   "category": "Mining"
-  },
-  {
-   "slug": "over-500-million-xrp-5-directors-ripple-backed-evernorth-fixes-board-error-in-ne",
-   "title": "Over 500 Million XRP, 5 Directors: Ripple-Backed Evernorth Fixes Board Error in New SEC Filing",
-   "description": "Ripple-backed Evernorth (XRPN), which holds over 500 million XRP, has corrected its corporate charter to show that its board has five seats, not nine.",
-   "published_at": "2026-12-23T15:43:10Z",
-   "created_at": "2026-12-23T15:43:10Z",
-   "url": "https://u.today/over-500-million-xrp-5-directors-ripple-backed-evernorth-fixes-board-error-in-new-sec-filing",
-   "source": "U.Today",
-   "category": "Altcoins",
-   "coins": [
-    "XRP"
-   ]
   }
  ],
- "updatedAt": "2026-12-25T19:47:26Z"
+ "updatedAt": "2026-12-25T23:56:15Z"
 }
