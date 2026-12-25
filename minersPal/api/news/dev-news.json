@@ -3,11 +3,313 @@
   {
    "slug": "minerspal-dev-feed",
    "title": "[DEV] MinersPal staging news feed",
-   "description": "Staging feed generated 2026-12-25T13:37:28Z. Production users read news.json.",
-   "published_at": "2026-12-25T13:37:28Z",
-   "created_at": "2026-12-25T13:37:28Z",
+   "description": "Staging feed generated 2026-12-25T19:47:26Z. Production users read news.json.",
+   "published_at": "2026-12-25T19:47:26Z",
+   "created_at": "2026-12-25T19:47:26Z",
    "url": "https://github.com/brunec22/minerspal-data",
    "source": "MinersPal"
+  },
+  {
+   "slug": "can-vvv-break-its-record-arthur-hayes-keeps-buying-but-a-sell-signal-flashes",
+   "title": "Can VVV Break Its Record? Arthur Hayes Keeps Buying, but a Sell Signal Flashes",
+   "description": "After a massive surge, popular analyst Ali Martinez warned of a potential breakdown.",
+   "published_at": "2026-12-25T19:44:43Z",
+   "created_at": "2026-12-25T19:44:43Z",
+   "url": "https://cryptopotato.com/can-vvv-break-its-record-arthur-hayes-keeps-buying-but-a-sell-signal-flashes/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2026/09/VVV_CB.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "ripple-partner-sbi-sets-date-for-landmark-yen-stablecoin-launch",
+   "title": "Ripple Partner SBI Sets Date for Landmark Yen Stablecoin Launch",
+   "description": "Japanese financial giant SBI Holdings, a longtime partner of Ripple, has set Jan. 6 as the date for bringing Japan’s first trust-based yen stablecoin into circulation on Ethereum.",
+   "published_at": "2026-12-25T19:16:26Z",
+   "created_at": "2026-12-25T19:16:26Z",
+   "url": "https://u.today/ripple-partner-sbi-sets-date-for-landmark-yen-stablecoin-launch",
+   "source": "U.Today",
+   "category": "Altcoins"
+  },
+  {
+   "slug": "crypto-s-12-biggest-stories-of-2026-from-bitcoin-s-bear-market-to-strategy-s-btc",
+   "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+   "description": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
+   "published_at": "2026-12-25T19:01:02Z",
+   "created_at": "2026-12-25T19:01:02Z",
+   "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2306838520-scaled-e1795776928117.jpg",
+   "category": "Markets",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-bi",
+   "title": "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026",
+   "description": "The exchange said customer funds were unaffected and it was working to recover the money. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published_at": "2026-12-25T19:00:16Z",
+   "created_at": "2026-12-25T19:00:16Z",
+   "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-christmas-ornament.webp"
+  },
+  {
+   "slug": "6-crucial-zcash-zec-updates-that-happen-in-last-7-days",
+   "title": "6 Crucial Zcash (ZEC) Updates That Happen in Last 7 Days",
+   "description": "Zcash has implemented six major updates over the past seven days, strengthening its post-quantum security and attracting praise from Anthropic as ZEC moves toward $800.",
+   "published_at": "2026-12-25T18:50:00Z",
+   "created_at": "2026-12-25T18:50:00Z",
+   "url": "https://u.today/6-crucial-zcash-zec-updates-that-happen-in-last-7-days",
+   "source": "U.Today",
+   "coins": [
+    "ZEC"
+   ]
+  },
+  {
+   "slug": "the-10-most-hyped-crypto-projects-of-2026",
+   "title": "The 10 Most-Hyped Crypto Projects of 2026",
+   "description": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins.",
+   "published_at": "2026-12-25T18:01:02Z",
+   "created_at": "2026-12-25T18:01:02Z",
+   "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+   "source": "Decrypt",
+   "image": "https://cdn.decrypt.co/wp-content/uploads/2026/01/crypto-trading-gen-z-decrypt-style-gID_7.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "bitcoin-went-mainstream-but-can-it-stay-revolutionary",
+   "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+   "description": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+   "published_at": "2026-12-25T18:00:00Z",
+   "created_at": "2026-12-25T18:00:00Z",
+   "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACY27H3SVWGH3JYRKSZPH8H/hi-true-or-false-91-of-surveys-about-bitcoin-and-crypto-are-totally-wrong.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "ethereum-price-prediction-will-another-1-6k-rejection-send-eth-crashing-to-1-3k",
+   "title": "Ethereum Price Prediction: Will Another $1.6K Rejection Send ETH Crashing to $1.3K?",
+   "description": "Ethereum has climbed toward $1.61K after breaking above a descending trendline, extending its recovery from the $1.31K area. The move has improved the short-term structure, but buyers face critical resistance at the upper boundary of a rising channel and a…",
+   "published_at": "2026-12-25T17:56:55Z",
+   "created_at": "2026-12-25T17:56:55Z",
+   "url": "https://cryptopotato.com/ethereum-price-prediction-will-another-1-6k-rejection-send-eth-crashing-to-1-3k/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2026/12/ETH-D-10-scaled.jpg",
+   "category": "Markets",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "slug": "bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins",
+   "title": "Bitcoin could cut its quantum exposure by 27% without touching its oldest coins",
+   "description": "The same 1,000 BTC cutoff captures just 5% of exposed bitcoin in outputs at least a decade old. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published_at": "2026-12-25T17:30:19Z",
+   "created_at": "2026-12-25T17:30:19Z",
+   "url": "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-output-sediment.webp",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "hyperliquid-hype-users-may-soon-trade-kraken-kalshi-and-stripe-without-an-ipo",
+   "title": "Hyperliquid (HYPE) Users May Soon Trade Kraken, Kalshi and Stripe Without an IPO",
+   "description": "One day after launching OpenAI perps, Hyperliquid's Trade[XYZ] bought tickers for Kraken, Kalshi, Stripe, Polymarket and Ramp.",
+   "published_at": "2026-12-25T17:02:45Z",
+   "created_at": "2026-12-25T17:02:45Z",
+   "url": "https://u.today/hyperliquid-hype-users-may-soon-trade-kraken-kalshi-and-stripe-without-an-ipo",
+   "source": "U.Today"
+  },
+  {
+   "slug": "shiba-inu-sees-384-burn-rate-surge-on-christmas-day",
+   "title": "Shiba Inu Sees 384% Burn Rate Surge on Christmas Day",
+   "description": "Shiba Inu network activity has continued to grow as momentum returns to the broad crypto market, sparking renewed interest and confidence in its ecosystem.",
+   "published_at": "2026-12-25T16:38:24Z",
+   "created_at": "2026-12-25T16:38:24Z",
+   "url": "https://u.today/shiba-inu-sees-384-burn-rate-surge-on-christmas-day",
+   "source": "U.Today",
+   "category": "Markets",
+   "coins": [
+    "SHIB"
+   ]
+  },
+  {
+   "slug": "crypto-won-the-white-house-but-its-biggest-political-battle-is-moving-to-congres",
+   "title": "Crypto won the White House but its biggest political battle is moving to Congress",
+   "description": "One of the strangest things about American politics is that the future of a multitrillion-dollar crypto industry could depend on a committee that, believe it or not, spends a lot of its time discussing soybeans. The Senate Agriculture Committee, which handles…",
+   "published_at": "2026-12-25T16:30:37Z",
+   "created_at": "2026-12-25T16:30:37Z",
+   "url": "https://cryptoslate.com/crypto-political-battles-white-house-congress/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/crypto-congress-committee-microphone.webp"
+  },
+  {
+   "slug": "bitcoin-s-christmas-comeback-coinbase-security-breach-xrp-s-quantum-push-weekly-",
+   "title": "Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap",
+   "description": "The Bitcoin quantum threat also eased over the past week after Anthropic published cryptography notes for its network.",
+   "published_at": "2026-12-25T16:23:00Z",
+   "created_at": "2026-12-25T16:23:00Z",
+   "url": "https://cryptopotato.com/bitcoins-christmas-comeback-coinbase-security-breach-xrps-quantum-push-weekly-recap/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2024/12/market_update_cover_new.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC",
+    "XRP"
+   ]
+  },
+  {
+   "slug": "bitcoin-taps-50k-but-glassnode-warns-the-market-bottom-may-not-be-in",
+   "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+   "description": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
+   "published_at": "2026-12-25T16:04:58Z",
+   "created_at": "2026-12-25T16:04:58Z",
+   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp",
+   "category": "Markets",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "the-year-in-ai-security-2026-the-machines-start-hacking-on-their-own",
+   "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+   "description": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
+   "published_at": "2026-12-25T16:01:04Z",
+   "created_at": "2026-12-25T16:01:04Z",
+   "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+   "source": "Decrypt",
+   "image": "https://cdn.decrypt.co/wp-content/uploads/2025/08/crime_hacker-gID_7.png"
+  },
+  {
+   "slug": "peter-schiff-sends-christmas-greetings-to-bitcoiners-with-50k-warning",
+   "title": "Peter Schiff Sends Christmas Greetings to Bitcoiners With $50K Warning",
+   "description": "Perennial Bitcoin bear Peter Schiff has wished the cryptocurrency community a merry Christmas, but his festive message comes with a $50,000 warning.",
+   "published_at": "2026-12-25T15:56:19Z",
+   "created_at": "2026-12-25T15:56:19Z",
+   "url": "https://u.today/peter-schiff-sends-christmas-greetings-to-bitcoiners-with-50k-warning",
+   "source": "U.Today",
+   "category": "Bitcoin"
+  },
+  {
+   "slug": "cardano-community-gets-key-node-upgrade-at-christmas-what-s-new",
+   "title": "Cardano Community Gets Key Node Upgrade at Christmas: What’s New?",
+   "description": "Cardano’s Christmas Eve Node release marks a major development milestone, bringing the Dijkstra hard fork closer.",
+   "published_at": "2026-12-25T15:30:49Z",
+   "created_at": "2026-12-25T15:30:49Z",
+   "url": "https://u.today/cardano-community-gets-key-node-upgrade-at-christmas-whats-new",
+   "source": "U.Today",
+   "category": "Altcoins",
+   "coins": [
+    "ADA"
+   ]
+  },
+  {
+   "slug": "xrp-hits-near-perfect-balance-on-the-world-s-biggest-crypto-exchange-as-2026-end",
+   "title": "XRP Hits Near-Perfect Balance on the World's Biggest Crypto Exchange as 2026 Ends",
+   "description": "For almost every XRP that leaves Binance, another one now comes in, but sellers still had the upper hand for most of the past month.",
+   "published_at": "2026-12-25T15:13:05Z",
+   "created_at": "2026-12-25T15:13:05Z",
+   "url": "https://u.today/xrp-hits-near-perfect-balance-on-the-worlds-biggest-crypto-exchange-as-2026-ends",
+   "source": "U.Today",
+   "category": "Altcoins",
+   "coins": [
+    "XRP"
+   ]
+  },
+  {
+   "slug": "crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models",
+   "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
+   "description": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings.",
+   "published_at": "2026-12-25T15:01:03Z",
+   "created_at": "2026-12-25T15:01:03Z",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1239809387-scaled.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "bitcoin-s-christmas-rebound-above-50-000-brings-56-500-into-focus",
+   "title": "Bitcoin’s Christmas rebound above $50,000 brings $56,500 into focus",
+   "description": "Coins that recent buyers moved on Dec. 24 showed a small average gain, even as most of their holdings sat below cost. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published_at": "2026-12-25T15:00:50Z",
+   "created_at": "2026-12-25T15:00:50Z",
+   "url": "https://cryptoslate.com/bitcoins-christmas-rebound-above-50000-brings-56500-into-focus/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-kite-tether.webp",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "coinbase-says-a-small-amount-of-corporate-cash-was-stolen-but-data-points-to-85-",
+   "title": "Coinbase Says ‘a Small Amount’ of Corporate Cash Was Stolen, but Data Points to $85.6M",
+   "description": "Initial reports suggested it was a whale purchase, but there's a lot more to the story.",
+   "published_at": "2026-12-25T14:02:23Z",
+   "created_at": "2026-12-25T14:02:23Z",
+   "url": "https://cryptopotato.com/coinbase-says-a-small-amount-of-corporate-cash-was-stolen-but-data-points-to-85-6m/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2026/11/coinbase_hacker_cover.jpg"
+  },
+  {
+   "slug": "the-year-in-dogecoin-2026-doge-gets-wall-street-s-stamp-and-a-cold-shoulder",
+   "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
+   "description": "Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel.",
+   "published_at": "2026-12-25T14:01:03Z",
+   "created_at": "2026-12-25T14:01:03Z",
+   "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+   "source": "Decrypt",
+   "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Doge4-gID_7.png",
+   "category": "Altcoins",
+   "coins": [
+    "DOGE"
+   ]
+  },
+  {
+   "slug": "bitcoin-the-fed-stole-christmas",
+   "title": "Bitcoin: The Fed Stole Christmas",
+   "description": "▶ Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas. This post Bitcoin: The Fed Stole Christmas first appeared on Bitcoin Magazine and is written by…",
+   "published_at": "2026-12-25T14:00:05Z",
+   "created_at": "2026-12-25T14:00:05Z",
+   "url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+   "source": "Bitcoin Magazine",
+   "image": "https://img.youtube.com/vi/HZxDYo7v8Co/hqdefault.jpg",
+   "category": "Markets",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "cz-overtakes-satoshi-nakamoto-tether-s-devasini-takes-second-place-in-crypto-wea",
+   "title": "CZ Overtakes Satoshi Nakamoto, Tether’s Devasini Takes Second Place in Crypto Wealth Rankings",
+   "description": "CZ and Devasini dominate the latest crypto wealth estimates, while falling Coinbase shares and Strategy's Bitcoin losses tell another story.",
+   "published_at": "2026-12-25T13:40:24Z",
+   "created_at": "2026-12-25T13:40:24Z",
+   "url": "https://cryptopotato.com/cz-overtakes-satoshi-nakamoto-tethers-devasini-takes-second-place-in-crypto-wealth-rankings/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2021/11/Changpeng_Zhao.jpg",
+   "category": "Bitcoin"
+  },
+  {
+   "slug": "here-s-what-happened-in-crypto-today",
+   "title": "Here’s what happened in crypto today",
+   "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published_at": "2026-12-25T13:33:38Z",
+   "created_at": "2026-12-25T13:33:38Z",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+   "category": "Markets"
   },
   {
    "slug": "coinbase-confirms-exploit-on-christmas-says-user-funds-safe",
@@ -359,17 +661,6 @@
    ]
   },
   {
-   "slug": "here-s-what-happened-in-crypto-today",
-   "title": "Here’s what happened in crypto today",
-   "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published_at": "2026-12-25T06:00:00Z",
-   "created_at": "2026-12-25T06:00:00Z",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-   "category": "Markets"
-  },
-  {
    "slug": "xrp-open-interest-jumps-80m-before-a-12-hour-selling-streak-on-binance",
    "title": "XRP Open Interest Jumps $80M Before a 12 Hour Selling Streak on Binance",
    "description": "Sellers led spot trading on Binance for 12 straight hours. XRP still closed above 80 cents in nine of them.",
@@ -528,20 +819,6 @@
    ]
   },
   {
-   "slug": "the-bitcoin-you-bought-first-could-determine-your-taxable-gains-even-if-you-tran",
-   "title": "The Bitcoin you bought first could determine your taxable gains even if you transferred it last",
-   "description": "If relief ends Dec. 31, the instructions a broker has at sale time could decide whether a US investor realizes a gain or a loss. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published_at": "2026-12-24T20:20:02Z",
-   "created_at": "2026-12-24T20:20:02Z",
-   "url": "https://cryptoslate.com/the-bitcoin-you-bought-first-could-determine-your-taxable-gains-even-if-you-transferred-it-last/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-lot-magnifier-choice.webp",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
    "slug": "binance-wipes-out-5-39-million-in-xrp-shorts-then-bulls-lose-0-80",
    "title": "Binance Wipes Out $5.39 Million in XRP Shorts, Then Bulls Lose $0.80",
    "description": "Binance liquidated $5.39 million in XRP shorts in one week. Two days accounted for nearly two thirds of that total.",
@@ -589,20 +866,6 @@
    "category": "Bitcoin",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "slug": "xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares",
-   "title": "XRP ETF split could cash out investors with fewer than 10 shares",
-   "description": "XRPI will redeem fractional shares after a 1-for-10 reverse split, with brokers handling the proceeds for their customers. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published_at": "2026-12-24T19:00:37Z",
-   "created_at": "2026-12-24T19:00:37Z",
-   "url": "https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-broker-cash-exchange.webp",
-   "category": "Markets",
-   "coins": [
-    "XRP"
    ]
   },
   {
@@ -665,20 +928,6 @@
    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-18-gID_7.png"
   },
   {
-   "slug": "ethereum-added-nearly-1-million-eth-how-much-did-that-dilute-holders",
-   "title": "Ethereum added nearly 1 million ETH. How much did that dilute holders?",
-   "description": "Through Dec. 23, a wallet with an unchanged balance saw its share of total ETH supply shrink by just 0.81%. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published_at": "2026-12-24T18:00:31Z",
-   "created_at": "2026-12-24T18:00:31Z",
-   "url": "https://cryptoslate.com/ethereum-added-nearly-1-million-eth-how-much-did-that-dilute-holders/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-inflation-falling-price.webp",
-   "category": "Altcoins",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
    "slug": "ai-advances-put-banks-quantum-security-plans-on-a-2027-fast-track-danny-ryan",
    "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
    "description": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
@@ -739,16 +988,6 @@
    "source": "The Block",
    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Energy-token-cover-lightning-bolt-over-oil-drums.jpg",
    "category": "Altcoins"
-  },
-  {
-   "slug": "evernode-plans-to-shut-down-after-hack-and-warns-against-buying-evr",
-   "title": "Evernode plans to shut down after hack and warns against buying EVR",
-   "description": "Evernode says changing its contracts takes more than five days, and fewer voters could help an attacker divert remaining EVR. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published_at": "2026-12-24T17:00:00Z",
-   "created_at": "2026-12-24T17:00:00Z",
-   "url": "https://cryptoslate.com/evernode-plans-to-shut-down-after-hack-and-warns-against-buying-evr/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/evernode-host-shutdown-vote.webp"
   },
   {
    "slug": "coinbase-ceo-brian-armstrong-says-decentralization-can-ease-ai-fears",
@@ -1619,20 +1858,6 @@
    "category": "Mining"
   },
   {
-   "slug": "lyn-alden-and-nic-carter-discuss-freezing-satoshi-s-bitcoin-amid-quantum-threat",
-   "title": "Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat",
-   "description": "Bitcoin Magazine Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat Nic Carter said Tuesday he moderated his freeze-fork view after broad community opposition, and he and Lyn Alden expect a well-vetted post-quantum proposal in the…",
-   "published_at": "2026-12-23T15:59:00Z",
-   "created_at": "2026-12-23T15:59:00Z",
-   "url": "https://bitcoinmagazine.com/news/lyn-alden-and-nic-carter-discuss-bitcoin",
-   "source": "Bitcoin Magazine",
-   "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Lyn-Alden-and-Nic-Carter-Discuss-Freezing-Satoshis-Bitcoin-Amid-Quantum-Threat.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
    "slug": "over-500-million-xrp-5-directors-ripple-backed-evernorth-fixes-board-error-in-ne",
    "title": "Over 500 Million XRP, 5 Directors: Ripple-Backed Evernorth Fixes Board Error in New SEC Filing",
    "description": "Ripple-backed Evernorth (XRPN), which holds over 500 million XRP, has corrected its corporate charter to show that its board has five seats, not nine.",
@@ -1644,238 +1869,7 @@
    "coins": [
     "XRP"
    ]
-  },
-  {
-   "slug": "ethereum-foundation-tests-whether-ai-can-handle-the-network-s-future-upgrades",
-   "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
-   "description": "The Ethereum Foundation tested 17 AI models across five major Ethereum clients to measure their ability to implement new upgrades.",
-   "published_at": "2026-12-23T14:55:49Z",
-   "created_at": "2026-12-23T14:55:49Z",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
-   "source": "The Block",
-   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-951165810-scaled.jpg",
-   "category": "Altcoins",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "slug": "cardano-marks-historic-governance-milestone-as-countdown-to-2027-upgrade-begins",
-   "title": "Cardano Marks Historic Governance Milestone as Countdown to 2027 Upgrade Begins",
-   "description": "New Constitution action makes history as preparations converge towards 2027 hard fork upgrade.",
-   "published_at": "2026-12-23T14:55:00Z",
-   "created_at": "2026-12-23T14:55:00Z",
-   "url": "https://u.today/cardano-marks-historic-governance-milestone-as-countdown-to-2027-upgrade-begins",
-   "source": "U.Today",
-   "category": "Altcoins",
-   "coins": [
-    "ADA"
-   ]
-  },
-  {
-   "slug": "ethereum-foundation-launches-ethbench-to-test-whether-ai-models-actually-underst",
-   "title": "Ethereum Foundation Launches EthBench to Test Whether AI Models Actually Understand ETH",
-   "description": "The Ethereum Foundation gave 17 AI models 195 custom tasks in EthBench, so they cannot rely on Ethereum upgrades they already memorized.",
-   "published_at": "2026-12-23T14:39:35Z",
-   "created_at": "2026-12-23T14:39:35Z",
-   "url": "https://u.today/ethereum-foundation-launches-ethbench-to-test-whether-ai-models-actually-understand-eth",
-   "source": "U.Today",
-   "category": "Altcoins",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "slug": "from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
-   "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
-   "description": "A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.",
-   "published_at": "2026-12-23T14:34:13Z",
-   "created_at": "2026-12-23T14:34:13Z",
-   "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
-   "source": "Decrypt",
-   "image": "https://cdn.decrypt.co/wp-content/uploads/2026/01/crypto-trading-gen-z-decrypt-style-gID_7.jpg",
-   "category": "Markets"
-  },
-  {
-   "slug": "uae-backed-entity-gives-up-49-stake-in-trump-s-crypto-firm-hands-it-to-democrat-",
-   "title": "UAE-Backed Entity Gives Up 49% Stake in Trump’s Crypto Firm, Hands It to Democrat-Led Trust",
-   "description": "Former Democratic Senator Tom Harkin oversees the US charitable trust receiving a 49% stake donated by an entity backed by Sheikh Tahnoon.",
-   "published_at": "2026-12-23T14:31:38Z",
-   "created_at": "2026-12-23T14:31:38Z",
-   "url": "https://cryptopotato.com/uae-backed-entity-gives-up-49-stake-in-trumps-crypto-firm-hands-it-to-democrat-led-trust/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2020/10/DonaldJTrump-min.jpg"
-  },
-  {
-   "slug": "xrp-ledger-becomes-fifth-largest-blockchain-by-total-rwas",
-   "title": "XRP Ledger Becomes Fifth-Largest Blockchain by Total RWAs",
-   "description": "XRP Ledger emerges as the fifth-largest blockchain network by total RWAs, sitting right behind Solana as Ethereum leads with about $14.7 billion in tokenized assets.",
-   "published_at": "2026-12-23T14:04:46Z",
-   "created_at": "2026-12-23T14:04:46Z",
-   "url": "https://u.today/xrp-ledger-becomes-fifth-largest-blockchain-by-total-rwas",
-   "source": "U.Today",
-   "category": "Altcoins",
-   "coins": [
-    "XRP"
-   ]
-  },
-  {
-   "slug": "shib-burners-go-quiet-0-shiba-inu-tokens-burned-in-24-hours",
-   "title": "SHIB Burners Go Quiet: 0 Shiba Inu Tokens Burned in 24 Hours",
-   "description": "SHIB burn rate flatlines for 24 hours as activity cools.",
-   "published_at": "2026-12-23T13:30:00Z",
-   "created_at": "2026-12-23T13:30:00Z",
-   "url": "https://u.today/shib-burners-go-quiet-0-shiba-inu-tokens-burned-in-24-hours",
-   "source": "U.Today",
-   "category": "Altcoins",
-   "coins": [
-    "SHIB"
-   ]
-  },
-  {
-   "slug": "crash-and-comeback-this-altcoin-goes-wild-following-binance-announcement",
-   "title": "Crash and Comeback: This Altcoin Goes Wild Following Binance Announcement",
-   "description": "The delisting process is scheduled to last around three hours.",
-   "published_at": "2026-12-23T13:22:46Z",
-   "created_at": "2026-12-23T13:22:46Z",
-   "url": "https://cryptopotato.com/crash-and-comeback-this-altcoin-goes-wild-following-binance-announcement/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2025/09/Binance_CB-19.jpg",
-   "category": "Markets"
-  },
-  {
-   "slug": "false-alarm-for-xrp-binance-wallet-dominance-hits-48-as-whale-deposits-sink-to-s",
-   "title": "False Alarm for XRP? Binance Wallet Dominance Hits 48% as Whale Deposits Sink to Six-Year Low",
-   "description": "Despite a 106% jump in net XRP depositing wallets on Binance near $0.77, whale deposits are at their lowest point in six years.",
-   "published_at": "2026-12-23T13:20:30Z",
-   "created_at": "2026-12-23T13:20:30Z",
-   "url": "https://u.today/false-alarm-for-xrp-binance-wallet-dominance-hits-48-as-whale-deposits-sink-to-six-year-low",
-   "source": "U.Today",
-   "category": "Altcoins",
-   "coins": [
-    "XRP"
-   ]
-  },
-  {
-   "slug": "morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
-   "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
-   "description": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
-   "published_at": "2026-12-23T13:16:26Z",
-   "created_at": "2026-12-23T13:16:26Z",
-   "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
-   "source": "Decrypt",
-   "image": "https://cdn.decrypt.co/wp-content/uploads/2025/10/zcash-gID_7.jpg",
-   "coins": [
-    "ZEC"
-   ]
-  },
-  {
-   "slug": "uae-investor-exits-49-wlfi-stake-ahead-of-us-probes-report",
-   "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
-   "description": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025.",
-   "published_at": "2026-12-23T12:54:54Z",
-   "created_at": "2026-12-23T12:54:54Z",
-   "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHD51G8B4CQQQYXSMMBRF6N/united-arab-emirates-map-wlfi-1.jpg"
-  },
-  {
-   "slug": "welcome-to-the-trenches-decrypt-and-phantom-s-new-meme-coin-situation-room",
-   "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
-   "description": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.",
-   "published_at": "2026-12-23T12:40:51Z",
-   "created_at": "2026-12-23T12:40:51Z",
-   "url": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
-   "source": "Decrypt",
-   "image": "https://cdn.decrypt.co/wp-content/uploads/2026/12/d215afb5-3bc4-447a-a781-9f3470b584d9-gID_7.png",
-   "category": "Markets"
-  },
-  {
-   "slug": "ethereum-devs-back-pq-orbit-for-post-quantum-consensus-upgrade",
-   "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-   "description": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
-   "published_at": "2026-12-23T12:30:44Z",
-   "created_at": "2026-12-23T12:30:44Z",
-   "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHA991RHARM1NMFXDAV615Q/hi-what-is-ethereum-encryption-1.jpg",
-   "category": "Altcoins",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "slug": "shiba-inu-shib-finally-breaks-85-trillion-milestone",
-   "title": "Shiba Inu (SHIB) Finally Breaks 85 Trillion Milestone",
-   "description": "Shiba Inu has officially broken above the 85 trillion token threshold in total exchange reserves, reinforcing bearish selling pressure as the token trades sideways below its key moving averages.",
-   "published_at": "2026-12-23T12:30:00Z",
-   "created_at": "2026-12-23T12:30:00Z",
-   "url": "https://u.today/shiba-inu-shib-finally-breaks-85-trillion-milestone",
-   "source": "U.Today",
-   "category": "Altcoins",
-   "coins": [
-    "SHIB"
-   ]
-  },
-  {
-   "slug": "jed-mccaleb-s-stellar-xlm-dethrones-solana-for-top-3-spot-in-global-rwa-market",
-   "title": "Jed McCaleb's Stellar (XLM) Dethrones Solana for Top-3 Spot in Global RWA Market",
-   "description": "Stellar (XLM) hits $5 billion in tokenized assets to claim 12% of the global RWA market, with Solana (SOL) down to fourth place.",
-   "published_at": "2026-12-23T12:19:10Z",
-   "created_at": "2026-12-23T12:19:10Z",
-   "url": "https://u.today/jed-mccalebs-stellar-xlm-dethrones-solana-for-top-3-spot-in-global-rwa-market",
-   "source": "U.Today",
-   "category": "Markets",
-   "coins": [
-    "SOL"
-   ]
-  },
-  {
-   "slug": "eth-btc-forecast-why-ethereum-could-outperform-bitcoin-after-another-dip",
-   "title": "ETH/BTC Forecast: Why Ethereum Could Outperform Bitcoin After Another Dip",
-   "description": "CrediBULL links a possible Ethereum drop below $850 to Bitcoin trading near $30,000, before a broader market recovery lifts ETH against BTC.",
-   "published_at": "2026-12-23T12:09:40Z",
-   "created_at": "2026-12-23T12:09:40Z",
-   "url": "https://cryptopotato.com/eth-btc-forecast-why-ethereum-could-outperform-bitcoin-after-another-dip/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2023/12/Bitcoin_Ethereum.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC",
-    "ETH"
-   ]
-  },
-  {
-   "slug": "paribu-puts-hot-wallet-theft-at-13-6m-as-withdrawals-resume",
-   "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-   "description": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests.",
-   "published_at": "2026-12-23T11:46:08Z",
-   "created_at": "2026-12-23T11:46:08Z",
-   "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAH8YFKQQPS3K33E9T54K2P2/hand-coin-laptop-hack-crypto.jpg"
-  },
-  {
-   "slug": "emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
-   "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
-   "description": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.",
-   "published_at": "2026-12-23T11:38:12Z",
-   "created_at": "2026-12-23T11:38:12Z",
-   "url": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
-   "source": "Decrypt",
-   "image": "https://cdn.decrypt.co/wp-content/uploads/2025/11/world-liberty-financial-wlfi-trump-decrypt-style-gID_7.jpg"
-  },
-  {
-   "slug": "how-to-survive-a-merry-little-crypto-interrogation-this-christmas",
-   "title": "How to survive a merry little crypto interrogation this Christmas",
-   "description": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.",
-   "published_at": "2026-12-23T11:00:00Z",
-   "created_at": "2026-12-23T11:00:00Z",
-   "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZCJXJZ4SC8WRHWW4S0X9SH/christmas-dinner-questions-family.png",
-   "category": "Bitcoin"
   }
  ],
- "updatedAt": "2026-12-25T13:37:28Z"
+ "updatedAt": "2026-12-25T19:47:26Z"
 }
