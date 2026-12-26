@@ -3,11 +3,82 @@
   {
    "slug": "minerspal-dev-feed",
    "title": "[DEV] MinersPal staging news feed",
-   "description": "Staging feed generated 2026-12-26T18:49:54Z. Production users read news.json.",
-   "published_at": "2026-12-26T18:49:54Z",
-   "created_at": "2026-12-26T18:49:54Z",
+   "description": "Staging feed generated 2026-12-26T23:38:27Z. Production users read news.json.",
+   "published_at": "2026-12-26T23:38:27Z",
+   "created_at": "2026-12-26T23:38:27Z",
    "url": "https://github.com/brunec22/minerspal-data",
    "source": "MinersPal"
+  },
+  {
+   "slug": "american-workers-are-producing-more-wealth-while-their-pay-buys-less",
+   "title": "American workers are producing more wealth while their pay buys less",
+   "description": "American workers received the smallest share of what US businesses produce since the government began keeping records in 1947. Compensation accounted for 52.7% of nonfarm business output in the third quarter of 2026, even as companies were producing…",
+   "published_at": "2026-12-26T23:00:08Z",
+   "created_at": "2026-12-26T23:00:08Z",
+   "url": "https://cryptoslate.com/the-american-economy-is-doing-better-than-most-americans/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/worker-output-household-gap.webp"
+  },
+  {
+   "slug": "is-china-coming-for-the-entire-bitcoin-mining-supply-chain",
+   "title": "Is China Coming for the Entire Bitcoin Mining Supply Chain?",
+   "description": "Five years after Beijing's first sweeping crackdown, the country still hosts an estimated 110 EH/s of Bitcoin hash rate.",
+   "published_at": "2026-12-26T22:39:35Z",
+   "created_at": "2026-12-26T22:39:35Z",
+   "url": "https://cryptopotato.com/is-china-coming-for-the-entire-bitcoin-mining-supply-chain/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2024/01/bitcoin_china_cover.jpg",
+   "category": "Mining",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "only-2-billion-shib-in-24-hours-shiba-inu-demand-slows-as-christmas-rally-fades",
+   "title": "Only 2 Billion SHIB in 24 Hours: Shiba Inu Demand Slows as Christmas Rally Fades",
+   "description": "Shiba Inu exchange activity begins to grow weak as bull traders appear to be relenting after the massive Christmas rally began to cool.",
+   "published_at": "2026-12-26T21:53:00Z",
+   "created_at": "2026-12-26T21:53:00Z",
+   "url": "https://u.today/only-2-billion-shib-in-24-hours-shiba-inu-demand-slows-as-christmas-rally-fades",
+   "source": "U.Today",
+   "category": "Markets",
+   "coins": [
+    "SHIB"
+   ]
+  },
+  {
+   "slug": "uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-it",
+   "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+   "description": "Democratic Sen. Richard Blumenthal, incoming chair of an investigatory Senate committee, called the donation a \"PR stunt\" on X.",
+   "published_at": "2026-12-26T21:23:08Z",
+   "created_at": "2026-12-26T21:23:08Z",
+   "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2264962939-scaled.jpg"
+  },
+  {
+   "slug": "from-bitcoin-s-biggest-corporate-bull-to-selling-at-a-50-loss-the-rise-and-fall-",
+   "title": "From Bitcoin’s Biggest Corporate Bull to Selling at a 50% Loss: The Rise and Fall of Bitmax",
+   "description": "South Korea's largest publicly listed BTC holder just outlined plans to exit the market entirely. Here's its full story.",
+   "published_at": "2026-12-26T20:20:12Z",
+   "created_at": "2026-12-26T20:20:12Z",
+   "url": "https://cryptopotato.com/from-bitcoins-biggest-corporate-bull-to-selling-at-a-50-loss-the-rise-and-fall-of-bitmax/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2024/08/Bitcoin_Darkness.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "north-korean-hackers-breached-two-binance-executives-computers-before-separate-g",
+   "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+   "description": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
+   "published_at": "2026-12-26T19:09:56Z",
+   "created_at": "2026-12-26T19:09:56Z",
+   "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2271276700-scaled.jpg"
   },
   {
    "slug": "ethereum-was-sold-as-ultrasound-money-but-its-supply-just-hit-a-record-high",
@@ -535,16 +606,6 @@
    "url": "https://cryptopotato.com/walletconnect-suffers-security-breach-what-happened-and-should-users-be-worried/",
    "source": "CryptoPotato",
    "image": "https://cryptopotato.com/wp-content/uploads/2023/09/Exploit_hack.jpg"
-  },
-  {
-   "slug": "finland-s-plan-to-automate-crypto-taxes-has-one-big-problem",
-   "title": "Finland’s plan to automate crypto taxes has one big problem",
-   "description": "Finland will start including crypto gains and losses in prefilled tax returns in spring 2027, using information that exchanges have been collecting throughout 2026. The new reporting system should make tax season much easier for people who trade only on…",
-   "published_at": "2026-12-25T20:30:24Z",
-   "created_at": "2026-12-25T20:30:24Z",
-   "url": "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/finland-crypto-tax-roll.webp"
   },
   {
    "slug": "can-vvv-break-its-record-arthur-hayes-keeps-buying-but-a-sell-signal-flashes",
@@ -1831,65 +1892,7 @@
    "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours",
    "source": "Cointelegraph",
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7WNFYH0FRWPZX615E3RNKNQ/sponsored-marina-bay-sand-singapore-light-water11-1.jpg"
-  },
-  {
-   "slug": "evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr",
-   "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
-   "description": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
-   "published_at": "2026-12-24T01:28:26Z",
-   "created_at": "2026-12-24T01:28:26Z",
-   "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJTDWS015EBRKM2T5WZGG3N/not-like-before-digital-currencies-debut-amid-covid-19.jpg"
-  },
-  {
-   "slug": "5-unsettling-ways-ai-could-change-privacy-forever",
-   "title": "5 unsettling ways AI could change privacy forever",
-   "description": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over.",
-   "published_at": "2026-12-24T00:20:48Z",
-   "created_at": "2026-12-24T00:20:48Z",
-   "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJP3NFGEW67T1NZV0AHBABV/hi-chinese-anonym-bitcoin-mask.jpg"
-  },
-  {
-   "slug": "did-four-year-bitcoin-btc-cycle-finally-die-in-2026-not-really",
-   "title": "Did Four-Year Bitcoin (BTC) Cycle Finally Die in 2026? Not Really",
-   "description": "Despite claims from analysts and institutional voices that Bitcoin's four-year cycle has ended, the 2026 drawdown suggests the pattern is evolving in volatility rather than disappearing.",
-   "published_at": "2026-12-24T00:01:00Z",
-   "created_at": "2026-12-24T00:01:00Z",
-   "url": "https://u.today/opinions/did-four-year-bitcoin-btc-cycle-finally-die-in-2026-not-really",
-   "source": "U.Today",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "from-cz-to-crypto-mom-10-standout-interviews-from-the-block-in-2026",
-   "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
-   "description": "From post-quantum security and crypto regulation to prediction markets, institutional adoption and Bitcoin's future, here are 10 standout interviews from the past year.",
-   "published_at": "2026-12-23T23:31:02Z",
-   "created_at": "2026-12-23T23:31:02Z",
-   "url": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
-   "source": "The Block",
-   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2211501550-scaled.jpg",
-   "category": "Markets"
-  },
-  {
-   "slug": "allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
-   "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
-   "description": "▶ Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasury companies like Strategy, Strive and Metaplanet. This…",
-   "published_at": "2026-12-23T23:15:20Z",
-   "created_at": "2026-12-23T23:15:20Z",
-   "url": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
-   "source": "Bitcoin Magazine",
-   "image": "https://img.youtube.com/vi/f7g-rZ9sQXQ/hqdefault.jpg",
-   "category": "Markets",
-   "coins": [
-    "BTC"
-   ]
   }
  ],
- "updatedAt": "2026-12-26T18:49:54Z"
+ "updatedAt": "2026-12-26T23:38:27Z"
 }
