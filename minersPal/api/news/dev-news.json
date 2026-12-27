@@ -3,11 +3,38 @@
   {
    "slug": "minerspal-dev-feed",
    "title": "[DEV] MinersPal staging news feed",
-   "description": "Staging feed generated 2026-12-26T23:38:27Z. Production users read news.json.",
-   "published_at": "2026-12-26T23:38:27Z",
-   "created_at": "2026-12-26T23:38:27Z",
+   "description": "Staging feed generated 2026-12-27T05:36:52Z. Production users read news.json.",
+   "published_at": "2026-12-27T05:36:52Z",
+   "created_at": "2026-12-27T05:36:52Z",
    "url": "https://github.com/brunec22/minerspal-data",
    "source": "MinersPal"
+  },
+  {
+   "slug": "cz-explains-how-bitcoin-can-survive-the-quantum-and-ai-threat",
+   "title": "CZ Explains How Bitcoin Can Survive the Quantum and AI Threat",
+   "description": "He compared the threat to bookstores that ignored the Internet. Meanwhile, BNB Chain said its post-quantum signatures will stay opt-in.",
+   "published_at": "2026-12-27T04:40:45Z",
+   "created_at": "2026-12-27T04:40:45Z",
+   "url": "https://cryptopotato.com/cz-explains-how-bitcoin-can-survive-the-quantum-and-ai-threat/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2022/06/Changpeng_Zhao.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "zcash-sees-999-spot-netflow-plunge-as-seller-mystery-deepens",
+   "title": "Zcash Sees 999% Spot Netflow Plunge as Seller Mystery Deepens",
+   "description": "Zcash spot net inflow drops 999%, with an interesting divergence seen in the spot and futures markets.",
+   "published_at": "2026-12-27T01:00:00Z",
+   "created_at": "2026-12-27T01:00:00Z",
+   "url": "https://u.today/zcash-sees-999-spot-netflow-plunge-as-seller-mystery-deepens",
+   "source": "U.Today",
+   "category": "Markets",
+   "coins": [
+    "ZEC"
+   ]
   },
   {
    "slug": "american-workers-are-producing-more-wealth-while-their-pay-buys-less",
@@ -1847,20 +1874,6 @@
    ]
   },
   {
-   "slug": "bitcoin-faces-volatility-risk-ahead-of-nearly-10b-christmas-expiry",
-   "title": "Bitcoin Faces Volatility Risk Ahead of Nearly $10B Christmas Expiry",
-   "description": "At Christmas, liquidity is the wild card: with fewer participants around, the same order can move the price further it normally would.",
-   "published_at": "2026-12-24T06:32:59Z",
-   "created_at": "2026-12-24T06:32:59Z",
-   "url": "https://cryptopotato.com/bitcoin-faces-volatility-risk-ahead-of-nearly-10b-christmas-expiry/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2023/12/Bitcoin_Options.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
    "slug": "xrp-takes-center-stage-at-the-wall-street-journal-amid-brutal-crypto-winter",
    "title": "XRP Takes Center Stage at The Wall Street Journal Amid Brutal Crypto Winter",
    "description": "XRP's advertising blitz has made its way from the New York subway to The Wall Street Journal, earning praise from prominent ETF expert Nate Geraci.",
@@ -1882,17 +1895,7 @@
    "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals",
    "source": "Cointelegraph",
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5ES4410V5T0TB2Z1ESB86ZY/hi-south-korea-lifts-9-year-corporate-crypto-ban-what-the-policy-change-means-2.jpg"
-  },
-  {
-   "slug": "singapore-police-tether-recover-3-8m-in-stolen-crypto-in-6-hours",
-   "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
-   "description": "Tether froze more than $3.7 billion in illicit assets this year.",
-   "published_at": "2026-12-24T02:53:07Z",
-   "created_at": "2026-12-24T02:53:07Z",
-   "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7WNFYH0FRWPZX615E3RNKNQ/sponsored-marina-bay-sand-singapore-light-water11-1.jpg"
   }
  ],
- "updatedAt": "2026-12-26T23:38:27Z"
+ "updatedAt": "2026-12-27T05:36:52Z"
 }
