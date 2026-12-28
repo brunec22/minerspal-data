@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T07:26:49Z",
+ "updatedAt": "2026-12-28T19:27:24Z",
  "coins": {
   "ABEL": {
    "id": 397,
@@ -138,12 +138,6 @@
    "algorithm": "Scrypt",
    "unit": 1000000000.0,
    "unitLabel": "Gh/s"
-  },
-  "LPEPE": {
-   "id": 462,
-   "algorithm": "YescryptR32",
-   "unit": 1000.0,
-   "unitLabel": "kh/s"
   },
   "LTC": {
    "id": 4,
