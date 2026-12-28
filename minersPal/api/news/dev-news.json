@@ -3,11 +3,108 @@
   {
    "slug": "minerspal-dev-feed",
    "title": "[DEV] MinersPal staging news feed",
-   "description": "Staging feed generated 2026-12-27T23:47:02Z. Production users read news.json.",
-   "published_at": "2026-12-27T23:47:02Z",
-   "created_at": "2026-12-27T23:47:02Z",
+   "description": "Staging feed generated 2026-12-28T06:13:50Z. Production users read news.json.",
+   "published_at": "2026-12-28T06:13:50Z",
+   "created_at": "2026-12-28T06:13:50Z",
    "url": "https://github.com/brunec22/minerspal-data",
    "source": "MinersPal"
+  },
+  {
+   "slug": "here-s-what-happened-in-crypto-today",
+   "title": "Here’s what happened in crypto today",
+   "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published_at": "2026-12-28T06:00:00Z",
+   "created_at": "2026-12-28T06:00:00Z",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high",
+   "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+   "description": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.",
+   "published_at": "2026-12-28T04:50:19Z",
+   "created_at": "2026-12-28T04:50:19Z",
+   "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXFP256FZ5CM1672YEZQGRQ/hi-new-year-x-mas-santa-krampus.jpg"
+  },
+  {
+   "slug": "vitalik-buterin-warns-whoever-wins-the-ai-race-may-never-lose-power",
+   "title": "Vitalik Buterin Warns Whoever Wins the AI Race May Never Lose Power",
+   "description": "Vitalik Buterin wants AI defenses open to everyone. A crypto wallet offers a simple test of who’s in control when an AI agent can spend your money.",
+   "published_at": "2026-12-28T04:37:32Z",
+   "created_at": "2026-12-28T04:37:32Z",
+   "url": "https://bitcoinist.com/vitalik-buterin-ai-race-open-source-defense/",
+   "source": "Bitcoinist",
+   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/vitalik-buterin-ai-defense-848d7374c466-640x360.jpg"
+  },
+  {
+   "slug": "strive-bitcoin-purchases-crash-95-then-came-5-words-from-its-ceo",
+   "title": "Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO",
+   "description": "Matt Cole hinted at one last Bitcoin buy for 2026. Strive added 40 BTC in its latest reported week, yet each diluted share ended up with 94 fewer sats.",
+   "published_at": "2026-12-28T04:34:30Z",
+   "created_at": "2026-12-28T04:34:30Z",
+   "url": "https://www.newsbtc.com/bitcoin-news/strive-bitcoin-purchases/",
+   "source": "NewsBTC",
+   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-orange-dot-449eac09d425-750x422.jpg",
+   "category": "Markets",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "bitcoin-slips-to-48-5k-as-christmas-rally-loses-steam-again",
+   "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+   "description": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
+   "published_at": "2026-12-28T03:28:24Z",
+   "created_at": "2026-12-28T03:28:24Z",
+   "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX951NJTWFQSMXVEZHCRM9A/bitcoin-santa-clause-rally-drop.jpg",
+   "category": "Markets",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "israeli-officer-indicted-for-iran-strike-polymarket-bets-also-wagered-on-yemen-s",
+   "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
+   "description": "The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors.",
+   "published_at": "2026-12-28T02:09:09Z",
+   "created_at": "2026-12-28T02:09:09Z",
+   "url": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-452171240-scaled.jpg"
+  },
+  {
+   "slug": "coinbase-s-christmas-exploit-bitcoin-s-santa-rally-hodler-s-digest",
+   "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+   "description": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
+   "published_at": "2026-12-28T01:41:23Z",
+   "created_at": "2026-12-28T01:41:23Z",
+   "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX2K7SXP3VWRKSEQSS3E19W/hodlers-digest-cover-2025-style.png",
+   "category": "Markets",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "near-protocol-near-monero-xmr-and-dogecoin-doge-price-analysis-for-december-28-c",
+   "title": "Near Protocol (NEAR), Monero (XMR) and Dogecoin (DOGE) Price Analysis for December 28: Calm Before the Storm",
+   "description": "NEAR, Monero and Dogecoin are showing sharply different performances after the December crash, with NEAR consolidating, XMR leading the recovery and DOGE struggling to regain momentum.",
+   "published_at": "2026-12-28T00:01:00Z",
+   "created_at": "2026-12-28T00:01:00Z",
+   "url": "https://u.today/price-analysis/near-protocol-near-monero-xmr-and-dogecoin-doge-price-analysis-for-december-28-calm-before-the",
+   "source": "U.Today",
+   "category": "Markets",
+   "coins": [
+    "DOGE",
+    "XMR"
+   ]
   },
   {
    "slug": "how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank",
@@ -543,20 +640,6 @@
    ]
   },
   {
-   "slug": "solana-traders-swapped-8-08-billion-in-a-week-sol-still-struggles-to-hold-60",
-   "title": "Solana Traders Swapped $8.08 Billion in a Week. SOL Still Struggles to Hold $60",
-   "description": "More swaps can boost revenue for trading apps without leaving customers holding more SOL.",
-   "published_at": "2026-12-27T12:22:07Z",
-   "created_at": "2026-12-27T12:22:07Z",
-   "url": "https://bitcoinist.com/solana-price-dex-volume-60/",
-   "source": "Bitcoinist",
-   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/sol-dex-volume-cover-377aaf505e74-640x360.jpg",
-   "category": "Altcoins",
-   "coins": [
-    "SOL"
-   ]
-  },
-  {
    "slug": "xrp-price-closes-above-0-80-again-on-72-less-spot-volume",
    "title": "XRP Price Closes Above $0.80 Again on 72% Less Spot Volume",
    "description": "Three closes above $0.80 hide a sharp drop in spot trading and heavy losses for bullish bets.",
@@ -687,20 +770,6 @@
    "url": "https://u.today/coinbase-director-discovers-hidden-clues-in-satoshis-whitepaper-pdfs",
    "source": "U.Today",
    "category": "Bitcoin"
-  },
-  {
-   "slug": "bnb-price-is-back-at-472-the-last-rejection-sent-it-tumbling-to-445",
-   "title": "BNB Price Is Back at $472. The Last Rejection Sent It Tumbling to $445",
-   "description": "Chain activity climbed while nearly half the Saturday trading volume disappeared from the main spot pair.",
-   "published_at": "2026-12-27T09:30:13Z",
-   "created_at": "2026-12-27T09:30:13Z",
-   "url": "https://www.newsbtc.com/altcoin-news/bnb-price-chain-transactions-spot-volume/",
-   "source": "NewsBTC",
-   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bnb-spot-volume-cover-b07f2102056c-750x422.jpg",
-   "category": "Markets",
-   "coins": [
-    "BNB"
-   ]
   },
   {
    "slug": "exactly-what-satoshi-designed-scaramucci-explains-bitcoin-s-built-in-shock-absor",
@@ -1436,17 +1505,6 @@
    "category": "Bitcoin"
   },
   {
-   "slug": "here-s-what-happened-in-crypto-today",
-   "title": "Here’s what happened in crypto today",
-   "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published_at": "2026-12-25T13:33:38Z",
-   "created_at": "2026-12-25T13:33:38Z",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-   "category": "Markets"
-  },
-  {
    "slug": "coinbase-confirms-exploit-on-christmas-says-user-funds-safe",
    "title": "Coinbase confirms exploit on Christmas, says user funds safe",
    "description": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
@@ -1821,69 +1879,7 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "slug": "xrp-and-sol-dominate-altcoin-etf-flows-in-2026-as-zec-hype-emerge-as-new-contend",
-   "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
-   "description": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
-   "published_at": "2026-12-24T17:01:02Z",
-   "created_at": "2026-12-24T17:01:02Z",
-   "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
-   "source": "The Block",
-   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2171382762-scaled.jpg",
-   "category": "Markets",
-   "coins": [
-    "SOL",
-    "XRP",
-    "ZEC"
-   ]
-  },
-  {
-   "slug": "one-token-is-a-third-of-tokenized-commodities",
-   "title": "One Token Is a Third of Tokenized Commodities",
-   "description": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came on Dec. 15. It lets WisdomTree offer tokenized and…",
-   "published_at": "2026-12-24T17:00:00Z",
-   "created_at": "2026-12-24T17:00:00Z",
-   "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
-   "source": "The Block",
-   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Energy-token-cover-lightning-bolt-over-oil-drums.jpg",
-   "category": "Altcoins"
-  },
-  {
-   "slug": "coinbase-ceo-brian-armstrong-says-decentralization-can-ease-ai-fears",
-   "title": "Coinbase CEO Brian Armstrong Says Decentralization Can Ease AI Fears",
-   "description": "Coinbase faces a contradiction as its CEO promotes financial independence while critics point to the control CEXs exercise over users' funds.",
-   "published_at": "2026-12-24T16:58:07Z",
-   "created_at": "2026-12-24T16:58:07Z",
-   "url": "https://cryptopotato.com/coinbase-ceo-brian-armstrong-says-decentralization-can-ease-ai-fears/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2020/11/Brian-Armstrong-min.jpg"
-  },
-  {
-   "slug": "bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
-   "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-   "description": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
-   "published_at": "2026-12-24T16:26:00Z",
-   "created_at": "2026-12-24T16:26:00Z",
-   "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAMDNQYCWT459JS6SWVFKV2A/hi-can-bitcoins-hard-cap-of-21-million-be-changed-1.jpg",
-   "category": "Markets",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "decrypt-s-top-10-wtf-moments-in-crypto-and-tech-2026",
-   "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
-   "description": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.",
-   "published_at": "2026-12-24T16:01:02Z",
-   "created_at": "2026-12-24T16:01:02Z",
-   "url": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
-   "source": "Decrypt",
-   "image": "https://cdn.decrypt.co/wp-content/uploads/2026/12/Decrypt-WTF-2026-gID_7.png",
-   "category": "Bitcoin"
   }
  ],
- "updatedAt": "2026-12-27T23:47:02Z"
+ "updatedAt": "2026-12-28T06:13:50Z"
 }
