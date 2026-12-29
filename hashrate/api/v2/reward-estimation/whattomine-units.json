@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T19:27:24Z",
+ "updatedAt": "2026-12-29T03:14:46Z",
  "coins": {
   "ABEL": {
    "id": 397,
@@ -24,12 +24,6 @@
    "algorithm": "Blake3",
    "unit": 1000000000.0,
    "unitLabel": "Gh/s"
-  },
-  "ARRR": {
-   "id": 298,
-   "algorithm": "Equihash",
-   "unit": 1000.0,
-   "unitLabel": "kh/s"
   },
   "BTC": {
    "id": 1,
