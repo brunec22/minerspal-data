@@ -3,11 +3,297 @@
   {
    "slug": "minerspal-dev-feed",
    "title": "[DEV] MinersPal staging news feed",
-   "description": "Staging feed generated 2026-12-29T01:48:25Z. Production users read news.json.",
-   "published_at": "2026-12-29T01:48:25Z",
-   "created_at": "2026-12-29T01:48:25Z",
+   "description": "Staging feed generated 2026-12-29T09:27:26Z. Production users read news.json.",
+   "published_at": "2026-12-29T09:27:26Z",
+   "created_at": "2026-12-29T09:27:26Z",
    "url": "https://github.com/brunec22/minerspal-data",
    "source": "MinersPal"
+  },
+  {
+   "slug": "artemis-shuts-down-crypto-business-following-acquisition-by-token-terminal",
+   "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
+   "description": "Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin.",
+   "published_at": "2026-12-29T09:17:57Z",
+   "created_at": "2026-12-29T09:17:57Z",
+   "url": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/julius-drost-kuXu5N2saNk-unsplash-scaled.jpg",
+   "category": "Altcoins"
+  },
+  {
+   "slug": "vvv-and-pump-chart-double-digit-gains-btc-extends-post-attack-recovery-market-wa",
+   "title": "VVV and PUMP Chart Double-Digit Gains, BTC Extends Post-Attack Recovery: Market Watch",
+   "description": "VVV, in fact, saw a new all-time high today.",
+   "published_at": "2026-12-29T09:09:26Z",
+   "created_at": "2026-12-29T09:09:26Z",
+   "url": "https://cryptopotato.com/vvv-and-pump-chart-double-digit-gains-btc-extends-post-attack-recovery-market-watch/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2025/09/Bitcoin_mw.jpg",
+   "category": "Markets",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "bnb-chain-to-become-one-of-the-first-top-10-chains-with-quantum-resistant-signat",
+   "title": "BNB Chain to Become One of the First Top-10 Chains With Quantum-Resistant Signatures",
+   "description": "BNB Chain is accelerating its transition to quantum-resistant cryptography, with native post-quantum signature verification now live on testnet and mainnet deployment targeted for January 2027.",
+   "published_at": "2026-12-29T09:00:00Z",
+   "created_at": "2026-12-29T09:00:00Z",
+   "url": "https://u.today/bnb-chain-to-become-one-of-the-first-top-10-chains-with-quantum-resistant-signatures",
+   "source": "U.Today",
+   "coins": [
+    "BNB"
+   ]
+  },
+  {
+   "slug": "strategy-boosts-net-bitcoin-per-share-by-77-sats-without-buying-any-btc",
+   "title": "Strategy boosts net Bitcoin per share by 77 sats without buying any BTC",
+   "description": "Buying STRC below its stated amount added an estimated 24 satoshis per share versus retaining cash, before preferred dividends. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published_at": "2026-12-29T08:50:15Z",
+   "created_at": "2026-12-29T08:50:15Z",
+   "url": "https://cryptoslate.com/strategy-boosts-net-bitcoin-per-share-by-77-sats-without-buying-any-btc/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/01-strategy-vault-net-bps.webp",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "bitcoin-etfs-extend-christmas-recovery-with-449m-in-3-day-inflows",
+   "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+   "description": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
+   "published_at": "2026-12-29T08:29:09Z",
+   "created_at": "2026-12-29T08:29:09Z",
+   "url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0AQE1Q3M3CHEP2VRQQW2RC/canada-skating-hokey-ice-winter-playing-bitcoin.jpg",
+   "category": "Markets",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "south-korea-to-ease-restrictions-to-promote-blockchain-adoption-among-financial-",
+   "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
+   "description": "South Korea's Fair Trade Commission also announced plans to allow liquidity providers to reduce concentration in large crypto exchanges.",
+   "published_at": "2026-12-29T08:12:31Z",
+   "created_at": "2026-12-29T08:12:31Z",
+   "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/daniel-bernard-RbaGeW_LbGs-unsplash-scaled-e1798530711345.jpg"
+  },
+  {
+   "slug": "what-sell-signal-vvv-defies-bearish-warning-with-new-all-time-high",
+   "title": "What Sell Signal? VVV Defies Bearish Warning With New All-Time High",
+   "description": "There was a daily sell signal flagged a few days ago, but it didn't really materialize.",
+   "published_at": "2026-12-29T07:58:52Z",
+   "created_at": "2026-12-29T07:58:52Z",
+   "url": "https://cryptopotato.com/what-sell-signal-vvv-defies-bearish-warning-with-new-all-time-high/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2026/11/VVV_CB-1.jpg"
+  },
+  {
+   "slug": "ethereum-price-is-back-within-50-of-where-a-327-crash-began",
+   "title": "Ethereum Price Is Back Within $50 of Where a $327 Crash Began",
+   "description": "Buyers defended almost the same price four days apart. ETH has yet to close above $1,600 since December 3.",
+   "published_at": "2026-12-29T07:52:23Z",
+   "created_at": "2026-12-29T07:52:23Z",
+   "url": "https://www.newsbtc.com/news/ethereum/ethereum-price-burn-1600/",
+   "source": "NewsBTC",
+   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/eth-outlook-66a3153f61d5-750x422.jpg",
+   "category": "Markets",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "slug": "solana-users-paid-48-500-less-to-skip-the-line-who-lost-out",
+   "title": "Solana Users Paid $48,500 Less to Skip the Line. Who Lost Out?",
+   "description": "Solana burned more value while users paid less. The reason lies in how validators get paid for moving transactions up the queue.",
+   "published_at": "2026-12-29T07:51:15Z",
+   "created_at": "2026-12-29T07:51:15Z",
+   "url": "https://bitcoinist.com/solana-fees-burn-priority/",
+   "source": "Bitcoinist",
+   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/sol-outlook-7a09bc6eae27-640x360.jpg",
+   "category": "Altcoins",
+   "coins": [
+    "SOL"
+   ]
+  },
+  {
+   "slug": "south-korea-delivers-major-blow-to-stablecoin-ambitions",
+   "title": "South Korea Delivers Major Blow to Stablecoin Ambitions",
+   "description": "South Korea has dealt a blow to its stablecoin ambitions by explicitly excluding such tokens from upcoming blockchain payment and remittance trials.",
+   "published_at": "2026-12-29T07:41:47Z",
+   "created_at": "2026-12-29T07:41:47Z",
+   "url": "https://u.today/south-korea-delivers-major-blow-to-stablecoin-ambitions",
+   "source": "U.Today",
+   "category": "Altcoins"
+  },
+  {
+   "slug": "vietnam-gives-crypto-investors-six-months-before-unlicensed-trading-could-trigge",
+   "title": "Vietnam gives crypto investors six months before unlicensed trading could trigger fines",
+   "description": "The Dec. 24 license puts the six-month mark in June 2027 for potential penalties on trades outside licensed providers. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published_at": "2026-12-29T07:30:22Z",
+   "created_at": "2026-12-29T07:30:22Z",
+   "url": "https://cryptoslate.com/vietnam-gives-crypto-investors-six-months-before-unlicensed-trading-could-trigger-fines/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/vietnam-crypto-transition-hourglass.webp",
+   "category": "Markets"
+  },
+  {
+   "slug": "bitcoin-gained-6-but-these-warning-signs-suggest-a-bull-trap",
+   "title": "Bitcoin Gained 6%, but These Warning Signs Suggest a Bull Trap",
+   "description": "There's also a wild card lurking that could spell trouble for all financial markets.",
+   "published_at": "2026-12-29T06:59:18Z",
+   "created_at": "2026-12-29T06:59:18Z",
+   "url": "https://cryptopotato.com/bitcoin-gained-6-but-these-warning-signs-suggest-a-bull-trap/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2026/03/BTC_CB-13.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "zcash-bulls-want-900-last-time-this-signal-flashed-zec-crashed-29",
+   "title": "Zcash Bulls Want $900. Last Time This Signal Flashed, ZEC Crashed 29%",
+   "description": "The proposal would tie up about 55% of the grants committee’s ZEC. The coins could come back through future block rewards.",
+   "published_at": "2026-12-29T06:31:05Z",
+   "created_at": "2026-12-29T06:31:05Z",
+   "url": "https://www.newsbtc.com/altcoin-news/zcash-vote-50000-zec/",
+   "source": "NewsBTC",
+   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/zec-outlook-8639eec09637-750x422.jpg",
+   "category": "Markets",
+   "coins": [
+    "ZEC"
+   ]
+  },
+  {
+   "slug": "pendle-price-took-25-days-to-win-back-1-and-just-hours-to-lose-it",
+   "title": "Pendle Price Took 25 Days to Win Back $1 and Just Hours to Lose It",
+   "description": "PENDLE lost $1 within five hours of Monday’s close. Its biggest fee day of the week won’t turn into instant buying.",
+   "published_at": "2026-12-29T06:18:40Z",
+   "created_at": "2026-12-29T06:18:40Z",
+   "url": "https://bitcoinist.com/pendle-price-dollar-buybacks/",
+   "source": "Bitcoinist",
+   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/pendle-outlook-b69551152c75-640x360.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "dangerous-crypto-malware-reportedly-hits-dark-web",
+   "title": "Dangerous Crypto Malware Reportedly Hits Dark Web",
+   "description": "A new strain of Windows malware reportedly available for $4,000 a month can mimic popular crypto wallet apps, including Ledger and Trezor, while concealing attackers' activities behind a fake Windows update screen.",
+   "published_at": "2026-12-29T06:11:00Z",
+   "created_at": "2026-12-29T06:11:00Z",
+   "url": "https://u.today/dangerous-crypto-malware-reportedly-hits-dark-web",
+   "source": "U.Today"
+  },
+  {
+   "slug": "selling-11-000-in-stablecoins-could-trigger-two-irs-tax-forms-or-none-at-all",
+   "title": "Selling $11,000 in stablecoins could trigger two IRS tax forms or none at all",
+   "description": "Under an optional IRS rule, brokers combine qualifying sales for the annual test and then report each stablecoin separately. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published_at": "2026-12-29T06:10:25Z",
+   "created_at": "2026-12-29T06:10:25Z",
+   "url": "https://cryptoslate.com/selling-11000-in-stablecoins-could-trigger-two-irs-tax-forms-or-none-at-all/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/stablecoin-irs-reporting-threshold.webp"
+  },
+  {
+   "slug": "bitcoin-price-keeps-breaking-50-000-then-midnight-hits",
+   "title": "Bitcoin Price Keeps Breaking $50,000. Then Midnight Hits",
+   "description": "Bitcoin cleared $50,000 on four days and lost it every time by midnight. Monday’s late buyers gave BTC another chance.",
+   "published_at": "2026-12-29T05:52:32Z",
+   "created_at": "2026-12-29T05:52:32Z",
+   "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-50000-three-hours/",
+   "source": "NewsBTC",
+   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/btc-outlook-f24a0020784f-750x422.jpg",
+   "category": "Markets",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "xrp-price-fell-2-how-did-buyers-lose-after-leading-19-of-24-hours",
+   "title": "XRP Price Fell 2%. How Did Buyers Lose After Leading 19 of 24 Hours?",
+   "description": "XRP buyers took the lead in 19 hours of trading. Sellers still got the better price on Monday.",
+   "published_at": "2026-12-29T05:51:17Z",
+   "created_at": "2026-12-29T05:51:17Z",
+   "url": "https://bitcoinist.com/xrp-price-binance-buyers/",
+   "source": "Bitcoinist",
+   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/xrp-outlook-fc000d05b8c9-640x360.jpg",
+   "category": "Markets",
+   "coins": [
+    "XRP"
+   ]
+  },
+  {
+   "slug": "why-this-xrpl-validator-is-facing-calls-for-an-ethics-review",
+   "title": "Why This XRPL Validator Is Facing Calls for an Ethics Review",
+   "description": "An audit cited in the proposal found recurring funder wallets linked to sniper activity across 73 of 100 token launches.",
+   "published_at": "2026-12-29T05:05:42Z",
+   "created_at": "2026-12-29T05:05:42Z",
+   "url": "https://cryptopotato.com/why-this-xrpl-validator-is-facing-calls-for-an-ethics-review/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2025/10/XRP_Ledger.jpg",
+   "category": "Altcoins"
+  },
+  {
+   "slug": "coinbase-hacker-began-prepping-19-months-before-attack-bitok",
+   "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
+   "description": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.",
+   "published_at": "2026-12-29T04:57:30Z",
+   "created_at": "2026-12-29T04:57:30Z",
+   "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZW7N810KRJGYK09T6W6J2Y/hi-coinbase-hack.jpg"
+  },
+  {
+   "slug": "openai-s-coding-agents-expose-a-blind-spot-in-how-companies-measure-ai-adoption",
+   "title": "OpenAI’s coding agents expose a blind spot in how companies measure AI adoption",
+   "description": "Cheaper models and staffing changes helped push down the dollar value of researchers’ daily use, OpenAI says. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published_at": "2026-12-29T04:40:54Z",
+   "created_at": "2026-12-29T04:40:54Z",
+   "url": "https://cryptoslate.com/openais-coding-agents-expose-a-blind-spot-in-how-companies-measure-ai-adoption/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/openai-coding-agent-usage.webp"
+  },
+  {
+   "slug": "putin-signs-law-imposing-up-to-five-years-in-prison-for-illegal-crypto-mining",
+   "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+   "description": "The law criminalizes illegal mining and unregistered mining infrastructure operations, with prison terms for aggravated offenses.",
+   "published_at": "2026-12-29T04:36:52Z",
+   "created_at": "2026-12-29T04:36:52Z",
+   "url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1368575092-scaled.jpg",
+   "category": "Mining"
+  },
+  {
+   "slug": "bitcoin-holders-can-trigger-two-eu-tax-reporting-fields-without-selling-a-single",
+   "title": "Bitcoin holders can trigger two EU tax reporting fields without selling a single satoshi",
+   "description": "Ireland’s rules show how one withdrawal can raise two annual totals while the exchange keeps the wallet address on file. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published_at": "2026-12-29T03:10:43Z",
+   "created_at": "2026-12-29T03:10:43Z",
+   "url": "https://cryptoslate.com/bitcoin-holders-can-trigger-two-eu-tax-reporting-fields-without-selling-a-single-satoshi/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/eu-bitcoin-tax-reporting.webp",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "haiku-5-5-passed-120-courier-injury-tests-and-then-missed-41-alerts-during-simul",
+   "title": "Haiku 5.5 passed 120 courier injury tests and then missed 41 alerts during simulated shifts",
+   "description": "The AI agent alerted someone who could help in all 120 standalone tests, and the gap held when researchers counted reports within 25 minutes. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst…",
+   "published_at": "2026-12-29T01:50:01Z",
+   "created_at": "2026-12-29T01:50:01Z",
+   "url": "https://cryptoslate.com/haiku-5-5-passed-120-courier-injury-tests-and-then-missed-41-alerts-during-simulated-shifts/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/claude-haiku-courier-alerts.webp"
   },
   {
    "slug": "bitcoin-rallies-6-as-active-addresses-hit-their-lowest-level-since-2020",
@@ -147,20 +433,6 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZ5JS0HKNFAFYF7ZADZPX2N/hi-can-ai-bots-verify-you.png"
   },
   {
-   "slug": "coinbase-closes-third-solana-transfer-alert-since-christmas-day",
-   "title": "Coinbase closes third Solana transfer alert since Christmas Day",
-   "description": "The latest warning stayed open for 15 hours and 4 minutes. Solana’s status page listed no network incident over the three days. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published_at": "2026-12-28T21:00:50Z",
-   "created_at": "2026-12-28T21:00:50Z",
-   "url": "https://cryptoslate.com/coinbase-closes-third-solana-transfer-alert-since-christmas-day/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-solana-alert-bell.webp",
-   "category": "Altcoins",
-   "coins": [
-    "SOL"
-   ]
-  },
-  {
    "slug": "aave-approves-up-to-63m-to-settle-kelp-exploit-debt-on-ethereum",
    "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
    "description": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
@@ -203,20 +475,6 @@
    ]
   },
   {
-   "slug": "how-losses-on-less-than-half-of-bitcoin-can-erase-gains-across-the-rest",
-   "title": "How losses on less than half of Bitcoin can erase gains across the rest",
-   "description": "Glassnode’s chart showed 53.436% of supply in profit when viewed Monday. The figure leaves out the size of each gain or loss. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published_at": "2026-12-28T20:30:22Z",
-   "created_at": "2026-12-28T20:30:22Z",
-   "url": "https://cryptoslate.com/how-losses-on-less-than-half-of-bitcoin-can-erase-gains-across-the-rest/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-losses-outweigh-gains.webp",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
    "slug": "china-takes-first-step-toward-sweeping-ai-law-with-new-safety-and-liability-rule",
    "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
    "description": "China’s 81-article bill would set safety rules from development through deployment, leaving open how far developers’ responsibilities extend once someone overseas downloads and modifies a model like DeepSeek’s V4 Pro.",
@@ -235,20 +493,6 @@
    "url": "https://www.newsbtc.com/crypto-news/bitget-wallet-fake-pypi-packages/",
    "source": "NewsBTC",
    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitget-wallet-fake-packages-6ebe496dd292-750x422.jpg"
-  },
-  {
-   "slug": "strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of",
-   "title": "Strategy pauses Bitcoin purchases after eight weeks and buys back $243 million of preferred stock",
-   "description": "Strategy ended an eight-week Bitcoin buying streak last week, spending about $243 million to repurchase preferred stock instead. Strategy, the world's largest corporate holder of Bitcoin, reported on Monday that it held 855,000 BTC on Dec. 27, unchanged from…",
-   "published_at": "2026-12-28T20:04:22Z",
-   "created_at": "2026-12-28T20:04:22Z",
-   "url": "https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/strategy-strc-buyback-switch.webp",
-   "category": "Markets",
-   "coins": [
-    "BTC"
-   ]
   },
   {
    "slug": "coinbase-calls-christmas-theft-small-trackers-flag-86m-in-34-minutes",
@@ -327,20 +571,6 @@
    ]
   },
   {
-   "slug": "bitcoin-mining-difficulty-ends-the-year-lower-for-the-first-time-as-miners-strug",
-   "title": "Bitcoin mining difficulty ends the year lower for the first time as miners struggle to cover power costs",
-   "description": "Two December cuts lowered the subsidy-only electricity threshold by about $7,400 for a standard Antminer S21 paying six cents per kilowatt-hour. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The…",
-   "published_at": "2026-12-28T19:00:49Z",
-   "created_at": "2026-12-28T19:00:49Z",
-   "url": "https://cryptoslate.com/bitcoin-mining-difficulty-ends-the-year-lower-for-the-first-time-as-miners-struggle-to-cover-power-costs/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-s21-power-line.webp",
-   "category": "Mining",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
    "slug": "users-find-spyware-in-claude-desktop-anthropic-calls-it-a-test",
    "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
    "description": "Claude Desktop could count keystrokes and mouse movements and check whether your antivirus was running. Anthropic says it switched off the “experiment” after developers uncovered the hidden Windows device checks.",
@@ -399,20 +629,6 @@
    "source": "Decrypt",
    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Trump-decrypt-style-02-gID_7.png",
    "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "why-the-irs-can-count-a-bitcoin-futures-gain-before-you-close-the-trade",
-   "title": "Why the IRS can count a Bitcoin futures gain before you close the trade",
-   "description": "A $1,000 move per bitcoin can mean a $5,000 gain or loss on one qualifying CME contract held into January. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published_at": "2026-12-28T17:40:36Z",
-   "created_at": "2026-12-28T17:40:36Z",
-   "url": "https://cryptoslate.com/why-the-irs-can-count-a-bitcoin-futures-gain-before-you-close-the-trade/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-futures-tax-mark.webp",
-   "category": "Markets",
    "coins": [
     "BTC"
    ]
@@ -496,21 +712,6 @@
    "url": "https://u.today/japanese-securities-giant-sells-crypto-arm",
    "source": "U.Today",
    "category": "Markets"
-  },
-  {
-   "slug": "solana-apps-earned-more-than-ethereum-apps-in-christmas-week-even-as-users-paid-",
-   "title": "Solana apps earned more than Ethereum apps in Christmas week even as users paid $8 million less",
-   "description": "For the week ending Dec. 26, Solana apps recorded 43 cents per dollar of fees, but Ethereum still led by $5.14 million over 30 days. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your…",
-   "published_at": "2026-12-28T16:40:32Z",
-   "created_at": "2026-12-28T16:40:32Z",
-   "url": "https://cryptoslate.com/solana-apps-earned-more-than-ethereum-apps-in-christmas-week-even-as-users-paid-8-million-less/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/solana-ethereum-app-revenue.webp",
-   "category": "Altcoins",
-   "coins": [
-    "ETH",
-    "SOL"
-   ]
   },
   {
    "slug": "michael-saylor-s-strategy-raises-300-million-buys-zero-bitcoin",
@@ -998,58 +1199,6 @@
    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/chainlink-reserve-glass-da7570a68489-750x422.jpg"
   },
   {
-   "slug": "pump-where-did-the-3-million-go-inside-pump-fun-s-buyback-mystery",
-   "title": "PUMP – Where Did the $3 Million Go? Inside Pump.fun’s Buyback Mystery",
-   "description": "The two weekly totals come close to $3 million. They disagree on the biggest day for buybacks and how much the platform spent.",
-   "published_at": "2026-12-28T10:28:05Z",
-   "created_at": "2026-12-28T10:28:05Z",
-   "url": "https://bitcoinist.com/pump-buybacks-dashboard-gap/",
-   "source": "Bitcoinist",
-   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/pump-fun-coin-return-a1ed466a5f5d-640x360.jpg"
-  },
-  {
-   "slug": "monero-xmr-price-breaks-400-four-days-in-a-row-why-can-t-it-stay-there",
-   "title": "Monero (XMR) Price Breaks $400 Four Days in a Row. Why Can’t It Stay There?",
-   "description": "XMR missed a $400 close by 43 cents on Sunday. The next morning’s price swing was worth more than twice the fees in one mining reward.",
-   "published_at": "2026-12-28T10:21:39Z",
-   "created_at": "2026-12-28T10:21:39Z",
-   "url": "https://bitcoinist.com/monero-xmr-price-400-mining-rewards/",
-   "source": "Bitcoinist",
-   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/monero-mining-vault-16e3a49d8e22-640x360.jpg",
-   "category": "Mining",
-   "coins": [
-    "XMR"
-   ]
-  },
-  {
-   "slug": "dogecoin-bulls-wanted-5-cents-they-got-2-34-million-in-liquidations",
-   "title": "Dogecoin Bulls Wanted 5 Cents. They Got $2.34 Million in Liquidations",
-   "description": "DOGE fell a single tick below last Tuesday’s low. Sellers accounted for all of Sunday’s increase in spot trading and then some.",
-   "published_at": "2026-12-28T10:20:34Z",
-   "created_at": "2026-12-28T10:20:34Z",
-   "url": "https://www.newsbtc.com/news/dogecoin/dogecoin-price-rally-six-days/",
-   "source": "NewsBTC",
-   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/dogecoin-five-cents-7efb5daec868-750x422.jpg",
-   "category": "Markets",
-   "coins": [
-    "DOGE"
-   ]
-  },
-  {
-   "slug": "bitcoin-closed-just-161-short-of-a-breakout-that-could-send-it-to-60-500",
-   "title": "Bitcoin Closed Just $161 Short of a Breakout That Could Send It to $60,500",
-   "description": "Bitcoin crossed $50,000 on three straight days and closed lower each time. A run to $60,500 depends on what happens at the end of the day.",
-   "published_at": "2026-12-28T10:13:26Z",
-   "created_at": "2026-12-28T10:13:26Z",
-   "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-target-60500/",
-   "source": "NewsBTC",
-   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-price-ceiling-9d97c1dad710-750x422.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
    "slug": "gopax-partially-resumes-crypto-deposits-and-withdrawals-after-52-day-halt",
    "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
    "description": "The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat.",
@@ -1091,20 +1240,6 @@
    "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
    "source": "The Block",
    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/nomura.png"
-  },
-  {
-   "slug": "mt-gox-breaks-months-of-silence-with-1-66-billion-bitcoin-transfer",
-   "title": "Mt. Gox Breaks Months of Silence With $1.66 Billion Bitcoin Transfer",
-   "description": "One address received $48 in Bitcoin. Just over 21 minutes later, it received $290 million. Five more addresses followed a similar pattern.",
-   "published_at": "2026-12-28T09:19:29Z",
-   "created_at": "2026-12-28T09:19:29Z",
-   "url": "https://bitcoinist.com/mt-gox-bitcoin-transfer-34358-btc/",
-   "source": "Bitcoinist",
-   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/mt-gox-bitcoin-d098c35f4f64-640x360.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
   },
   {
    "slug": "bitcoin-btc-has-no-historic-support-levels-left",
@@ -1170,17 +1305,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "slug": "sui-just-made-it-easier-to-spend-money-without-buying-a-single-sui",
-   "title": "Sui Just Made It Easier to Spend Money Without Buying a Single SUI",
-   "description": "Sui’s apps held $56 million more in five days. Trading on its decentralized exchanges fell 22% over the week.",
-   "published_at": "2026-12-28T07:20:31Z",
-   "created_at": "2026-12-28T07:20:31Z",
-   "url": "https://www.newsbtc.com/altcoin-news/sui-price-defi-deposits-rally/",
-   "source": "NewsBTC",
-   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/sui-cover-50c361340dd9-750x422.jpg",
-   "category": "Markets"
   },
   {
    "slug": "mt-gox-moves-1-66-billion-worth-of-bitcoin-to-fresh-wallets-after-six-month-paus",
@@ -1748,157 +1872,7 @@
    "coins": [
     "SHIB"
    ]
-  },
-  {
-   "slug": "uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-it",
-   "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
-   "description": "Democratic Sen. Richard Blumenthal, incoming chair of an investigatory Senate committee, called the donation a \"PR stunt\" on X.",
-   "published_at": "2026-12-26T21:23:08Z",
-   "created_at": "2026-12-26T21:23:08Z",
-   "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
-   "source": "The Block",
-   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2264962939-scaled.jpg"
-  },
-  {
-   "slug": "from-bitcoin-s-biggest-corporate-bull-to-selling-at-a-50-loss-the-rise-and-fall-",
-   "title": "From Bitcoin’s Biggest Corporate Bull to Selling at a 50% Loss: The Rise and Fall of Bitmax",
-   "description": "South Korea's largest publicly listed BTC holder just outlined plans to exit the market entirely. Here's its full story.",
-   "published_at": "2026-12-26T20:20:12Z",
-   "created_at": "2026-12-26T20:20:12Z",
-   "url": "https://cryptopotato.com/from-bitcoins-biggest-corporate-bull-to-selling-at-a-50-loss-the-rise-and-fall-of-bitmax/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2024/08/Bitcoin_Darkness.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "north-korean-hackers-breached-two-binance-executives-computers-before-separate-g",
-   "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
-   "description": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
-   "published_at": "2026-12-26T19:09:56Z",
-   "created_at": "2026-12-26T19:09:56Z",
-   "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-   "source": "The Block",
-   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2271276700-scaled.jpg"
-  },
-  {
-   "slug": "ethereum-was-sold-as-ultrasound-money-but-its-supply-just-hit-a-record-high",
-   "title": "Ethereum Was Sold as ‘Ultrasound Money,’ but Its Supply Just Hit a Record High",
-   "description": "The reversal started nearly three years ago after the Dencun upgrade made Layer 2 transactions cheaper.",
-   "published_at": "2026-12-26T18:34:30Z",
-   "created_at": "2026-12-26T18:34:30Z",
-   "url": "https://cryptopotato.com/ethereum-was-sold-as-ultrasound-money-but-its-supply-just-hit-a-record-high/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2025/06/Ethereum_Profit.jpg",
-   "category": "Altcoins",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "slug": "coinbase-loses-86-million-more-than-last-quarter-s-operating-income-to-christmas",
-   "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
-   "description": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.",
-   "published_at": "2026-12-26T18:12:39Z",
-   "created_at": "2026-12-26T18:12:39Z",
-   "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
-   "source": "The Block",
-   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2261262425-scaled.jpg"
-  },
-  {
-   "slug": "us-crypto-regulation-the-year-in-review-and-what-s-at-stake-in-2027",
-   "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-   "description": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
-   "published_at": "2026-12-26T18:00:00Z",
-   "created_at": "2026-12-26T18:00:00Z",
-   "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg",
-   "category": "Markets"
-  },
-  {
-   "slug": "the-year-in-xrp-2026-ripple-becomes-a-bank-as-xrp-breaks-below-1",
-   "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
-   "description": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
-   "published_at": "2026-12-26T17:01:03Z",
-   "created_at": "2026-12-26T17:01:03Z",
-   "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
-   "source": "Decrypt",
-   "image": "https://cdn.decrypt.co/wp-content/uploads/2025/07/brad-garlinghouse-xrp-ripple-decrypt-style-2-scaled-gID_7.jpg",
-   "category": "Altcoins",
-   "coins": [
-    "XRP"
-   ]
-  },
-  {
-   "slug": "bitcoin-price-analysis-apparent-demand-just-surged-why-hasn-t-btc-cleared-50k",
-   "title": "Bitcoin Price Analysis: Apparent Demand Just Surged – Why Hasn’t BTC Cleared $50K?",
-   "description": "Bitcoin is trading near $49K after a Christmas Day push above $50K faded. The rebound follows an early December crash driven by quantum-security fears, ETF outflows, and leveraged liquidations. The Fed’s hike to 4%–4.25% added further pressure, though spot…",
-   "published_at": "2026-12-26T16:59:32Z",
-   "created_at": "2026-12-26T16:59:32Z",
-   "url": "https://cryptopotato.com/bitcoin-price-analysis-apparent-demand-just-surged-why-hasnt-btc-cleared-50k/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2026/12/BTC-D-3-2-scaled.jpg",
-   "category": "Markets",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "ripple-price-analysis-xrp-breaks-free-from-3-week-cage-what-s-next",
-   "title": "Ripple Price Analysis: XRP Breaks Free From 3-Week Cage – What’s Next?",
-   "description": "XRP is holding around $0.80 after breaking out of a three-week consolidation, retesting the structure it just escaped. The move came with a market-wide rally on December 24 and $4.44 million in spot ETF inflows, the first since December 3. However, ETF…",
-   "published_at": "2026-12-26T16:45:34Z",
-   "created_at": "2026-12-26T16:45:34Z",
-   "url": "https://cryptopotato.com/ripple-price-analysis-xrp-breaks-free-from-3-week-cage-whats-next/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2026/12/XRP-D-3-1-scaled.jpg",
-   "category": "Markets",
-   "coins": [
-    "XRP"
-   ]
-  },
-  {
-   "slug": "nothing-ever-happens-btc-creator-satoshi-nakamoto-s-odds-hit-99-on-polymarket",
-   "title": "'Nothing Ever Happens': BTC Creator Satoshi Nakamoto's Odds Hit 99% on Polymarket",
-   "description": "Bitcoin mystery to continue into 2027 as Polymarket puts Satoshi Nakamoto odds at 99%.",
-   "published_at": "2026-12-26T16:30:54Z",
-   "created_at": "2026-12-26T16:30:54Z",
-   "url": "https://u.today/nothing-ever-happens-btc-creator-satoshi-nakamotos-odds-hit-99-on-polymarket",
-   "source": "U.Today",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "weird-xrp-community-reacts-to-proposed-amendment-to-burn-ripple-escrow",
-   "title": "'Weird': XRP Community Reacts to Proposed Amendment to Burn Ripple Escrow",
-   "description": "The burn proposal flags XRP escrow owned by any of 20 Ripple accounts as a burn target.",
-   "published_at": "2026-12-26T15:35:23Z",
-   "created_at": "2026-12-26T15:35:23Z",
-   "url": "https://u.today/weird-xrp-community-reacts-to-proposed-amendment-to-burn-ripple-escrow",
-   "source": "U.Today",
-   "category": "Altcoins",
-   "coins": [
-    "XRP"
-   ]
-  },
-  {
-   "slug": "another-december-in-the-red-for-doge-dogecoin-s-christmas-rally-fails-to-save-th",
-   "title": "Another December in the Red for DOGE: Dogecoin’s Christmas Rally Fails to Save This December",
-   "description": "Dogecoin price has reversed from the recent high posted during its Christmas rally, increasing its chances of posting another December loss.",
-   "published_at": "2026-12-26T15:25:11Z",
-   "created_at": "2026-12-26T15:25:11Z",
-   "url": "https://u.today/another-december-in-the-red-for-doge-dogecoins-christmas-rally-fails-to-save-this-december",
-   "source": "U.Today",
-   "category": "Markets",
-   "coins": [
-    "DOGE"
-   ]
   }
  ],
- "updatedAt": "2026-12-29T01:48:25Z"
+ "updatedAt": "2026-12-29T09:27:26Z"
 }
