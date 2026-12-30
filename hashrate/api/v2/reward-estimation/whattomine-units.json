@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T03:01:35Z",
+ "updatedAt": "2026-12-30T12:19:01Z",
  "coins": {
   "ABEL": {
    "id": 397,
@@ -270,12 +270,6 @@
    "algorithm": "EquihashZero",
    "unit": 1,
    "unitLabel": "h/s"
-  },
-  "ZEPH": {
-   "id": 371,
-   "algorithm": "RandomX",
-   "unit": 1000.0,
-   "unitLabel": "kh/s"
   }
  }
 }
