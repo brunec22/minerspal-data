@@ -1,15 +1,513 @@
 {
  "results": [
   {
+   "slug": "bitcoin-price-holds-near-48-600-and-heads-for-worst-year-since-2022-as-fed-minut",
+   "title": "Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom",
+   "description": "Bitcoin Magazine Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom The bitcoin price traded near $48,600 Wednesday morning after an overnight bounce from $47,640.41, leaving bitcoin 44.5% lower for 2026 after a December…",
+   "published_at": "2026-12-30T13:57:01Z",
+   "created_at": "2026-12-30T13:57:01Z",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600",
+   "source": "Bitcoin Magazine",
+   "image": "https://bitcoinmagazine.com/wp-content/uploads/2025/12/Bitcoin-Price-Fights-For-90000-Despite-Fed-Rate-Cuts.jpg",
+   "category": "Markets",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "zcash-co-founder-aims-to-make-privacy-proofs-quantum-resistant-within-weeks",
+   "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+   "description": "The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash’s Ironwood shielded pool with quantum-resistant alternatives.",
+   "published_at": "2026-12-30T13:48:57Z",
+   "created_at": "2026-12-30T13:48:57Z",
+   "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6ZCTV693BR2130FJ37YTBT0/hi-bounties-and-do-they-work-zcash-2.jpg",
+   "category": "Mining",
+   "coins": [
+    "ZEC"
+   ]
+  },
+  {
+   "slug": "21shares-shuts-down-solana-etf-after-100-million-in-net-outflows",
+   "title": "21Shares shuts down Solana ETF after $100 million in net outflows",
+   "description": "Farside’s figures show how heavily Solana ETF inflows favored BSOL, while TSOL holders face a week between trading and valuation. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your…",
+   "published_at": "2026-12-30T13:40:58Z",
+   "created_at": "2026-12-30T13:40:58Z",
+   "url": "https://cryptoslate.com/21shares-shuts-down-solana-etf-after-100-million-in-net-outflows/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/solana-fund-rail-terminus.webp",
+   "category": "Markets",
+   "coins": [
+    "SOL"
+   ]
+  },
+  {
    "slug": "here-s-what-happened-in-crypto-today",
    "title": "Here’s what happened in crypto today",
    "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published_at": "2026-12-30T06:00:00Z",
-   "created_at": "2026-12-30T06:00:00Z",
+   "published_at": "2026-12-30T13:20:30Z",
+   "created_at": "2026-12-30T13:20:30Z",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
    "source": "Cointelegraph",
    "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
    "category": "Markets"
+  },
+  {
+   "slug": "us-judge-freezes-approvals-for-stock-perps-on-coinbase-and-kalshi",
+   "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
+   "description": "CFTC Chairman Michael Selig said the agency plans to appeal the ruling, which affects contracts on Coinbase, Bitnomial and Kalshi.",
+   "published_at": "2026-12-30T13:07:52Z",
+   "created_at": "2026-12-30T13:07:52Z",
+   "url": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3A6HDFW6T23KDZCZCZ0S11/hi-court-law-judge.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "would-bitcoin-survive-a-zombie-apocalypse-big-questions",
+   "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+   "description": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down",
+   "published_at": "2026-12-30T13:03:00Z",
+   "created_at": "2026-12-30T13:03:00Z",
+   "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M73P3XATSA3MW47PYMQXA83F/magazinewould-bitcoin-survive-a-zombie-apocalypse.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "eth-at-1-590-11-9-million-in-shorts-to-be-wiped-out",
+   "title": "ETH at $1,590? $11.9 Million in Shorts to Be Wiped Out",
+   "description": "A move to this price level could force affected Hyperliquid traders to close their positions.",
+   "published_at": "2026-12-30T13:00:21Z",
+   "created_at": "2026-12-30T13:00:21Z",
+   "url": "https://u.today/eth-at-1590-119-million-in-shorts-to-be-wiped-out",
+   "source": "U.Today",
+   "category": "Altcoins",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "slug": "satoshi-nakamoto-may-own-20-800-more-btc-than-previously-thought",
+   "title": "Satoshi Nakamoto May Own 20,800 More BTC Than Previously Thought",
+   "description": "The additional BTC comes largely from 2010 mining activity, where 349 of 350 newly identified candidate rewards remain unspent today.",
+   "published_at": "2026-12-30T12:52:07Z",
+   "created_at": "2026-12-30T12:52:07Z",
+   "url": "https://cryptopotato.com/satoshi-nakamoto-may-own-20800-more-btc-than-previously-thought/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2024/02/Satoshi_Bitcoin.jpg",
+   "category": "Mining",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "private-bitcoin-zcash-zec-teases-return-to-1-000-2-drivers-behind-the-rally",
+   "title": "'Private Bitcoin' Zcash (ZEC) Teases Return to $1,000: 2 Drivers Behind the Rally",
+   "description": "Zcash nears $1,000 as Grayscale's ZEC fund draws $80.9 million in December and developers prepare a post-quantum upgrade for January.",
+   "published_at": "2026-12-30T12:41:50Z",
+   "created_at": "2026-12-30T12:41:50Z",
+   "url": "https://u.today/private-bitcoin-zcash-zec-teases-return-to-1000-2-drivers-behind-the-rally",
+   "source": "U.Today",
+   "category": "Markets",
+   "coins": [
+    "BTC",
+    "ZEC"
+   ]
+  },
+  {
+   "slug": "pump-could-gain-35-in-2027-and-leave-pump-fun-burning-fewer-tokens",
+   "title": "PUMP Could Gain 35% in 2027 and Leave Pump.fun Burning Fewer Tokens",
+   "description": "PUMP gained 78% through December 29. At $0.0046 in 2027, Pump.fun would need $40.4 million a month to sustain the example burn rate at a 50% allocation.",
+   "published_at": "2026-12-30T12:35:18Z",
+   "created_at": "2026-12-30T12:35:18Z",
+   "url": "https://bitcoinist.com/pump-fun-price-2027-token-burns/",
+   "source": "Bitcoinist",
+   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/pump-outlook-2027-10d86f96b4c7-640x360.jpg",
+   "category": "Altcoins"
+  },
+  {
+   "slug": "bitcoin-s-road-back-to-64-000-in-2027-starts-with-a-54-500-test",
+   "title": "Bitcoin’s Road Back to $64,000 in 2027 Starts With a $54,500 Test",
+   "description": "Bitcoin lost 45% through December 29. A recovery to $64,000 in 2027 would still leave a 27% loss for buyers at the end of 2025.",
+   "published_at": "2026-12-30T12:33:42Z",
+   "created_at": "2026-12-30T12:33:42Z",
+   "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-2026-loss-2027-recovery/",
+   "source": "NewsBTC",
+   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/btc-outlook-2027-204e5455d4fa-750x422.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "bittensor-stopped-producing-blocks-but-one-wallet-kept-selling-wrapped-tao-on-et",
+   "title": "Bittensor stopped producing blocks, but one wallet kept selling Wrapped TAO on Ethereum",
+   "description": "Etherscan shows two nearly identical transfers less than 13 minutes apart, leaving the source of the ether unclear. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published_at": "2026-12-30T12:31:34Z",
+   "created_at": "2026-12-30T12:31:34Z",
+   "url": "https://cryptoslate.com/bittensor-stopped-producing-blocks-but-one-wallet-kept-selling-wrapped-tao-on-ethereum/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/eth-wallet-twin-dispatch.webp",
+   "category": "Altcoins",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "slug": "near-protocol-near-one-step-away-from-breaking-winter-s-biggest-resistance",
+   "title": "NEAR Protocol (NEAR) One Step Away From Breaking Winter's Biggest Resistance",
+   "description": "NEAR Protocol is testing a key resistance level as rising trading volume, improving momentum and major network upgrades strengthen its recovery outlook.",
+   "published_at": "2026-12-30T12:25:00Z",
+   "created_at": "2026-12-30T12:25:00Z",
+   "url": "https://u.today/near-protocol-near-one-step-away-from-breaking-winters-biggest-resistance",
+   "source": "U.Today",
+   "category": "Markets"
+  },
+  {
+   "slug": "6-altcoins-post-double-digit-gains-as-bitcoin-btc-eyes-49k-again-market-watch",
+   "title": "6 Altcoins Post Double-Digit Gains as Bitcoin (BTC) Eyes $49K Again: Market Watch",
+   "description": "STRK and ZEC lead the pack today.",
+   "published_at": "2026-12-30T11:58:52Z",
+   "created_at": "2026-12-30T11:58:52Z",
+   "url": "https://cryptopotato.com/6-altcoins-post-double-digit-gains-as-bitcoin-btc-eyes-49k-again-market-watch/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2023/12/Bitcoin_Question_MW.jpg",
+   "category": "Markets",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "coinbase-exec-links-another-1b-in-bitcoin-to-satoshi-nakamoto",
+   "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+   "description": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
+   "published_at": "2026-12-30T11:44:23Z",
+   "created_at": "2026-12-30T11:44:23Z",
+   "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3461CMEVSTBMGN1E972Z4G/who-is-satoshi-again-1.jpg",
+   "category": "Mining",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "ripple-ally-sbi-holdings-to-reward-its-investors-with-xrp",
+   "title": "Ripple Ally SBI Holdings to Reward Its Investors With XRP",
+   "description": "SBI Holdings discloses plans to distribute XRP rewards worth between ¥200 and ¥2,000 to investors holding its security token bonds, START.",
+   "published_at": "2026-12-30T11:39:09Z",
+   "created_at": "2026-12-30T11:39:09Z",
+   "url": "https://u.today/ripple-ally-sbi-holdings-to-reward-its-investors-with-xrp",
+   "source": "U.Today",
+   "category": "Altcoins",
+   "coins": [
+    "XRP"
+   ]
+  },
+  {
+   "slug": "brazilian-crypto-exchange-hack-exposes-the-limits-of-proof-of-reserves",
+   "title": "Brazilian crypto exchange hack exposes the limits of proof of reserves",
+   "description": "The exchange said it was tracing assets after a wallet incident, leaving customers without a loss estimate or a reopening date. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published_at": "2026-12-30T11:31:03Z",
+   "created_at": "2026-12-30T11:31:03Z",
+   "url": "https://cryptoslate.com/brazilian-crypto-exchange-hack-exposes-the-limits-of-proof-of-reserves/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/brasil-bitcoin-access-shutter.webp"
+  },
+  {
+   "slug": "largest-shiba-inu-december-burner-revealed-it-is-not-coinbase",
+   "title": "Largest Shiba Inu December Burner Revealed, It Is Not Coinbase",
+   "description": "This puts it at the top of the 30-day Shiba Inu burners ahead of Coinbase, which burned 124,041,334 SHIB.",
+   "published_at": "2026-12-30T11:15:43Z",
+   "created_at": "2026-12-30T11:15:43Z",
+   "url": "https://u.today/largest-shiba-inu-december-burner-revealed-it-is-not-coinbase",
+   "source": "U.Today",
+   "category": "Altcoins",
+   "coins": [
+    "SHIB"
+   ]
+  },
+  {
+   "slug": "the-year-in-crypto-etfs-2026-wall-street-built-more-doors-as-investors-headed-fo",
+   "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+   "description": "Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but certain to post their first year of net outflows.",
+   "published_at": "2026-12-30T11:01:03Z",
+   "created_at": "2026-12-30T11:01:03Z",
+   "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+   "source": "Decrypt",
+   "image": "https://cdn.decrypt.co/wp-content/uploads/2025/09/bitcoin-etf-decrypt-style-01-gID_7.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "three-ways-crypto-could-deepen-its-ties-with-wall-street-in-2027",
+   "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+   "description": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s adoption in 2027.",
+   "published_at": "2026-12-30T11:00:00Z",
+   "created_at": "2026-12-30T11:00:00Z",
+   "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4H0XP6WNKC7QCQ47ZA6YT3/hi-3-trends-that-will-make-crypto-mainstream.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "205-xrp-ledger-surge-payments-volume-spikes-toward-600-million",
+   "title": "205% XRP Ledger Surge: Payments Volume Spikes Toward 600 Million",
+   "description": "XRP’s payments volume surged 205% on December 28, reaching 651 million XRP, but weak trading volume and bearish volatility continue to raise questions about the asset’s price prospects heading into 2027.",
+   "published_at": "2026-12-30T10:35:00Z",
+   "created_at": "2026-12-30T10:35:00Z",
+   "url": "https://u.today/205-xrp-ledger-surge-payments-volume-spikes-toward-600-million",
+   "source": "U.Today",
+   "category": "Markets",
+   "coins": [
+    "XRP"
+   ]
+  },
+  {
+   "slug": "us-judge-freezes-stock-perpetuals-approvals-but-leaves-kalshi-s-bitcoin-contract",
+   "title": "US judge freezes stock perpetuals approvals but leaves Kalshi’s Bitcoin contract untouched",
+   "description": "The injunction suspends Bitnomial’s stock approval but leaves the exchange’s proposed role in Payward’s US Hyperliquid markets open. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your…",
+   "published_at": "2026-12-30T10:31:01Z",
+   "created_at": "2026-12-30T10:31:01Z",
+   "url": "https://cryptoslate.com/us-judge-freezes-stock-perpetuals-approvals-but-leaves-kalshis-bitcoin-contract-untouched/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/hyperliquid-stock-perpetuals-barrier.webp",
+   "category": "Markets",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "bitcoin-buyers-on-coinbase-binance-in-focus-as-50k-breakout-stays-play",
+   "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+   "description": "Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.",
+   "published_at": "2026-12-30T10:25:56Z",
+   "created_at": "2026-12-30T10:25:56Z",
+   "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3611FX57EQS4HC6XHD69ZK/hi-bitcoin-could-be-the-next-big-inflation-hedge-960x640.webp",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "bittensor-stops-producing-blocks-amid-suspected-crypto-exploit",
+   "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+   "description": "About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%.",
+   "published_at": "2026-12-30T10:01:06Z",
+   "created_at": "2026-12-30T10:01:06Z",
+   "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3CQDGGFK82WPW7Q372S69XX/hi-why-spot-the-typo-is-no-longer-enough-for-crypto-security.jpg"
+  },
+  {
+   "slug": "5-deep-xrp-crashes-how-today-s-slump-compares",
+   "title": "5 Deep XRP Crashes: How Today’s Slump Compares",
+   "description": "XRP's earlier recoveries often followed long periods of sideways trading, with higher lows forming before the next major price advance.",
+   "published_at": "2026-12-30T09:46:38Z",
+   "created_at": "2026-12-30T09:46:38Z",
+   "url": "https://cryptopotato.com/5-deep-xrp-crashes-how-todays-slump-compares/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2025/07/RIppleXRP_Bear.jpg",
+   "category": "Markets",
+   "coins": [
+    "XRP"
+   ]
+  },
+  {
+   "slug": "ethereum-validators-can-stay-online-and-still-miss-a-block-reward-starting-jan-7",
+   "title": "Ethereum validators can stay online and still miss a block reward starting Jan. 7",
+   "description": "The Ethereum Foundation warns that an outdated node can propose a block its peers reject, weeks before Glamsterdam changes how builders compete. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The…",
+   "published_at": "2026-12-30T09:31:59Z",
+   "created_at": "2026-12-30T09:31:59Z",
+   "url": "https://cryptoslate.com/ethereum-validators-can-stay-online-and-still-miss-a-block-reward-starting-jan-7/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-missed-block.webp",
+   "category": "Altcoins",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "slug": "ethereum-could-reclaim-2-050-in-2027-even-with-a-million-more-coins",
+   "title": "Ethereum Could Reclaim $2,050 in 2027 Even With a Million More Coins",
+   "description": "Ethereum added a million coins while ETH fell 48%. Compare the fee burn, supply growth and the two price levels behind a $2,050 forecast for 2027.",
+   "published_at": "2026-12-30T09:21:57Z",
+   "created_at": "2026-12-30T09:21:57Z",
+   "url": "https://www.newsbtc.com/news/ethereum/ethereum-2027-price-forecast-eth-supply/",
+   "source": "NewsBTC",
+   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/eth-outlook-2027-5fb3de272f7a-750x422.jpg",
+   "category": "Altcoins",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "slug": "xrp-ledger-xrp-proves-it-can-hit-10-000-payments-a-second",
+   "title": "XRP Ledger (XRP) Proves It Can Hit 10,000 Payments a Second",
+   "description": "XRP Ledger code has passed 10,000 payments a second in a test, but XRP users will not see this speed on the main network yet.",
+   "published_at": "2026-12-30T09:16:45Z",
+   "created_at": "2026-12-30T09:16:45Z",
+   "url": "https://u.today/xrp-ledger-xrp-proves-it-can-hit-10000-payments-a-second",
+   "source": "U.Today",
+   "category": "Altcoins",
+   "coins": [
+    "XRP"
+   ]
+  },
+  {
+   "slug": "crypto-hack-losses-hit-a-record-9-billion-in-2026-more-than-tripling-2025-levels",
+   "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
+   "description": "The largest losses stemmed primarily from failures in key management, infrastructure, and processes rather than isolated smart-contract bugs.",
+   "published_at": "2026-12-30T09:01:02Z",
+   "created_at": "2026-12-30T09:01:02Z",
+   "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/wesley-tingey-iR-Han1OJ7c-unsplash-scaled-e1796987113636.jpg"
+  },
+  {
+   "slug": "satoshi-mined-bitcoin-btc-using-playstation-3s",
+   "title": "Satoshi Mined Bitcoin (BTC) Using PlayStation 3s",
+   "description": "Coinbase executive Conor Grogan's forensic research suggests Satoshi Nakamoto may have used multiple PlayStation 3 consoles to mine early Bitcoin.",
+   "published_at": "2026-12-30T09:00:00Z",
+   "created_at": "2026-12-30T09:00:00Z",
+   "url": "https://u.today/satoshi-mined-bitcoin-btc-using-playstation-3s",
+   "source": "U.Today",
+   "category": "Mining",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "satoshi-nakamoto-might-be-1-billion-richer-than-previously-thought",
+   "title": "Satoshi Nakamoto Might Be $1 Billion Richer than Previously Thought",
+   "description": "Bitcoin creator Satoshi Nakamoto might be $1 billion richer than previously thought, according to a new forensic analysis by Coinbase executive Conor Grogan.",
+   "published_at": "2026-12-30T08:46:41Z",
+   "created_at": "2026-12-30T08:46:41Z",
+   "url": "https://u.today/satoshi-nakamoto-might-be-1-billion-richer-than-previously-thought",
+   "source": "U.Today",
+   "category": "Bitcoin"
+  },
+  {
+   "slug": "solana-dex-volume-fell-76-three-price-signals-point-to-85-in-2027",
+   "title": "Solana DEX Volume Fell 76%. Three Price Signals Point to $85 in 2027",
+   "description": "Solana DEX volume fell from $150 billion to $36 billion in two 30-day samples. Three price measures put $85 in reach if trading picks up in 2027.",
+   "published_at": "2026-12-30T08:37:14Z",
+   "created_at": "2026-12-30T08:37:14Z",
+   "url": "https://bitcoinist.com/solana-price-2027-dex-volume/",
+   "source": "Bitcoinist",
+   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/sol-outlook-2027-fabfd902ed4a-640x360.jpg",
+   "category": "Markets",
+   "coins": [
+    "SOL"
+   ]
+  },
+  {
+   "slug": "anthropic-stock-rally-meets-a-wave-of-lock-up-expirations-analyst-warns",
+   "title": "Anthropic Stock Rally Meets a Wave of Lock-Up Expirations, Analyst Warns",
+   "description": "The next scheduled release could make up to 303 million more shares available in just a week.",
+   "published_at": "2026-12-30T08:24:07Z",
+   "created_at": "2026-12-30T08:24:07Z",
+   "url": "https://cryptopotato.com/anthropic-stock-rally-meets-a-wave-of-lock-up-expirations-analyst-warns/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2026/11/anthropic_wallst_cover.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "hype-lost-29-in-a-243-million-quarter-the-case-for-85-in-2027",
+   "title": "HYPE Lost 29% in a $243 Million Quarter. The Case for $85 in 2027",
+   "description": "Hyperliquid revenue passed $243 million in Q4 while HYPE lost 29%. An $85 price in 2027 would put a bigger bill on the protocol’s buybacks.",
+   "published_at": "2026-12-30T08:11:15Z",
+   "created_at": "2026-12-30T08:11:15Z",
+   "url": "https://www.newsbtc.com/altcoin-news/hyperliquid-hype-2027-revenue-buybacks/",
+   "source": "NewsBTC",
+   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/hype-outlook-2027-bdb5880622d4-750x422.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "what-eu-crypto-users-need-to-know-about-the-jan-1-tax-deadline",
+   "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
+   "description": "EU crypto platforms face a Friday deadline to collect tax residency details from existing users, with missing information potentially blocking withdrawals.",
+   "published_at": "2026-12-30T08:09:35Z",
+   "created_at": "2026-12-30T08:09:35Z",
+   "url": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0XRG3KEWKM0VR10ZGAHT4H/hi-how-the-eus-crypto-tax-rules-are-expected-to-work-for-users-and-platforms.jpeg"
+  },
+  {
+   "slug": "xrp-fell-59-in-2026-market-makers-could-bring-back-1-in-2027",
+   "title": "XRP Fell 59% in 2026. Market Makers Could Bring Back $1 in 2027",
+   "description": "XRP fell 59% even as ledger activity rose. A $1.05 forecast for 2027 puts the focus on the balances dealers need to keep payments moving.",
+   "published_at": "2026-12-30T08:08:39Z",
+   "created_at": "2026-12-30T08:08:39Z",
+   "url": "https://bitcoinist.com/xrp-2027-dollar-bridge-demand/",
+   "source": "Bitcoinist",
+   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/xrp-outlook-2027-a4e17e94d6f4-640x360.jpg",
+   "category": "Markets",
+   "coins": [
+    "XRP"
+   ]
+  },
+  {
+   "slug": "south-korea-blocks-naver-financial-s-bid-for-upbit-operator-dunamu",
+   "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+   "description": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online payments and won-denominated stablecoin issuance.",
+   "published_at": "2026-12-30T07:44:17Z",
+   "created_at": "2026-12-30T07:44:17Z",
+   "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB2XCPCS0JR0WSYTRG1AGMF8/hi-what-crypto-industry-should-expect-from-regulators-in-2022-experts-answer-part-3.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "bittensor-hack-reports-send-tao-and-wtao-crashing-by-double-digits",
+   "title": "Bittensor Hack Reports Send TAO and WTAO Crashing by Double Digits",
+   "description": "TAO just went rom over $180 to $161 within minutes.",
+   "published_at": "2026-12-30T07:16:27Z",
+   "created_at": "2026-12-30T07:16:27Z",
+   "url": "https://cryptopotato.com/bittensor-hack-reports-send-tao-and-wtao-crashing-by-double-digits/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2025/09/hacker2-min.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "fake-solana-deposits-cost-coinbase-87-5m-more-than-its-q3-operating-profit",
+   "title": "Fake Solana Deposits Cost Coinbase $87.5M, More Than Its Q3 Operating Profit",
+   "description": "Coinbase says it lost $87.5 million of its own money on Christmas Day. That’s about 1% of its September cash balance and 142% of its third-quarter operating profit.",
+   "published_at": "2026-12-30T07:16:01Z",
+   "created_at": "2026-12-30T07:16:01Z",
+   "url": "https://www.newsbtc.com/news/fake-solana-deposits-coinbase-loss/",
+   "source": "NewsBTC",
+   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/coinbase-solana-deposit-bug-8f46db4df4bc-750x422.jpg",
+   "category": "Altcoins",
+   "coins": [
+    "SOL"
+   ]
+  },
+  {
+   "slug": "google-s-gemini-ai-hacked-over-christmas-what-did-the-attacker-steal",
+   "title": "Google’s Gemini AI Hacked Over Christmas: What Did the Attacker Steal?",
+   "description": "Bad actors exploited an employee credential vulnerability to obtain code from two of Google's newest AI models.",
+   "published_at": "2026-12-30T06:51:58Z",
+   "created_at": "2026-12-30T06:51:58Z",
+   "url": "https://cryptopotato.com/googles-gemini-ai-hacked-over-christmas-what-did-the-attacker-steal/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2020/12/Hacking-min.jpg"
+  },
+  {
+   "slug": "changer-stablecoin-wallet-launches-industry-first-wallet-score-for-all-users-aft",
+   "title": "Changer+ Stablecoin Wallet Launches Industry-First Wallet Score for All Users After 1.5M+ Global Installations",
+   "description": "[PRESS RELEASE – Singapore, Singapore, December 30th, 2026] The self-custodial wallet surpassed 1.5 million global installations within 90 days and is introducing more features and benefits for everyday use. Changer+, a self-custodial stablecoin wallet built…",
+   "published_at": "2026-12-30T06:39:14Z",
+   "created_at": "2026-12-30T06:39:14Z",
+   "url": "https://cryptopotato.com/changer-stablecoin-wallet-launches-industry-first-wallet-score-for-all-users-after-1-5m-global-installations/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2026/12/Changer-Plus-Wallet-Score-30Dec2026-31Mar2027_1798013374GSRcke2tOJ.jpg"
   },
   {
    "slug": "xrp-ledger-passes-major-quantum-security-test",
@@ -202,217 +700,6 @@
    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-usdc-return-loop.webp"
   },
   {
-   "slug": "strategy-adds-2-500-btc-but-bitcoin-holdings-per-share-fall-5",
-   "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-   "description": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
-   "published_at": "2026-12-29T22:12:43Z",
-   "created_at": "2026-12-29T22:12:43Z",
-   "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5W4P12K292NZBRSP8W9DG6M/michael-saylors-big-bet-institutional-investments-role-in-bitcoins-price3-1.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "polygon-s-1t-stablecoin-year-follows-shift-toward-payments",
-   "title": "Polygon’s $1T stablecoin year follows shift toward payments",
-   "description": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue.",
-   "published_at": "2026-12-29T22:09:54Z",
-   "created_at": "2026-12-29T22:09:54Z",
-   "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1WQ172V19CVE7MP2GGEG5E/hi-polygon-blockchain-explaine-1.jpg",
-   "category": "Markets"
-  },
-  {
-   "slug": "solana-lender-save-to-shut-down-after-exploit-citing-ai-security-risks",
-   "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-   "description": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
-   "published_at": "2026-12-29T21:59:45Z",
-   "created_at": "2026-12-29T21:59:45Z",
-   "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1R2X6QDTJWYBD6TDST56T4/hi-bancor-excludes-japan-users.png",
-   "category": "Altcoins",
-   "coins": [
-    "SOL"
-   ]
-  },
-  {
-   "slug": "ethereum-upgrade-could-leave-some-lido-validators-without-rewards-for-73-days",
-   "title": "Ethereum upgrade could leave some Lido validators without rewards for 73 days",
-   "description": "Validators still unregistered at Izar could face a forced exit under draft rules. The proposal requires no action from stETH holders. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your…",
-   "published_at": "2026-12-29T21:40:52Z",
-   "created_at": "2026-12-29T21:40:52Z",
-   "url": "https://cryptoslate.com/ethereum-upgrade-could-leave-some-lido-validators-without-rewards-for-73-days/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/lido-validator-registration-barrier.webp",
-   "category": "Altcoins",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "slug": "coinbase-hacker-prepped-for-19-months-stole-87-million-analysts-say",
-   "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-   "description": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost.",
-   "published_at": "2026-12-29T21:36:03Z",
-   "created_at": "2026-12-29T21:36:03Z",
-   "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
-   "source": "Decrypt",
-   "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg"
-  },
-  {
-   "slug": "bitmart-liquidators-founder-clash-over-unauthorized-crypto-transfers",
-   "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-   "description": "With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing.",
-   "published_at": "2026-12-29T21:25:13Z",
-   "created_at": "2026-12-29T21:25:13Z",
-   "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZCBBSA9RQA9D0AX91W5WN9/transactions-stopped.jpg"
-  },
-  {
-   "slug": "free-chatgpt-on-x-read-this-before-you-click-unlock",
-   "title": "Free ChatGPT on X? Read This Before You Click Unlock",
-   "description": "Referral links reportedly send visitors to crypto exchanges, crypto cards, and trading bots, while other posts push casino sign-ups directly.",
-   "published_at": "2026-12-29T21:01:15Z",
-   "created_at": "2026-12-29T21:01:15Z",
-   "url": "https://cryptopotato.com/free-chatgpt-on-x-read-this-before-you-click-unlock/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2023/09/Caution_Warning.jpg",
-   "category": "Markets"
-  },
-  {
-   "slug": "ethereum-to-pause-attester-slashing-amid-ai-security-concerns",
-   "title": "Ethereum to pause attester slashing amid AI security concerns",
-   "description": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.",
-   "published_at": "2026-12-29T20:35:54Z",
-   "created_at": "2026-12-29T20:35:54Z",
-   "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1JD3S67F699BG74Y3M3A63/hi-key-ethereum-eips-to-watch.png",
-   "category": "Altcoins",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "slug": "fbi-investigates-hack-that-stole-code-from-google-s-most-powerful-ai-model",
-   "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
-   "description": "Google confirmed a hacker stole code from two Gemini models over Christmas but hasn't disclosed whether the attacker also obtained the weights that could allow someone to recreate them independently.",
-   "published_at": "2026-12-29T20:34:57Z",
-   "created_at": "2026-12-29T20:34:57Z",
-   "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
-   "source": "Decrypt",
-   "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/google-decrypt-style-1-gID_7.png"
-  },
-  {
-   "slug": "google-traces-gemini-4-code-theft-to-an-employee-credential-vulnerability",
-   "title": "Google traces Gemini 4 code theft to an employee credential vulnerability",
-   "description": "Google found no signs of unauthorized access to customer data but has yet to say how much code the attacker copied. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published_at": "2026-12-29T20:30:31Z",
-   "created_at": "2026-12-29T20:30:31Z",
-   "url": "https://cryptoslate.com/google-traces-gemini-4-code-theft-to-an-employee-credential-vulnerability/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/01-credential-vulnerability.webp"
-  },
-  {
-   "slug": "hype-plunges-as-us-judge-orders-halt-to-stock-perps-trading",
-   "title": "HYPE Plunges as US Judge Orders Halt to Stock Perps Trading",
-   "description": "Hyperliquid's HYPE token has plunged below $65 following a U.S. court ruling that casts doubt on the CFTC's authority to approve stock perpetuals.",
-   "published_at": "2026-12-29T20:19:43Z",
-   "created_at": "2026-12-29T20:19:43Z",
-   "url": "https://u.today/hype-plunges-as-us-judge-orders-halt-to-stock-perps-trading",
-   "source": "U.Today",
-   "category": "Markets"
-  },
-  {
-   "slug": "cftc-overstepped-in-approving-stock-perps-judge-rules-halting-kalshi-and-coinbas",
-   "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
-   "description": "Judge Lorna Schofield stayed the CFTC's approval of never-expiring single-stock futures, finding the agency likely overstepped and that the products are probably SEC-regulated security-based swaps.",
-   "published_at": "2026-12-29T20:08:10Z",
-   "created_at": "2026-12-29T20:08:10Z",
-   "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
-   "source": "Decrypt",
-   "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Judge-decrypt-style-2-gID_7.png",
-   "category": "Markets"
-  },
-  {
-   "slug": "bitcoin-rose-after-all-3-binance-deposit-alerts-covering-239m",
-   "title": "Bitcoin Rose After All 3 Binance Deposit Alerts Covering $239M",
-   "description": "Bitcoin had already hit its daily low 87 minutes before a $63 million Binance deposit alert. The other two alerts that week also came after prices fell.",
-   "published_at": "2026-12-29T20:07:16Z",
-   "created_at": "2026-12-29T20:07:16Z",
-   "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-binance-deposit-alerts/",
-   "source": "NewsBTC",
-   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-binance-deposits-ccf5743a39f7-750x422.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "bitcoin-supply-aged-6-to-12-months-fell-by-585-000-btc-was-it-sold",
-   "title": "Bitcoin Supply Aged 6 to 12 Months Fell by 585,000 BTC. Was It Sold?",
-   "description": "The supply of bitcoin last moved six to 12 months ago fell 28.5%. On December 28, wallets still moved twice as much from that group as they did a month earlier.",
-   "published_at": "2026-12-29T19:51:58Z",
-   "created_at": "2026-12-29T19:51:58Z",
-   "url": "https://bitcoinist.com/bitcoin-supply-585000-btc/",
-   "source": "Bitcoinist",
-   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/bitcoin-age-clock-505bb498d5f1-640x360.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "india-s-parliamentary-finance-committee-says-country-is-not-ready-for-comprehens",
-   "title": "India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax",
-   "description": "Bitcoin Magazine India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax India's Standing Committee on Finance presented its report on virtual digital assets to Parliament on Tuesday and…",
-   "published_at": "2026-12-29T19:50:17Z",
-   "created_at": "2026-12-29T19:50:17Z",
-   "url": "https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax",
-   "source": "Bitcoin Magazine",
-   "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Indias-Parliamentary-Finance-Committee-Says-Country-Is-Not-Ready-for-Comprehensive-Crypto-Regulation-Urges-Review-of-30-Tax.jpg",
-   "category": "Bitcoin"
-  },
-  {
-   "slug": "judge-blocks-coinbase-and-kalshi-stock-perps-what-happens-to-open-trades",
-   "title": "Judge Blocks Coinbase and Kalshi Stock Perps. What Happens to Open Trades?",
-   "description": "The CFTC has seven days to comply with a federal court order. Traders holding stock perps on Coinbase and Kalshi face a separate question about their exit price.",
-   "published_at": "2026-12-29T19:48:42Z",
-   "created_at": "2026-12-29T19:48:42Z",
-   "url": "https://www.newsbtc.com/news/coinbase-kalshi-stock-perps-court-order/",
-   "source": "NewsBTC",
-   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/coinbase-kalshi-stock-perps-6adc81307bd9-750x422.jpg",
-   "category": "Markets"
-  },
-  {
-   "slug": "judge-halts-single-stock-perpetuals-at-coinbase-coin-kalshi-and-bitnomial-citing",
-   "title": "Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks",
-   "description": "Bitcoin Magazine Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks Judge Lorna G. Schofield gave the Commodity Futures Trading Commission seven days to comply, suspending approvals for contracts with daily…",
-   "published_at": "2026-12-29T19:43:55Z",
-   "created_at": "2026-12-29T19:43:55Z",
-   "url": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
-   "source": "Bitcoin Magazine",
-   "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Judge-Halts-Single-Stock-Perpetuals-at-Coinbase-COIN-Kalshi-and-Bitnomial-Citing-Investor-Risks.jpg",
-   "category": "Markets"
-  },
-  {
-   "slug": "strc-vs-credit-etfs-michael-saylor-shares-one-year-performance-data",
-   "title": "STRC vs. Credit ETFs: Michael Saylor Shares One-Year Performance Data",
-   "description": "Treasury bills, often treated as the place to park cash, beat every other fund on the list during a year that left most of them in the red.",
-   "published_at": "2026-12-29T19:28:57Z",
-   "created_at": "2026-12-29T19:28:57Z",
-   "url": "https://cryptopotato.com/strc-vs-credit-etfs-michael-saylor-shares-one-year-performance-data/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2025/02/Strategy-3.jpg",
-   "category": "Markets"
-  },
-  {
    "slug": "one-of-the-world-s-top-bitcoin-mining-nations-is-now-mining-for-the-state",
    "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
    "description": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepening the country's year-long push to build a national crypto reserve.",
@@ -427,83 +714,6 @@
    ]
   },
   {
-   "slug": "one-french-bank-breach-accounts-for-92-of-254-million-in-tracked-bank-thefts",
-   "title": "One French bank breach accounts for 92% of $254 million in tracked bank thefts",
-   "description": "Crédit Mutuel Arkéa says some funds went to crypto platforms, but its final loss remains unresolved. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published_at": "2026-12-29T19:15:39Z",
-   "created_at": "2026-12-29T19:15:39Z",
-   "url": "https://cryptoslate.com/one-french-bank-accounts-for-92-of-batcoinzs-254-1-million-breach-tally/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/arkea-bank-shadow.webp"
-  },
-  {
-   "slug": "crypto-liquidations-hit-258-million-two-hours-later-bulls-had-it-worse",
-   "title": "Crypto Liquidations Hit $258 Million. Two Hours Later, Bulls Had It Worse",
-   "description": "Short sellers took the bigger hit at first. Two hours later, Bitcoin bulls had tipped the balance while MAGMA shorts came within $2.1 million of Bitcoin shorts.",
-   "published_at": "2026-12-29T19:13:49Z",
-   "created_at": "2026-12-29T19:13:49Z",
-   "url": "https://bitcoinist.com/crypto-liquidations-258-million-bitcoin-magma/",
-   "source": "Bitcoinist",
-   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/crypto-liquidations-e76a1dc9b93e-640x360.jpg",
-   "category": "Markets"
-  },
-  {
-   "slug": "binance-hits-340-million-users-is-that-43-of-all-crypto-holders",
-   "title": "Binance Hits 340 Million Users. Is That 43% of All Crypto Holders?",
-   "description": "Binance has nearly doubled its user count in three years. Its lead over Coinbase in Bitcoin trading narrowed in November, while customers kept coming back to pay merchants.",
-   "published_at": "2026-12-29T19:11:39Z",
-   "created_at": "2026-12-29T19:11:39Z",
-   "url": "https://www.newsbtc.com/news/binance-340-million-users/",
-   "source": "NewsBTC",
-   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/binance-340-million-users-33e357cb9114-750x422.jpg",
-   "category": "Markets"
-  },
-  {
-   "slug": "argentina-rules-out-crypto-payments-for-citizenship-amid-economic-recession",
-   "title": "Argentina rules out crypto payments for citizenship amid economic recession",
-   "description": "The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations.",
-   "published_at": "2026-12-29T19:07:10Z",
-   "created_at": "2026-12-29T19:07:10Z",
-   "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB19NMKVV8CQKZEB8N2YAJBV/bitcoin-face-plant.png",
-   "category": "Bitcoin"
-  },
-  {
-   "slug": "judge-halts-cftc-approval-of-single-stock-perpetual-futures-says-agency-acted-un",
-   "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
-   "description": "Following the CFTC's green light for single-stock perpetuals, the Capital Markets Alliance, including Citadel Securities, sued the agency.",
-   "published_at": "2026-12-29T18:54:26Z",
-   "created_at": "2026-12-29T18:54:26Z",
-   "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
-   "source": "The Block",
-   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2246906129-594x594-1.jpg",
-   "category": "Markets"
-  },
-  {
-   "slug": "scaramucci-rebukes-taleb-bitcoin-is-not-a-ponzi",
-   "title": "Scaramucci Rebukes Taleb: Bitcoin Is Not a Ponzi",
-   "description": "SkyBridge Capital founder Anthony Scaramucci has pushed back against Nassim Nicholas Taleb's comparison of Bitcoin to a Ponzi scheme, invoking gold's 5,000-year history as a store of value.",
-   "published_at": "2026-12-29T18:51:20Z",
-   "created_at": "2026-12-29T18:51:20Z",
-   "url": "https://u.today/scaramucci-rebukes-taleb-bitcoin-is-not-a-ponzi",
-   "source": "U.Today",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "would-you-let-an-ai-agent-trade-without-asking-one-in-eight-brits-say-yes",
-   "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
-   "description": "A Financial Conduct Authority survey shows some Britons are ready to hand AI agents investing decisions, while many expect no protection or don't know what would apply to losses.",
-   "published_at": "2026-12-29T18:31:02Z",
-   "created_at": "2026-12-29T18:31:02Z",
-   "url": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
-   "source": "Decrypt",
-   "image": "https://cdn.decrypt.co/wp-content/uploads/2026/01/crypto-trading-gen-z-decrypt-style-gID_7.jpg"
-  },
-  {
    "slug": "zcash-unveils-hinoki-to-shield-4-4m-zec-pool-from-quantum-attackers",
    "title": "Zcash Unveils Hinoki to Shield 4.4M ZEC Pool From Quantum Attackers",
    "description": "Hinoki swaps out the proofs, but Zakura's own technical page says the notes inside Ironwood would keep elliptic curve key agreement for now.",
@@ -516,209 +726,7 @@
    "coins": [
     "ZEC"
    ]
-  },
-  {
-   "slug": "crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-6-7m-hack",
-   "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-   "description": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
-   "published_at": "2026-12-29T17:41:49Z",
-   "created_at": "2026-12-29T17:41:49Z",
-   "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1918QN9JCZBJSME8TZ13T1/hi-ransomware-money-being-cashed-out-through-centralized-exchanges-how-to-stop-this-2.png",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "anthropic-admits-spyware-in-claude-desktop-was-on-your-smartphone-too",
-   "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
-   "description": "Anthropic detailed what Claude Desktop collected from users’ computers, down to whether they ran antivirus software. It hasn’t said how many phones it checked or what data they sent back.",
-   "published_at": "2026-12-29T17:30:20Z",
-   "created_at": "2026-12-29T17:30:20Z",
-   "url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
-   "source": "Decrypt",
-   "image": "https://cdn.decrypt.co/wp-content/uploads/2026/03/decrypt-style-anthropic-dario-amodei-gID_7.png"
-  },
-  {
-   "slug": "solana-could-double-from-today-s-price-and-still-leave-a-2025-year-end-buyer-und",
-   "title": "Solana could double from today’s price and still leave a 2025 year-end buyer underwater",
-   "description": "At Dec. 28 supply, Solana could recapture its $70.09 billion year-end valuation at $117.45 per SOL, below the $124.48 entry price. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your…",
-   "published_at": "2026-12-29T17:25:18Z",
-   "created_at": "2026-12-29T17:25:18Z",
-   "url": "https://cryptoslate.com/solana-could-double-from-todays-price-and-still-leave-a-2025-year-end-buyer-underwater/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/solana-market-cap-gap.webp",
-   "category": "Markets",
-   "coins": [
-    "SOL"
-   ]
-  },
-  {
-   "slug": "ethereum-price-analysis-eth-active-addresses-just-hit-a-2026-low-is-the-rebound-",
-   "title": "Ethereum Price Analysis: ETH Active Addresses Just Hit a 2026 Low – Is the Rebound at Risk?",
-   "description": "Ethereum is trading around $1.55K after failing to hold above $1.6K, and the recovery from its December low is now under pressure. US strikes on Havana weighed on risk assets on Monday, while traders see an 83% chance of another Fed hike in January…",
-   "published_at": "2026-12-29T17:09:12Z",
-   "created_at": "2026-12-29T17:09:12Z",
-   "url": "https://cryptopotato.com/ethereum-price-analysis-eth-active-addresses-just-hit-a-2026-low-is-the-rebound-at-risk/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2026/12/ETH-D-11-scaled.jpg",
-   "category": "Markets",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "slug": "ripple-price-analysis-can-xrp-hold-its-rising-trendline-or-is-another-leg-lower-",
-   "title": "Ripple Price Analysis: Can XRP Hold Its Rising Trendline or Is Another Leg Lower Coming?",
-   "description": "XRP is back under pressure after its latest rebound stalled near $0.83, with the price now trading around $0.76. The token is closing in on the lower edge of its December consolidation, and the reaction there could decide whether buyers extend the…",
-   "published_at": "2026-12-29T16:57:46Z",
-   "created_at": "2026-12-29T16:57:46Z",
-   "url": "https://cryptopotato.com/ripple-price-analysis-can-xrp-hold-its-rising-trendline-or-is-another-leg-lower-coming/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2026/12/XRP-D-3-2-scaled.jpg",
-   "category": "Markets",
-   "coins": [
-    "XRP"
-   ]
-  },
-  {
-   "slug": "bitcoin-faces-45k-downside-risk-as-us-treasury-yields-climb",
-   "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-   "description": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
-   "published_at": "2026-12-29T16:52:31Z",
-   "created_at": "2026-12-29T16:52:31Z",
-   "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB17CER5E9MQT8AA7WP5M3B6/hi-what-are-bonds-and-how-do-they-work-for-crypto-red-960x640.webp",
-   "category": "Markets",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "home-of-ripple-s-north-star-xrp-hits-3-04-billion-in-tokenized-rwas-after-1-667-",
-   "title": "Home of Ripple's 'North Star' XRP Hits $3.04 Billion in Tokenized RWAs After 1,667% Surge",
-   "description": "Tokenized assets on the XRP Ledger grew from $172 million to $3.04 billion in 2026, with almost 80% of the total in a single Argentine power token.",
-   "published_at": "2026-12-29T16:38:15Z",
-   "created_at": "2026-12-29T16:38:15Z",
-   "url": "https://u.today/home-of-ripples-north-star-xrp-hits-304-billion-in-tokenized-rwas-after-1667-surge",
-   "source": "U.Today",
-   "category": "Markets",
-   "coins": [
-    "XRP"
-   ]
-  },
-  {
-   "slug": "bitmine-leans-on-buybacks-yield-as-ethereum-buying-streak-ends-after-76-weeks",
-   "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
-   "description": "Having hit its self-imposed 5% cap on Ethereum's supply, the Tom Lee-led treasury company ended a 76-week buying streak—pivoting to share buybacks and staking yield.",
-   "published_at": "2026-12-29T16:34:37Z",
-   "created_at": "2026-12-29T16:34:37Z",
-   "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
-   "source": "Decrypt",
-   "image": "https://cdn.decrypt.co/wp-content/uploads/2025/08/tom-lee-decrypt-style-gID_7.jpg",
-   "category": "Altcoins",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "slug": "zcash-is-repeating-its-christmas-rally-last-time-it-took-4-hours-to-fall-below-8",
-   "title": "Zcash Is Repeating Its Christmas Rally. Last Time, It Took 4 Hours to Fall Below $800",
-   "description": "Zcash repeated its Christmas morning run above $800. Last time, it took less than four hours to lose the level.",
-   "published_at": "2026-12-29T16:29:17Z",
-   "created_at": "2026-12-29T16:29:17Z",
-   "url": "https://bitcoinist.com/zcash-price-800-short-liquidations/",
-   "source": "Bitcoinist",
-   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/zec-cover-dec29-9aa6bbb67154-640x360.jpg",
-   "category": "Markets",
-   "coins": [
-    "ZEC"
-   ]
-  },
-  {
-   "slug": "how-a-647-christmas-profit-on-10-000-xrp-turned-into-a-loss",
-   "title": "How a $647 Christmas Profit on 10,000 XRP Turned Into a Loss",
-   "description": "XRP was up 8.6% in four days. By 13:43 UTC Tuesday, 10,000 coins were worth $19 less than before the rally.",
-   "published_at": "2026-12-29T16:27:42Z",
-   "created_at": "2026-12-29T16:27:42Z",
-   "url": "https://www.newsbtc.com/news/ripple/xrp-price-christmas-rally-75-cents/",
-   "source": "NewsBTC",
-   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/xrp-cover-dec29-1f8788e456e4-750x422.jpg",
-   "category": "Altcoins",
-   "coins": [
-    "XRP"
-   ]
-  },
-  {
-   "slug": "bitcoin-etfs-drew-449-million-in-three-trading-days-but-only-two-funds-saw-inflo",
-   "title": "Bitcoin ETFs drew $449 million in three trading days, but only two funds saw inflows every day",
-   "description": "BlackRock and Fidelity together attracted more than the net inflow across all 12 funds. The other ten saw a combined net outflow. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your…",
-   "published_at": "2026-12-29T16:25:57Z",
-   "created_at": "2026-12-29T16:25:57Z",
-   "url": "https://cryptoslate.com/bitcoin-etfs-drew-449-million-in-three-trading-days-but-only-two-funds-saw-inflows-every-day/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-etf-session-stamps.webp",
-   "category": "Markets",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "kazakhstan-s-crypto-reserve-gets-bitcoin-the-power-bill-comes-first",
-   "title": "Kazakhstan’s Crypto Reserve Gets Bitcoin. The Power Bill Comes First",
-   "description": "Kazakhstan’s first strategic mining project is sending Bitcoin to the state. Its power bill helps decide how many coins the reserve gets each month.",
-   "published_at": "2026-12-29T15:27:47Z",
-   "created_at": "2026-12-29T15:27:47Z",
-   "url": "https://www.newsbtc.com/bitcoin-news/kazakhstan-crypto-reserve-bitcoin-mining/",
-   "source": "NewsBTC",
-   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/kazakhstan-bitcoin-reserve-dc142372fd40-750x422.jpg",
-   "category": "Mining",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "putin-signs-law-making-illegal-crypto-mining-in-russia-a-crime-with-prison-terms",
-   "title": "Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years",
-   "description": "Bitcoin Magazine Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years Putin signed a law on Dec. 28 setting criminal penalties for unregistered crypto miners and mining infrastructure operators, with an…",
-   "published_at": "2026-12-29T13:45:00Z",
-   "created_at": "2026-12-29T13:45:00Z",
-   "url": "https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min",
-   "source": "Bitcoin Magazine",
-   "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Putin-Signs-Law-Making-Illegal-Crypto-Mining-in-Russia-a-Crime-With-Prison-Terms-of-Up-to-Five-Years.jpg",
-   "category": "Mining"
-  },
-  {
-   "slug": "kazakhstan-launches-first-strategic-bitcoin-mining-project-to-feed-700-million-s",
-   "title": "Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve",
-   "description": "Bitcoin Magazine Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve Kazakhstan's Deputy Prime Minister Zhaslan Madiyev announced the project on Tuesday, five months after the government approved rules trading…",
-   "published_at": "2026-12-29T13:15:00Z",
-   "created_at": "2026-12-29T13:15:00Z",
-   "url": "https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin",
-   "source": "Bitcoin Magazine",
-   "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/Kazakhstan-Moves-to-Build-a-National-Crypto-Reserve-Funded-by-Bitcoin-Miners.jpg",
-   "category": "Mining",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "kazakhstan-adds-mined-bitcoin-to-crypto-reserve-minister-says",
-   "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
-   "description": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
-   "published_at": "2026-12-29T12:11:54Z",
-   "created_at": "2026-12-29T12:11:54Z",
-   "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0QD8Y76ZGEHG2B3JMF8A4M/coins-damba-waterfall-kazakhstan-1.jpg",
-   "category": "Mining",
-   "coins": [
-    "BTC"
-   ]
   }
  ],
- "updatedAt": "2026-12-30T06:10:05Z"
+ "updatedAt": "2026-12-30T14:11:52Z"
 }
