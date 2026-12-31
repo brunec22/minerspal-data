@@ -1,14 +1,72 @@
 {
  "results": [
   {
+   "slug": "bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated",
+   "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+   "description": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+   "published_at": "2026-12-31T02:14:05Z",
+   "created_at": "2026-12-31T02:14:05Z",
+   "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated",
+   "source": "Cointelegraph",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4XK0NCP28NNC39S4AD31HX/greenish-green-bitcoin-grow-up-3.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "zcash-and-near-captured-97-of-december-trading-among-11-new-us-altcoin-etfs",
+   "title": "Zcash and NEAR captured 97% of December trading among 11 new US altcoin ETFs",
+   "description": "Six funds averaged less than $100,000 a day in estimated turnover across the 20 sessions CryptoSlate examined from Dec. 1 through Dec. 29. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
+   "published_at": "2026-12-31T01:30:31Z",
+   "created_at": "2026-12-31T01:30:31Z",
+   "url": "https://cryptoslate.com/zcash-and-near-captured-97-of-december-trading-among-11-new-us-altcoin-etfs/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/zcash-near-exchange-bells.webp",
+   "category": "Markets",
+   "coins": [
+    "ZEC"
+   ]
+  },
+  {
+   "slug": "cardano-s-mithril-budget-drops-tools-that-could-turn-an-hour-of-operator-setup-i",
+   "title": "Cardano’s Mithril budget drops tools that could turn an hour of operator setup into five minutes",
+   "description": "Anyone can run a follower aggregator, but issuing certificates depends on how much signing stake connects to Mithril’s message network. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
+   "published_at": "2026-12-31T00:30:58Z",
+   "created_at": "2026-12-31T00:30:58Z",
+   "url": "https://cryptoslate.com/cardanos-mithril-budget-drops-tools-that-could-turn-an-hour-of-operator-setup-into-five-minutes/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/mithril-empty-setup-kit.webp",
+   "category": "Altcoins",
+   "coins": [
+    "ADA"
+   ]
+  },
+  {
+   "slug": "zcash-zec-dogecoin-doge-and-shiba-inu-shib-price-analysis-for-december-31-inject",
+   "title": "Zcash (ZEC), Dogecoin (DOGE) and Shiba Inu (SHIB) Price Analysis for December 31: Injection of Bullish Capital",
+   "description": "As 2026 draws to a close, Zcash leads the cryptocurrency market with a powerful recovery, while Dogecoin and Shiba Inu struggle to regain momentum and Ethereum remains relatively neutral.",
+   "published_at": "2026-12-31T00:01:00Z",
+   "created_at": "2026-12-31T00:01:00Z",
+   "url": "https://u.today/price-analysis/zcash-zec-dogecoin-doge-and-shiba-inu-shib-price-analysis-for-december-31-injection-of-bullish",
+   "source": "U.Today",
+   "category": "Markets",
+   "coins": [
+    "DOGE",
+    "ZEC",
+    "SHIB"
+   ]
+  },
+  {
    "slug": "us-agencies-name-cryptographic-algorithms-at-risk-from-ai-advances",
    "title": "US agencies name cryptographic algorithms at risk from AI advances",
-   "description": "Five agencies urged faster migration away from vulnerable cryptography after mathematical discoveries by AI labs.",
+   "description": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures.",
    "published_at": "2026-12-30T23:26:58Z",
    "created_at": "2026-12-30T23:26:58Z",
    "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
    "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4KQYK11EB64M604136VTA7/hackercodekeyremaster.jpg"
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1K0R10249Q6B17ZZ511GTM6/hi-ethereum-etfs-navigating-tracking-difference-vs-tracking-error.jpg",
+   "category": "Altcoins"
   },
   {
    "slug": "ethereum-etf-outflows-fell-85-in-december-but-blackrock-accounted-for-the-entire",
@@ -656,41 +714,6 @@
    ]
   },
   {
-   "slug": "qnt-quadrupled-in-a-week-a-return-to-155-may-hang-on-how-banks-pay",
-   "title": "QNT Quadrupled in a Week. A Return to $155 May Hang on How Banks Pay",
-   "description": "QNT quadrupled in September and gave back most of the gain. A $155 forecast for 2027 depends on how banks and customers pay for Quant’s software.",
-   "published_at": "2026-12-30T14:45:33Z",
-   "created_at": "2026-12-30T14:45:33Z",
-   "url": "https://bitcoinist.com/quant-qnt-2027-bank-payments/",
-   "source": "Bitcoinist",
-   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/qnt-outlook-2027-cd262a5108d5-640x360.jpg"
-  },
-  {
-   "slug": "a-solana-deposit-bug-cost-coinbase-87-5-million-and-the-first-tests-date-back-to",
-   "title": "A Solana Deposit Bug Cost Coinbase $87.5 Million, and the First Tests Date Back to 2025",
-   "description": "A flaw in Solana deposit verification let attackers withdraw $87.5 million from Coinbase corporate funds without affecting customer assets.",
-   "published_at": "2026-12-30T14:40:08Z",
-   "created_at": "2026-12-30T14:40:08Z",
-   "url": "https://cryptopotato.com/a-solana-deposit-bug-cost-coinbase-87-5-million-and-the-first-tests-date-back-to-2025/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2026/11/coinbase_hacker_cover.jpg",
-   "category": "Altcoins",
-   "coins": [
-    "SOL"
-   ]
-  },
-  {
-   "slug": "south-korea-s-fair-trade-commission-blocks-naver-s-11-4-billion-takeover-of-duna",
-   "title": "South Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks",
-   "description": "Bitcoin Magazine South Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks South Korea's Fair Trade Commission rejected an examiner’s recommendation for conditional approval, warning that combining Naver’s…",
-   "published_at": "2026-12-30T14:25:00Z",
-   "created_at": "2026-12-30T14:25:00Z",
-   "url": "https://bitcoinmagazine.com/news/south-koreas-fair-commission-naver-dunamu",
-   "source": "Bitcoin Magazine",
-   "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/South-Koreas-Fair-Trade-Commission-Blocks-Navers-11.4-Billion-Takeover-of-Dunamu-Citing-Competition-Risks.jpg",
-   "category": "Bitcoin"
-  },
-  {
    "slug": "zcash-co-founder-aims-to-make-privacy-proofs-quantum-resistant-within-weeks",
    "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
    "description": "The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash’s Ironwood shielded pool with quantum-resistant alternatives.",
@@ -731,20 +754,7 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "slug": "satoshi-mined-bitcoin-btc-using-playstation-3s",
-   "title": "Satoshi Mined Bitcoin (BTC) Using PlayStation 3s",
-   "description": "Coinbase executive Conor Grogan's forensic research suggests Satoshi Nakamoto may have used multiple PlayStation 3 consoles to mine early Bitcoin.",
-   "published_at": "2026-12-30T09:00:00Z",
-   "created_at": "2026-12-30T09:00:00Z",
-   "url": "https://u.today/satoshi-mined-bitcoin-btc-using-playstation-3s",
-   "source": "U.Today",
-   "category": "Mining",
-   "coins": [
-    "BTC"
-   ]
   }
  ],
- "updatedAt": "2026-12-30T23:51:05Z"
+ "updatedAt": "2026-12-31T02:35:58Z"
 }
