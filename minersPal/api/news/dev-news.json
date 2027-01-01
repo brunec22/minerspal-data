@@ -3,11 +3,96 @@
   {
    "slug": "minerspal-dev-feed",
    "title": "[DEV] MinersPal staging news feed",
-   "description": "Staging feed generated 2027-01-01T01:22:06Z. Production users read news.json.",
-   "published_at": "2027-01-01T01:22:06Z",
-   "created_at": "2027-01-01T01:22:06Z",
+   "description": "Staging feed generated 2027-01-01T09:41:13Z. Production users read news.json.",
+   "published_at": "2027-01-01T09:41:13Z",
+   "created_at": "2027-01-01T09:41:13Z",
    "url": "https://github.com/brunec22/minerspal-data",
    "source": "MinersPal"
+  },
+  {
+   "slug": "ethereum-price-analysis-eth-faces-a-crucial-test-between-1-55k-and-1-7k",
+   "title": "Ethereum Price Analysis: ETH Faces a Crucial Test Between $1.55K and $1.7K",
+   "description": "Ethereum’s rebound at the end of 2026 failed at $1.64K, and the asset slipped below $1.6K. It was propelled by several factors, including Vitalik Buterin’s revised quantum-safe account proposal, but fell short long before the key $1.7K resistance. The…",
+   "published_at": "2027-01-01T08:50:07Z",
+   "created_at": "2027-01-01T08:50:07Z",
+   "url": "https://cryptopotato.com/ethereum-price-analysis-eth-faces-a-crucial-test-between-1-55k-and-1-7k/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2026/12/ETH-D-3-1-scaled.jpg",
+   "category": "Markets",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "slug": "xrp-etf-investors-face-a-cost-that-even-a-doubling-in-price-cannot-erase",
+   "title": "XRP ETF investors face a cost that even a doubling in price cannot erase",
+   "description": "Someone who started 2026 with 1,000 shares in Grayscale's XRP ETF had about 40 fewer XRP backing those shares by the end of September, even if they hadn't sold a single one. It's a small enough expense to get lost in an afternoon's trading, and it's also one…",
+   "published_at": "2027-01-01T08:30:20Z",
+   "created_at": "2027-01-01T08:30:20Z",
+   "url": "https://cryptoslate.com/why-your-xrp-etf-holds-less-xrp-every-year/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-fee-shaving.webp",
+   "category": "Markets",
+   "coins": [
+    "XRP"
+   ]
+  },
+  {
+   "slug": "bitcoin-breaks-its-historical-cycle-with-a-painful-43-6-drop-in-2026",
+   "title": "Bitcoin Breaks Its Historical Cycle With a Painful 43.6% Drop in 2026",
+   "description": "Every other red year was followed by a significant rebound. Not anymore.",
+   "published_at": "2027-01-01T07:44:44Z",
+   "created_at": "2027-01-01T07:44:44Z",
+   "url": "https://cryptopotato.com/bitcoin-breaks-its-historical-cycle-with-a-painful-43-6-drop-in-2026/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2025/03/Bitcoin_Red_Candle.jpg",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "tron-s-justin-sun-reveals-his-100-billion-mistake",
+   "title": "Tron's Justin Sun Reveals His $100 Billion Mistake",
+   "description": "Tron founder Justin Sun has revealed what he considers a $100 billion mistake, recalling how he passed up an opportunity to acquire FTX's stake in AI giant Anthropic in 2022.",
+   "published_at": "2027-01-01T06:54:55Z",
+   "created_at": "2027-01-01T06:54:55Z",
+   "url": "https://u.today/trons-justin-sun-reveals-his-100-billion-mistake",
+   "source": "U.Today"
+  },
+  {
+   "slug": "xrp-ledger-kicks-off-2027-with-security-boost",
+   "title": "XRP Ledger Kicks Off 2027 With Security Boost",
+   "description": "The XRP Ledger has kicked off 2027 with a security boost following the activation of its 16th and final amendment of 2026 on New Year's Eve.",
+   "published_at": "2027-01-01T05:35:31Z",
+   "created_at": "2027-01-01T05:35:31Z",
+   "url": "https://u.today/xrp-ledger-kicks-off-2027-with-security-boost",
+   "source": "U.Today",
+   "category": "Altcoins",
+   "coins": [
+    "XRP"
+   ]
+  },
+  {
+   "slug": "wld-s-price-disconnect-binance-life-s-telegram-frenzy-and-arbitrum-s-dormant-tok",
+   "title": "WLD’s Price Disconnect, Binance Life’s Telegram Frenzy, and Arbitrum’s Dormant Tokens: Crypto’s Latest Red Flags",
+   "description": "While Worldcoin's rally lacked network support, Binance Life's mentions exploded, and Arbitrum's dormant supply moved as Zcash continued climbing.",
+   "published_at": "2027-01-01T04:55:30Z",
+   "created_at": "2027-01-01T04:55:30Z",
+   "url": "https://cryptopotato.com/wlds-price-disconnect-binance-lifes-telegram-frenzy-and-arbitrums-dormant-tokens-cryptos-latest-red-flags/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2023/09/Caution_Warning.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-202",
+   "title": "New York eases stablecoin listing restrictions that have been in place since 2023",
+   "description": "Exchanges with approved policies must review each qualifying coin and give regulators at least 10 business days’ written notice before listing it. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The…",
+   "published_at": "2027-01-01T02:10:39Z",
+   "created_at": "2027-01-01T02:10:39Z",
+   "url": "https://cryptoslate.com/new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-2023/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/new-york-selective-wicket.webp"
   },
   {
    "slug": "ai-and-crypto-2027-year-of-the-big-shift",
@@ -289,20 +374,6 @@
    ]
   },
   {
-   "slug": "bitcoin-gave-up-two-thirds-of-its-rally-after-developers-revised-their-quantum-p",
-   "title": "Bitcoin gave up two-thirds of its rally after developers revised their quantum plan",
-   "description": "Bitcoin developers made a concession half an hour before the rally began. It may explain why investors took heart on a day the US government urged companies to move away from the kind of cryptography Bitcoin uses. Read the full story on CryptoSlate Understand…",
-   "published_at": "2026-12-31T17:15:27Z",
-   "created_at": "2026-12-31T17:15:27Z",
-   "url": "https://cryptoslate.com/bitcoin-gave-up-two-thirds-of-its-rally-after-developers-revised-their-quantum-plan/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/597162-e4cb-bitcoin-common-ground-clamp.webp",
-   "category": "Markets",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
    "slug": "ethereum-fell-from-80-of-rwa-volume-to-14-here-s-who-took-it",
    "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
    "description": "RWA Value Rises 65% as Treasuries Flatline Tokenized RWAs had another big year in 2026. Onchain RWA value, excluding stablecoins, went from roughly $25 billion at the start of the year to $41.6 billion by the end of November. In 2025, most of the growth was…",
@@ -328,20 +399,6 @@
    "category": "Altcoins",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "slug": "bitcoin-came-within-105-of-a-liquidation-zone-as-binance-and-coinbase-traders-li",
-   "title": "Bitcoin came within $105 of a liquidation zone as Binance and Coinbase traders lined up on opposite sides",
-   "description": "Crypto Reaper estimates $44.8 million in bullish bets could face liquidation near that level. CoinGecko showed heavier sell orders on Binance and more buying interest than selling on Coinbase. Read the full story on CryptoSlate Understand the crypto stories…",
-   "published_at": "2026-12-31T16:45:02Z",
-   "created_at": "2026-12-31T16:45:02Z",
-   "url": "https://cryptoslate.com/bitcoin-came-within-105-of-a-liquidation-zone-as-binance-and-coinbase-traders-lined-up-on-opposite-sides/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/597139-5bf30-bitcoin-removable-support-bridge.webp",
-   "category": "Markets",
-   "coins": [
-    "BTC"
    ]
   },
   {
@@ -1816,65 +1873,7 @@
    "source": "Cointelegraph",
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB2XCPCS0JR0WSYTRG1AGMF8/hi-what-crypto-industry-should-expect-from-regulators-in-2022-experts-answer-part-3.jpg",
    "category": "Markets"
-  },
-  {
-   "slug": "bittensor-hack-reports-send-tao-and-wtao-crashing-by-double-digits",
-   "title": "Bittensor Hack Reports Send TAO and WTAO Crashing by Double Digits",
-   "description": "TAO just went rom over $180 to $161 within minutes.",
-   "published_at": "2026-12-30T07:16:27Z",
-   "created_at": "2026-12-30T07:16:27Z",
-   "url": "https://cryptopotato.com/bittensor-hack-reports-send-tao-and-wtao-crashing-by-double-digits/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2025/09/hacker2-min.jpg",
-   "category": "Markets"
-  },
-  {
-   "slug": "fake-solana-deposits-cost-coinbase-87-5m-more-than-its-q3-operating-profit",
-   "title": "Fake Solana Deposits Cost Coinbase $87.5M, More Than Its Q3 Operating Profit",
-   "description": "Coinbase says it lost $87.5 million of its own money on Christmas Day. That’s about 1% of its September cash balance and 142% of its third-quarter operating profit.",
-   "published_at": "2026-12-30T07:16:01Z",
-   "created_at": "2026-12-30T07:16:01Z",
-   "url": "https://www.newsbtc.com/news/fake-solana-deposits-coinbase-loss/",
-   "source": "NewsBTC",
-   "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/coinbase-solana-deposit-bug-8f46db4df4bc-750x422.jpg",
-   "category": "Altcoins",
-   "coins": [
-    "SOL"
-   ]
-  },
-  {
-   "slug": "google-s-gemini-ai-hacked-over-christmas-what-did-the-attacker-steal",
-   "title": "Google’s Gemini AI Hacked Over Christmas: What Did the Attacker Steal?",
-   "description": "Bad actors exploited an employee credential vulnerability to obtain code from two of Google's newest AI models.",
-   "published_at": "2026-12-30T06:51:58Z",
-   "created_at": "2026-12-30T06:51:58Z",
-   "url": "https://cryptopotato.com/googles-gemini-ai-hacked-over-christmas-what-did-the-attacker-steal/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2020/12/Hacking-min.jpg"
-  },
-  {
-   "slug": "changer-stablecoin-wallet-launches-industry-first-wallet-score-for-all-users-aft",
-   "title": "Changer+ Stablecoin Wallet Launches Industry-First Wallet Score for All Users After 1.5M+ Global Installations",
-   "description": "[PRESS RELEASE – Singapore, Singapore, December 30th, 2026] The self-custodial wallet surpassed 1.5 million global installations within 90 days and is introducing more features and benefits for everyday use. Changer+, a self-custodial stablecoin wallet built…",
-   "published_at": "2026-12-30T06:39:14Z",
-   "created_at": "2026-12-30T06:39:14Z",
-   "url": "https://cryptopotato.com/changer-stablecoin-wallet-launches-industry-first-wallet-score-for-all-users-after-1-5m-global-installations/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2026/12/Changer-Plus-Wallet-Score-30Dec2026-31Mar2027_1798013374GSRcke2tOJ.jpg"
-  },
-  {
-   "slug": "xrp-ledger-passes-major-quantum-security-test",
-   "title": "XRP Ledger Passes Major Quantum Security Test",
-   "description": "The XRP Ledger has passed a major quantum security test, with developers successfully recovering four accounts after disabling legacy signatures on AlphaNet.",
-   "published_at": "2026-12-30T05:49:59Z",
-   "created_at": "2026-12-30T05:49:59Z",
-   "url": "https://u.today/xrp-ledger-passes-major-quantum-security-test",
-   "source": "U.Today",
-   "category": "Altcoins",
-   "coins": [
-    "XRP"
-   ]
   }
  ],
- "updatedAt": "2027-01-01T01:22:06Z"
+ "updatedAt": "2027-01-01T09:41:13Z"
 }
