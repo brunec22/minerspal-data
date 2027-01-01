@@ -1,6 +1,117 @@
 {
  "results": [
   {
+   "slug": "ai-and-crypto-2027-year-of-the-big-shift",
+   "title": "AI and Crypto 2027: Year of the Big Shift",
+   "description": "AI is accelerating cybersecurity research and raising concerns about the long-term resilience of blockchain encryption.",
+   "published_at": "2027-01-01T01:00:00Z",
+   "created_at": "2027-01-01T01:00:00Z",
+   "url": "https://u.today/opinions/ai-and-crypto-2027-year-of-the-big-shift",
+   "source": "U.Today"
+  },
+  {
+   "slug": "bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-pre",
+   "title": "Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies",
+   "description": "My weekly chart hit −0.93 in December. A separate study found that M2 growth had a similarly weak link to Bitcoin returns two and three months later. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The…",
+   "published_at": "2027-01-01T00:50:20Z",
+   "created_at": "2027-01-01T00:50:20Z",
+   "url": "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-m2-metronome-timing.webp",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "bitcoin-btc-xrp-and-ethereum-eth-price-analysis-for-january-1-kicking-off-2027-a",
+   "title": "Bitcoin (BTC), XRP and Ethereum (ETH) Price Analysis For January 1: Kicking Off 2027 After a Defining Year in 2026",
+   "description": "Bitcoin and Ethereum are ending 2026 with a tentative recovery, while XRP continues to struggle, leaving the cryptocurrency market facing an uncertain but potentially promising start to 2027.",
+   "published_at": "2027-01-01T00:01:00Z",
+   "created_at": "2027-01-01T00:01:00Z",
+   "url": "https://u.today/price-analysis/bitcoin-btc-xrp-and-ethereum-eth-price-analysis-for-january-1-kicking-off-2027-after-a-defining",
+   "source": "U.Today",
+   "category": "Markets",
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ]
+  },
+  {
+   "slug": "openai-s-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-",
+   "title": "OpenAI’s Codex sent private code changes to its servers despite users disabling analytics",
+   "description": "Two testers reported that edits unrelated to their requests left their computers. Tibo Sottiaux said OpenAI has disabled the feature. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your…",
+   "published_at": "2026-12-31T23:30:02Z",
+   "created_at": "2026-12-31T23:30:02Z",
+   "url": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/codex-privacy-cobalt-profile.webp"
+  },
+  {
+   "slug": "exchanges-in-iran-now-face-mandatory-central-bank-licensing",
+   "title": "Exchanges in Iran Now Face Mandatory Central Bank Licensing",
+   "description": "Following months of regulatory interventions, Iran is moving ahead with mandatory licensing for crypto exchanges operating within its borders.",
+   "published_at": "2026-12-31T22:42:28Z",
+   "created_at": "2026-12-31T22:42:28Z",
+   "url": "https://cryptopotato.com/exchanges-in-iran-now-face-mandatory-central-bank-licensing/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2020/10/iran_cover.jpg"
+  },
+  {
+   "slug": "crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals",
+   "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+   "description": "Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard.",
+   "published_at": "2026-12-31T22:32:13Z",
+   "created_at": "2026-12-31T22:32:13Z",
+   "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1456916367-scaled.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "adam-back-wants-bitcoin-to-protect-small-holdings-as-if-they-could-become-fortun",
+   "title": "Adam Back wants Bitcoin to protect small holdings as if they could become fortunes",
+   "description": "Back says extra protection could buy holders time to switch if an algorithm weakens while their keys are out of reach. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published_at": "2026-12-31T22:10:55Z",
+   "created_at": "2026-12-31T22:10:55Z",
+   "url": "https://cryptoslate.com/adam-back-wants-bitcoin-to-protect-small-holdings-as-if-they-could-become-fortunes/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-protective-buffer-case.webp",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "vitalik-buterin-details-plan-to-move-ethereum-wallets-to-quantum-safe-keys-in-on",
+   "title": "Vitalik Buterin Details Plan to Move Ethereum Wallets to Quantum-Safe Keys in One Transaction",
+   "description": "The switch turns off a wallet's old key for good, but on one chain only. EIP-8141's current text says that key still controls the same address on other chains.",
+   "published_at": "2026-12-31T21:05:57Z",
+   "created_at": "2026-12-31T21:05:57Z",
+   "url": "https://cryptopotato.com/vitalik-buterin-details-plan-to-move-ethereum-wallets-to-quantum-safe-keys-in-one-transaction/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2024/09/vitalik_buterin-scaled.jpg",
+   "category": "Altcoins",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "slug": "coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-",
+   "title": "Coinbase can put Bitcoin purchase costs on your tax form without reporting them to the IRS",
+   "description": "Coinbase says US customers can add missing costs by December 31 for their own copy. The exchange still reports proceeds from the sale. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
+   "published_at": "2026-12-31T20:50:03Z",
+   "created_at": "2026-12-31T20:50:03Z",
+   "url": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-bitcoin-carbon-copy.webp",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
    "slug": "bitcoin-s-quantum-upgrade-could-leave-your-coins-exactly-where-they-are",
    "title": "Bitcoin’s quantum upgrade could leave your coins exactly where they are",
    "description": "The revised Waystone proposal could make it easier to agree on quantum-resistant signatures. Wallet makers and custodians would have considerable say over how much bitcoin actually gets protected. Read the full story on CryptoSlate Understand the crypto…",
@@ -266,17 +377,6 @@
    ]
   },
   {
-   "slug": "one-blackrock-fund-kept-us-ether-etfs-from-ending-the-day-in-the-red",
-   "title": "One BlackRock fund kept US Ether ETFs from ending the day in the red",
-   "description": "On Dec. 30, ETHA led US Ether ETFs in inflows while ETHB was the only fund to record a net outflow. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published_at": "2026-12-31T15:45:23Z",
-   "created_at": "2026-12-31T15:45:23Z",
-   "url": "https://cryptoslate.com/one-blackrock-fund-kept-us-ether-etfs-from-ending-the-day-in-the-red/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/597156-5bf30-ether-fund-ledger-rolls.webp",
-   "category": "Markets"
-  },
-  {
    "slug": "ethereum-researcher-urges-immediate-exit-from-major-privacy-protocols",
    "title": "Ethereum Researcher Urges Immediate Exit From Major Privacy Protocols",
    "description": "Ethereum Foundation researcher Justin Drake has urged users to exit three major privacy protocols, warning that roughly $500 million could be drained within days or weeks.",
@@ -309,20 +409,6 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
    "source": "The Block",
    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2024/07/20240710_Cypherpunks_News_1.jpg"
-  },
-  {
-   "slug": "why-faster-internet-cut-the-payoff-from-an-ethereum-home-node-upgrade",
-   "title": "Why faster internet cut the payoff from an Ethereum home node upgrade",
-   "description": "Csaba Kiraly reported the biggest drop at 25 Mbps down and 10 Mbps up, with less consistent savings on faster links. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published_at": "2026-12-31T14:45:42Z",
-   "created_at": "2026-12-31T14:45:42Z",
-   "url": "https://cryptoslate.com/why-faster-internet-cut-the-payoff-from-an-ethereum-home-node-upgrade/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/597158-5bf30-ethereum-block-letterbox.webp",
-   "category": "Altcoins",
-   "coins": [
-    "ETH"
-   ]
   },
   {
    "slug": "bittensor-developers-failed-to-apply-security-fix-before-229-000-tao-theft-found",
@@ -366,16 +452,6 @@
    "category": "Markets"
   },
   {
-   "slug": "all-200-ai-respondents-said-they-left-during-hurricane-irma-among-humans-63-did",
-   "title": "All 200 AI respondents said they left during Hurricane Irma. Among humans, 63% did",
-   "description": "Astra’s simulated answers obscured a gap in reported evacuation rates that ranged from 26% to 88% by perceived flood risk. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published_at": "2026-12-31T13:45:31Z",
-   "created_at": "2026-12-31T13:45:31Z",
-   "url": "https://cryptoslate.com/all-200-ai-respondents-said-they-left-during-hurricane-irma-among-humans-63-did/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/simulated-survey-profile-collage.webp"
-  },
-  {
    "slug": "satoshi-s-54-billion-stash-galaxy-s-alex-thorn-counts-1-123-352-untouched-bitcoi",
    "title": "Satoshi’s $54 Billion Stash: Galaxy’s Alex Thorn Counts 1,123,352 Untouched Bitcoin",
    "description": "A false Satoshi alarm rattled Bitcoin in December, and now Galaxy’s research head has recounted the creator’s coins and asks others to prove him wrong.",
@@ -411,20 +487,6 @@
    "url": "https://u.today/bitcoin-to-150000-five-btc-price-predictions-for-2027",
    "source": "U.Today",
    "category": "Markets",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "how-reversing-two-bitcoin-trades-can-change-a-canadian-investor-s-gain-by-c-15-0",
-   "title": "How reversing two Bitcoin trades can change a Canadian investor’s gain by C$15,000",
-   "description": "Two hypothetical investors finish with one Bitcoin each, but the order of their trades changes the cost used to calculate their gains. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
-   "published_at": "2026-12-31T12:45:19Z",
-   "created_at": "2026-12-31T12:45:19Z",
-   "url": "https://cryptoslate.com/how-reversing-two-bitcoin-trades-can-change-a-canadian-investors-gain-by-c15000/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-trade-timing.webp",
-   "category": "Bitcoin",
    "coins": [
     "BTC"
    ]
@@ -690,72 +752,7 @@
    "url": "https://bitcoinist.com/bittensor-hack-70000-tao/",
    "source": "Bitcoinist",
    "image": "https://bitcoinist.com/wp-content/uploads/2026/12/bittensor-tao-restart-f1ea82b3d9be-640x360.jpg"
-  },
-  {
-   "slug": "bitcoin-reclaims-51k-after-waystone-compromise-but-is-the-security-threat-really",
-   "title": "Bitcoin Reclaims $51K After Waystone Compromise: But Is the Security Threat Really Over?",
-   "description": "The three BIPs are unmerged drafts with no deployment parameters, and the authors still recommend against relying on standalone secp256k1.",
-   "published_at": "2026-12-31T07:02:05Z",
-   "created_at": "2026-12-31T07:02:05Z",
-   "url": "https://cryptopotato.com/bitcoin-reclaims-51k-after-waystone-compromise-but-is-the-security-threat-really-over/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2025/09/bitcoin_green_cover.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "bitcoin-gets-double-boost-from-nsa-and-developers",
-   "title": "Bitcoin Gets Double Boost From NSA and Developers",
-   "description": "Bitcoin has surged past $51,000 after updated NSA guidance and a breakthrough among developers helped ease quantum computing fears, according to Bitwise President Teddy Fusaro.",
-   "published_at": "2026-12-31T06:22:06Z",
-   "created_at": "2026-12-31T06:22:06Z",
-   "url": "https://u.today/bitcoin-gets-double-boost-from-nsa-and-developers",
-   "source": "U.Today",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning",
-   "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-   "description": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
-   "published_at": "2026-12-31T05:09:07Z",
-   "created_at": "2026-12-31T05:09:07Z",
-   "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB57QW1ECTR8D4DR70DA48GQ/stone-volatility-instability-balance-crypto-market-unstable-bitcoin-coin.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "this-is-what-s-happening-inside-the-push-for-faster-xrpl-transactions",
-   "title": "This Is What’s Happening Inside the Push for Faster XRPL Transactions",
-   "description": "Direct-to-validator testing exposed a timing problem, with the slowest 5% of ledgers taking at least 5.73 seconds to close.",
-   "published_at": "2026-12-31T04:56:21Z",
-   "created_at": "2026-12-31T04:56:21Z",
-   "url": "https://cryptopotato.com/this-is-whats-happening-inside-the-push-for-faster-xrpl-transactions/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2024/02/XRPLedger.jpg"
-  },
-  {
-   "slug": "bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated",
-   "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-   "description": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
-   "published_at": "2026-12-31T02:14:05Z",
-   "created_at": "2026-12-31T02:14:05Z",
-   "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4XK0NCP28NNC39S4AD31HX/greenish-green-bitcoin-grow-up-3.jpg",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
   }
  ],
- "updatedAt": "2026-12-31T19:49:32Z"
+ "updatedAt": "2027-01-01T01:22:06Z"
 }
