@@ -3,11 +3,171 @@
   {
    "slug": "minerspal-dev-feed",
    "title": "[DEV] MinersPal staging news feed",
-   "description": "Staging feed generated 2027-01-01T18:10:23Z. Production users read news.json.",
-   "published_at": "2027-01-01T18:10:23Z",
-   "created_at": "2027-01-01T18:10:23Z",
+   "description": "Staging feed generated 2027-01-01T23:31:46Z. Production users read news.json.",
+   "published_at": "2027-01-01T23:31:46Z",
+   "created_at": "2027-01-01T23:31:46Z",
    "url": "https://github.com/brunec22/minerspal-data",
    "source": "MinersPal"
+  },
+  {
+   "slug": "south-korea-s-landmark-crypto-bill-stuck-in-limbo-over-two-major-sticking-points",
+   "title": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
+   "description": "One analyst told The Block she is \"cautiously pessimistic\" on the bill's future, viewing it as unlikely to become operational in 2027.",
+   "published_at": "2027-01-01T23:01:02Z",
+   "created_at": "2027-01-01T23:01:02Z",
+   "url": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/sean-marsh-HveD5Ya0yPY-unsplash-scaled-e1797596692299.jpg"
+  },
+  {
+   "slug": "zcash-spot-netflows-drop-999-in-futures-led-divergence-at-2027-s-start",
+   "title": "Zcash Spot Netflows Drop 999% in Futures-Led Divergence at 2027’s Start",
+   "description": "Zcash's market divergence is worth watching together with ZEC price and open interest.",
+   "published_at": "2027-01-01T22:46:00Z",
+   "created_at": "2027-01-01T22:46:00Z",
+   "url": "https://u.today/zcash-spot-netflows-drop-999-in-futures-led-divergence-at-2027s-start",
+   "source": "U.Today",
+   "category": "Markets",
+   "coins": [
+    "ZEC"
+   ]
+  },
+  {
+   "slug": "december-s-crypto-losses-finally-slowed-but-the-industry-s-security-nightmare-di",
+   "title": "December’s Crypto Losses Finally Slowed, but The Industry’s Security Nightmare Didn’t",
+   "description": "From Resolv and Drift to Ledger and Coldcard, 2026 delivered a harsh reminder that crypto security failures come in many forms.",
+   "published_at": "2027-01-01T22:23:11Z",
+   "created_at": "2027-01-01T22:23:11Z",
+   "url": "https://cryptopotato.com/decembers-crypto-losses-finally-slowed-but-the-industrys-security-nightmare-didnt/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2023/09/Exploit_hack.jpg"
+  },
+  {
+   "slug": "3-biggest-altcoin-disasters-of-2026-will-they-recover-in-2027",
+   "title": "3 Biggest Altcoin Disasters of 2026: Will They Recover in 2027?",
+   "description": "A look back at the large-cap cryptocurrencies that suffered the steepest losses in 2026, and the catalysts that could help them recover in 2027.",
+   "published_at": "2027-01-01T22:00:00Z",
+   "created_at": "2027-01-01T22:00:00Z",
+   "url": "https://u.today/3-biggest-altcoin-disasters-of-2026-will-they-recover-in-2027",
+   "source": "U.Today",
+   "category": "Altcoins"
+  },
+  {
+   "slug": "bitcoin-crashes-below-48k-wiping-out-150m-in-longs-as-us-iran-tensions-escalate",
+   "title": "Bitcoin Crashes Below $48K, Wiping Out $150M in Longs as US-Iran Tensions Escalate",
+   "description": "The New Year is not off to a good start.",
+   "published_at": "2027-01-01T21:52:52Z",
+   "created_at": "2027-01-01T21:52:52Z",
+   "url": "https://cryptopotato.com/bitcoin-crashes-below-48k-wiping-out-150m-in-longs-as-us-iran-tensions-escalate/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2026/04/btc_usa_iran_06_04_2026.png",
+   "category": "Markets",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "xrp-ledger-gets-busier-but-the-market-is-not-showing-the-same-enthusiasm",
+   "title": "XRP Ledger Gets Busier, But the Market Is Not Showing the Same Enthusiasm",
+   "description": "XRP transactions jumped over 6% in late December, yet spot volume barely moved.",
+   "published_at": "2027-01-01T20:48:11Z",
+   "created_at": "2027-01-01T20:48:11Z",
+   "url": "https://cryptopotato.com/xrp-ledger-gets-busier-but-the-market-is-not-showing-the-same-enthusiasm/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2022/03/XRP_Ledger_Foundation.jpg",
+   "category": "Markets",
+   "coins": [
+    "XRP"
+   ]
+  },
+  {
+   "slug": "why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake",
+   "title": "Why an old Ethereum deposit file could cost a new validator its entire stake",
+   "description": "The proposed rule would skip pending deposits for new validators using 0x00 credentials, even if Ethereum already confirmed the transfer. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
+   "published_at": "2027-01-01T20:30:32Z",
+   "created_at": "2027-01-01T20:30:32Z",
+   "url": "https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-deposit-empty-issuance.webp",
+   "category": "Altcoins",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "slug": "how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market",
+   "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
+   "description": "A look back at the year in crypto VC, liquid funds, and more, through 25 editions of The Funding newsletter.",
+   "published_at": "2027-01-01T20:04:02Z",
+   "created_at": "2027-01-01T20:04:02Z",
+   "url": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1322205516-scaled.jpg",
+   "category": "Markets"
+  },
+  {
+   "slug": "shiba-inu-s-shib-2027-dilemma-1-7-million-holders-few-buyers",
+   "title": "Shiba Inu's (SHIB) 2027 Dilemma: 1.7 Million Holders, Few Buyers",
+   "description": "With 1.7 million holders but shrinking trading volume, Shiba Inu's 2027 rebound depends on new buyers and rate relief instead of slow token burns.",
+   "published_at": "2027-01-01T20:00:00Z",
+   "created_at": "2027-01-01T20:00:00Z",
+   "url": "https://u.today/shiba-inus-shib-2027-dilemma-17-million-holders-few-buyers",
+   "source": "U.Today",
+   "category": "Altcoins",
+   "coins": [
+    "SHIB"
+   ]
+  },
+  {
+   "slug": "bitcoin-to-finally-reach-250-000-in-2027-billionaire-draper-predicts",
+   "title": "Bitcoin to Finally Reach $250,000 in 2027, Billionaire Draper Predicts",
+   "description": "Bitcoin would need to surge by roughly 410% during this year in order to reach Tim Draper's perennially elusive price target.",
+   "published_at": "2027-01-01T19:47:44Z",
+   "created_at": "2027-01-01T19:47:44Z",
+   "url": "https://u.today/bitcoin-to-finally-reach-250000-in-2027-billionaire-draper-predicts",
+   "source": "U.Today",
+   "category": "Bitcoin",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "slug": "why-irs-relief-may-leave-overseas-ethereum-etf-investors-with-the-same-staking-p",
+   "title": "Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout",
+   "description": "Grayscale already expected staking rewards to escape US withholding, so any extra cash depends on what brokers previously deducted. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your…",
+   "published_at": "2027-01-01T19:30:09Z",
+   "created_at": "2027-01-01T19:30:09Z",
+   "url": "https://cryptoslate.com/why-irs-relief-may-leave-overseas-ethereum-etf-investors-with-the-same-staking-payout/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-uncut-staking-payout.webp",
+   "category": "Markets",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "slug": "ethereum-eth-to-900-or-18-000-analysts-share-wildly-different-2027-eth-targets",
+   "title": "Ethereum (ETH) to $900 or $18,000? Analysts Share Wildly Different 2027 ETH Targets",
+   "description": "Can ETH finally change its trend, or is $900 in its 2027 future?",
+   "published_at": "2027-01-01T19:02:01Z",
+   "created_at": "2027-01-01T19:02:01Z",
+   "url": "https://cryptopotato.com/ethereum-eth-to-900-or-18000-analysts-share-wildly-different-2027-eth-targets/",
+   "source": "CryptoPotato",
+   "image": "https://cryptopotato.com/wp-content/uploads/2026/07/Ethereum_Green_Cover.jpg",
+   "category": "Altcoins",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "slug": "colorado-gives-teens-a-say-in-what-ai-chatbots-remember-and-learn-from-them",
+   "title": "Colorado gives teens a say in what AI chatbots remember and learn from them",
+   "description": "An age estimate can trigger privacy controls for minors, but parents also get tools to manage a teen’s account. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published_at": "2027-01-01T18:30:09Z",
+   "created_at": "2027-01-01T18:30:09Z",
+   "url": "https://cryptoslate.com/colorado-gives-teens-a-say-in-what-ai-chatbots-remember-and-learn-from-them/",
+   "source": "CryptoSlate",
+   "image": "https://cryptoslate.com/wp-content/uploads/2027/01/teen-chatbot-memory.webp"
   },
   {
    "slug": "satoshi-era-wallets-keep-waking-up-here-s-who-moved-their-bitcoin-in-2026",
@@ -520,16 +680,6 @@
    "category": "Markets"
   },
   {
-   "slug": "new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-202",
-   "title": "New York eases stablecoin listing restrictions that have been in place since 2023",
-   "description": "Exchanges with approved policies must review each qualifying coin and give regulators at least 10 business days’ written notice before listing it. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The…",
-   "published_at": "2027-01-01T02:10:39Z",
-   "created_at": "2027-01-01T02:10:39Z",
-   "url": "https://cryptoslate.com/new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-2023/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/new-york-selective-wicket.webp"
-  },
-  {
    "slug": "ai-and-crypto-2027-year-of-the-big-shift",
    "title": "AI and Crypto 2027: Year of the Big Shift",
    "description": "AI is accelerating cybersecurity research and raising concerns about the long-term resilience of blockchain encryption.",
@@ -537,20 +687,6 @@
    "created_at": "2027-01-01T01:00:00Z",
    "url": "https://u.today/opinions/ai-and-crypto-2027-year-of-the-big-shift",
    "source": "U.Today"
-  },
-  {
-   "slug": "bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-pre",
-   "title": "Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies",
-   "description": "My weekly chart hit −0.93 in December. A separate study found that M2 growth had a similarly weak link to Bitcoin returns two and three months later. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The…",
-   "published_at": "2027-01-01T00:50:20Z",
-   "created_at": "2027-01-01T00:50:20Z",
-   "url": "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-m2-metronome-timing.webp",
-   "category": "Bitcoin",
-   "coins": [
-    "BTC"
-   ]
   },
   {
    "slug": "bitcoin-btc-xrp-and-ethereum-eth-price-analysis-for-january-1-kicking-off-2027-a",
@@ -566,16 +702,6 @@
     "ETH",
     "XRP"
    ]
-  },
-  {
-   "slug": "openai-s-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-",
-   "title": "OpenAI’s Codex sent private code changes to its servers despite users disabling analytics",
-   "description": "Two testers reported that edits unrelated to their requests left their computers. Tibo Sottiaux said OpenAI has disabled the feature. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your…",
-   "published_at": "2026-12-31T23:30:02Z",
-   "created_at": "2026-12-31T23:30:02Z",
-   "url": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
-   "source": "CryptoSlate",
-   "image": "https://cryptoslate.com/wp-content/uploads/2026/12/codex-privacy-cobalt-profile.webp"
   },
   {
    "slug": "exchanges-in-iran-now-face-mandatory-central-bank-licensing",
@@ -1748,124 +1874,7 @@
    "coins": [
     "ETH"
    ]
-  },
-  {
-   "slug": "new-macos-malware-steals-crypto-wallets",
-   "title": "New MacOS Malware Steals Crypto Wallets",
-   "description": "A new strain of macOS malware disguised as a Google Chrome update is targeting cryptocurrency users, including owners of Ledger and Trezor hardware wallets, cybersecurity firm Jamf has warned.",
-   "published_at": "2026-12-30T15:22:29Z",
-   "created_at": "2026-12-30T15:22:29Z",
-   "url": "https://u.today/new-macos-malware-steals-crypto-wallets",
-   "source": "U.Today"
-  },
-  {
-   "slug": "cftc-chairman-michael-selig-vows-to-appeal-stock-perpetuals-halt-as-agency-faces",
-   "title": "CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline",
-   "description": "Bitcoin Magazine CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline Selig said the Commodity Futures Trading Commission was disappointed with Judge Lorna G. Schofield’s decision to suspend contract approvals…",
-   "published_at": "2026-12-30T15:00:00Z",
-   "created_at": "2026-12-30T15:00:00Z",
-   "url": "https://bitcoinmagazine.com/news/cftc-chairman-michael-selig-vows-to-appeal",
-   "source": "Bitcoin Magazine",
-   "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/CFTC-Chairman-Michael-Selig-Vows-to-Appeal-Stock-Perpetuals-Halt-as-Agency-Faces-Jan.-5-Deadline.jpg",
-   "category": "Markets"
-  },
-  {
-   "slug": "satoshi-s-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbas",
-   "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
-   "description": "A Coinbase executive has released his findings on the Bitcoin creator's early mining activity, inviting independent examination of the data.",
-   "published_at": "2026-12-30T14:46:11Z",
-   "created_at": "2026-12-30T14:46:11Z",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
-   "source": "The Block",
-   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1341874101-scaled.jpg",
-   "category": "Mining",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "qnt-quadrupled-in-a-week-a-return-to-155-may-hang-on-how-banks-pay",
-   "title": "QNT Quadrupled in a Week. A Return to $155 May Hang on How Banks Pay",
-   "description": "QNT quadrupled in September and gave back most of the gain. A $155 forecast for 2027 depends on how banks and customers pay for Quant’s software.",
-   "published_at": "2026-12-30T14:45:33Z",
-   "created_at": "2026-12-30T14:45:33Z",
-   "url": "https://bitcoinist.com/quant-qnt-2027-bank-payments/",
-   "source": "Bitcoinist",
-   "image": "https://bitcoinist.com/wp-content/uploads/2026/12/qnt-outlook-2027-cd262a5108d5-640x360.jpg"
-  },
-  {
-   "slug": "a-solana-deposit-bug-cost-coinbase-87-5-million-and-the-first-tests-date-back-to",
-   "title": "A Solana Deposit Bug Cost Coinbase $87.5 Million, and the First Tests Date Back to 2025",
-   "description": "A flaw in Solana deposit verification let attackers withdraw $87.5 million from Coinbase corporate funds without affecting customer assets.",
-   "published_at": "2026-12-30T14:40:08Z",
-   "created_at": "2026-12-30T14:40:08Z",
-   "url": "https://cryptopotato.com/a-solana-deposit-bug-cost-coinbase-87-5-million-and-the-first-tests-date-back-to-2025/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2026/11/coinbase_hacker_cover.jpg",
-   "category": "Altcoins",
-   "coins": [
-    "SOL"
-   ]
-  },
-  {
-   "slug": "south-korea-s-fair-trade-commission-blocks-naver-s-11-4-billion-takeover-of-duna",
-   "title": "South Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks",
-   "description": "Bitcoin Magazine South Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks South Korea's Fair Trade Commission rejected an examiner’s recommendation for conditional approval, warning that combining Naver’s…",
-   "published_at": "2026-12-30T14:25:00Z",
-   "created_at": "2026-12-30T14:25:00Z",
-   "url": "https://bitcoinmagazine.com/news/south-koreas-fair-commission-naver-dunamu",
-   "source": "Bitcoin Magazine",
-   "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/South-Koreas-Fair-Trade-Commission-Blocks-Navers-11.4-Billion-Takeover-of-Dunamu-Citing-Competition-Risks.jpg",
-   "category": "Bitcoin"
-  },
-  {
-   "slug": "stellar-xlm-dominates-tokenized-fund-growth-with-fresh-54-million-inflow",
-   "title": "Stellar (XLM) Dominates Tokenized Fund Growth With Fresh $54 Million Inflow",
-   "description": "Tokenized funds see $54.6 million boost on Stellar in just 24 hours.",
-   "published_at": "2026-12-30T14:10:49Z",
-   "created_at": "2026-12-30T14:10:49Z",
-   "url": "https://u.today/stellar-xlm-dominates-tokenized-fund-growth-with-fresh-54-million-inflow",
-   "source": "U.Today"
-  },
-  {
-   "slug": "bitcoin-price-holds-near-48-600-and-heads-for-worst-year-since-2022-as-fed-minut",
-   "title": "Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom",
-   "description": "Bitcoin Magazine Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom The bitcoin price traded near $48,600 Wednesday morning after an overnight bounce from $47,640.41, leaving bitcoin 44.5% lower for 2026 after a December…",
-   "published_at": "2026-12-30T13:57:01Z",
-   "created_at": "2026-12-30T13:57:01Z",
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600",
-   "source": "Bitcoin Magazine",
-   "image": "https://bitcoinmagazine.com/wp-content/uploads/2025/12/Bitcoin-Price-Fights-For-90000-Despite-Fed-Rate-Cuts.jpg",
-   "category": "Markets",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "slug": "zcash-co-founder-aims-to-make-privacy-proofs-quantum-resistant-within-weeks",
-   "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
-   "description": "The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash’s Ironwood shielded pool with quantum-resistant alternatives.",
-   "published_at": "2026-12-30T13:48:57Z",
-   "created_at": "2026-12-30T13:48:57Z",
-   "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6ZCTV693BR2130FJ37YTBT0/hi-bounties-and-do-they-work-zcash-2.jpg",
-   "category": "Mining",
-   "coins": [
-    "ZEC"
-   ]
-  },
-  {
-   "slug": "us-judge-freezes-approvals-for-stock-perps-on-coinbase-and-kalshi",
-   "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
-   "description": "CFTC Chairman Michael Selig said the agency plans to appeal the ruling, which affects contracts on Coinbase, Bitnomial and Kalshi.",
-   "published_at": "2026-12-30T13:07:52Z",
-   "created_at": "2026-12-30T13:07:52Z",
-   "url": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi",
-   "source": "Cointelegraph",
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3A6HDFW6T23KDZCZCZ0S11/hi-court-law-judge.jpg",
-   "category": "Markets"
   }
  ],
- "updatedAt": "2027-01-01T18:10:23Z"
+ "updatedAt": "2027-01-01T23:31:46Z"
 }
