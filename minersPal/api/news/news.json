@@ -1,6 +1,20 @@
 {
  "results": [
   {
+   "slug": "bitcoin-price-falls-to-47-000-after-u-s-and-israel-strike-iran",
+   "title": "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran",
+   "description": "Bitcoin Magazine Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran The bitcoin price fell below $47,000 on New Year’s Day after the U.S. and Israel launched new strikes on Iran and Tehran fired missiles toward Israel. This post Bitcoin Price…",
+   "published_at": "2027-01-02T01:56:51Z",
+   "created_at": "2027-01-02T01:56:51Z",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran",
+   "source": "Bitcoin Magazine",
+   "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Bitcoin-Price-Crashes-Below-60000-as-Market-Selloff-Deepens.jpg",
+   "category": "Markets",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
    "slug": "south-korea-s-landmark-crypto-bill-stuck-in-limbo-over-two-major-sticking-points",
    "title": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
    "description": "One analyst told The Block she is \"cautiously pessimistic\" on the bill's future, viewing it as unlikely to become operational in 2027.",
@@ -716,20 +730,6 @@
    "category": "Markets"
   },
   {
-   "slug": "vitalik-buterin-details-plan-to-move-ethereum-wallets-to-quantum-safe-keys-in-on",
-   "title": "Vitalik Buterin Details Plan to Move Ethereum Wallets to Quantum-Safe Keys in One Transaction",
-   "description": "The switch turns off a wallet's old key for good, but on one chain only. EIP-8141's current text says that key still controls the same address on other chains.",
-   "published_at": "2026-12-31T21:05:57Z",
-   "created_at": "2026-12-31T21:05:57Z",
-   "url": "https://cryptopotato.com/vitalik-buterin-details-plan-to-move-ethereum-wallets-to-quantum-safe-keys-in-one-transaction/",
-   "source": "CryptoPotato",
-   "image": "https://cryptopotato.com/wp-content/uploads/2024/09/vitalik_buterin-scaled.jpg",
-   "category": "Altcoins",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
    "slug": "out-of-crypto-into-ai-why-treasury-firms-swapped-tokens-for-data-centers",
    "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
    "description": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
@@ -741,5 +741,5 @@
    "category": "Mining"
   }
  ],
- "updatedAt": "2027-01-01T23:31:46Z"
+ "updatedAt": "2027-01-02T05:59:13Z"
 }

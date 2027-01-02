@@ -3,11 +3,25 @@
   {
    "slug": "minerspal-dev-feed",
    "title": "[DEV] MinersPal staging news feed",
-   "description": "Staging feed generated 2027-01-01T23:31:46Z. Production users read news.json.",
-   "published_at": "2027-01-01T23:31:46Z",
-   "created_at": "2027-01-01T23:31:46Z",
+   "description": "Staging feed generated 2027-01-02T05:59:13Z. Production users read news.json.",
+   "published_at": "2027-01-02T05:59:13Z",
+   "created_at": "2027-01-02T05:59:13Z",
    "url": "https://github.com/brunec22/minerspal-data",
    "source": "MinersPal"
+  },
+  {
+   "slug": "bitcoin-price-falls-to-47-000-after-u-s-and-israel-strike-iran",
+   "title": "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran",
+   "description": "Bitcoin Magazine Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran The bitcoin price fell below $47,000 on New Year’s Day after the U.S. and Israel launched new strikes on Iran and Tehran fired missiles toward Israel. This post Bitcoin Price…",
+   "published_at": "2027-01-02T01:56:51Z",
+   "created_at": "2027-01-02T01:56:51Z",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran",
+   "source": "Bitcoin Magazine",
+   "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Bitcoin-Price-Crashes-Below-60000-as-Market-Selloff-Deepens.jpg",
+   "category": "Markets",
+   "coins": [
+    "BTC"
+   ]
   },
   {
    "slug": "south-korea-s-landmark-crypto-bill-stuck-in-limbo-over-two-major-sticking-points",
@@ -1860,21 +1874,7 @@
    "coins": [
     "SOL"
    ]
-  },
-  {
-   "slug": "ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-ellipti",
-   "title": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
-   "description": "Antonio Sanso said his team's AI-assisted cryptanalysis now outperforms the standard method to crack the P-521 curve, with P-256 still under development.",
-   "published_at": "2026-12-30T15:40:48Z",
-   "created_at": "2026-12-30T15:40:48Z",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
-   "source": "The Block",
-   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-951165786-scaled.jpg",
-   "category": "Altcoins",
-   "coins": [
-    "ETH"
-   ]
   }
  ],
- "updatedAt": "2027-01-01T23:31:46Z"
+ "updatedAt": "2027-01-02T05:59:13Z"
 }
